@@ -1,20 +1,79 @@
-# Asteria Island — server
+# 🌙 Asteria Island
 
-1. Install Node.js 22.13 or newer.
-2. `node server.mjs` (default http://localhost:3000). Every wish goes into `data/asteria.db` (SQLite).
-3. Back up by copying the `data/` folder.
+### ☾ ⋆⁺₊ Every wish deserves a place in the universe ₊⁺⋆ ☽
+<br>
+<p align="center">
+  <a href="https://asteria.apps.frk1.abrhapaas.com/">
+    <img src="https://img.shields.io/badge/⭐_VISIT_ASTERIA_⭐-8d9dda?style=for-the-badge" alt="Visit Asteria">
+  </a>
+</p>
 
-Settings (environment variables):
-- `PORT` — default 3000
-- `DB_FILE` — database path (put it on a persistent disk on your host)
-- `CORS_ORIGIN` — set to your site's address if the page is hosted on a different domain
-  (then also add `<script>window.ASTERIA_API="https://your-server"</script>` before the page script)
-- Reminder e-mails: `npm i nodemailer`, then set `SMTP_URL` (e.g. `smtps://user:pass@smtp.host`),
-  `MAIL_FROM`, `SITE_URL`. The server checks every hour and mails each person once on their chosen day.
+## ✨ About
 
-Old wishes saved in a visitor's browser are uploaded automatically the first time that browser opens the site.
-Without a reachable server the page still works, saving to the browser only, and syncs later.
+**Asteria** is a little digital island where dreams, wishes, and hopes find a home.
 
-Deleting wishes: `node manage.mjs list`, `node manage.mjs delete W-XXXX`, or `node manage.mjs clear`.
-A browser that still holds the wish in its own storage would upload it again, so also clear that browser's
-copy (open the console and run `localStorage.removeItem("asteria-wishes-v1")`).
+It allows people to turn their wishes into unique digital locks, giving each one its own name, message, color, shape, and personality.
+
+A small place for things that matter.
+
+## 🪐 Features
+
+- 🌙 Create your own digital wish locks.
+- 🎨 Customize colors, shapes, and materials.
+- 💌 Give every wish a personal message.
+- 📅 Keep the date of each wish.
+- 💾 Save wishes with persistent storage.
+- 🌐 Access your wishes through the web.
+
+## 🛠 Built With
+
+- Node.js
+- JavaScript
+- SQLite
+
+## 🌟 How Asteria Was Built
+
+Asteria was created through **Vibe Coding**, combining human creativity with AI-assisted development.
+
+### ⭐ Tools & AI
+
+- **Development Platform:** [QSSE](https://qsse.ir/)
+- **AI Model:** openai:gpt-6.3-astra
+- **Additional AI Assistant:** Claude (Anthropic)
+
+An experiment in turning an idea into a real, working product through creativity, conversation, and AI.
+
+
+## 🚀 Getting Started
+
+```bash
+git clone https://github.com/prynix-dev/Asteria.git
+cd Asteria
+npm install
+npm start
+```
+
+Open `http://localhost:3000` to explore Asteria locally.
+
+## 🌌 A Little Note
+
+Asteria was created around one simple hope:
+
+> May no one have to abandon their dreams because of the circumstances they were born into.
+
+Because where we begin shouldn't determine how far we can go.
+
+
+## 👩‍💻 Created by
+
+<p align="center">
+  <a href="https://github.com/prynix-dev">
+    <strong>P R Y N I X</strong>
+  </a>
+  <br/>
+  <sub>Developer & Creator of Asteria Island</sub>
+</p>
+
+<p align="center">
+  ☾ ⋆⁺₊✧ Made with curiosity, creativity & hope. ✧₊⁺⋆ ☽
+</p>
