@@ -1,0 +1,5834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1">
+
+<title>The Island of Wishes — Asteria</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600&display=swap"
+      rel="stylesheet">
+
+<script>
+/* -------- LANGUAGE (English / Persian) -------- */
+(function(){
+const FA={
+"Asteria · Beyond the horizon":"آستریا · آن‌سوی افق",
+"THE ISLAND OF WISHES":"جزیره‌ی آرزوها",
+"Somewhere in the world, your wish has a home.":"جایی در این دنیا، آرزوی تو خانه‌ای دارد.",
+"The Island of Wishes — Asteria":"جزیره‌ی آرزوها — آستریا",
+"Automatic local daylight":"نور روز خودکار محلی",
+"Automatic local daylight · click for a manual preview":"نور روز خودکار محلی · برای پیش‌نمایش دستی کلیک کن",
+"Automatic local day and night":"روز و شب خودکار محلی",
+"Automatic local sunrise and sunset · click for manual preview":"طلوع و غروب خودکار محلی · برای پیش‌نمایش دستی کلیک کن",
+"Automatic local-time estimate · allow location access for more accurate sunrise and sunset · click for manual preview":"تخمین خودکار بر پایه‌ی ساعت محلی · برای طلوع و غروب دقیق‌تر اجازه‌ی دسترسی به موقعیت بده · برای پیش‌نمایش دستی کلیک کن",
+"Manual night preview":"پیش‌نمایش دستی شب",
+"Manual night preview · click for day preview":"پیش‌نمایش دستی شب · برای دیدن روز کلیک کن",
+"Manual day preview":"پیش‌نمایش دستی روز",
+"Manual day preview · click to return to automatic local time":"پیش‌نمایش دستی روز · برای برگشت به ساعت خودکار کلیک کن",
+"Search wishes":"جستجوی آرزوها","Toggle rotation":"روشن/خاموش کردن چرخش","Auto rotation":"چرخش خودکار",
+"Season":"فصل","Spring":"بهار","Summer":"تابستان","Autumn":"پاییز","Winter":"زمستان",
+"Graphics quality":"کیفیت گرافیک","Low":"کم","Medium":"متوسط","High":"زیاد","Language":"زبان",
+"The Island":"جزیره","Wishing Tree":"درخت آرزو","Wish Locks":"قفل‌های آرزو","Pavilion":"آلاچیق",
+"Beneath":"زیر جزیره","Beneath the Island":"زیر جزیره","Aerial View":"نمای هوایی",
+"Drag to explore · Scroll to zoom · Select a lock to read its wish":"بکش تا ببینی · اسکرول کن تا زوم کنی · روی یه قفل بزن تا آرزوش رو بخونی",
+"MAKE A WISH":"آرزو کن","ASTERIA ISLAND":"جزیره‌ی آستریا","LOCKS ON THIS ISLAND":"قفل روی این جزیره",
+"Close":"بستن","Leave a little hope":"کمی امید بجا بگذار",
+"Create a lock and give your wish a place on Asteria.":"یه قفل بساز و به آرزوت جایی توی آستریا بده.",
+"YOUR NAME":"نام تو","Your name or a nickname":"اسمت یا یه نام مستعار",
+"YOUR WISH":"آرزوی تو","What does your heart wish for?":"دلت چی آرزو می‌کنه؟",
+"Date · optional":"تاریخ · اختیاری","LOCK COLOR":"رنگ قفل","LOCK DESIGN":"طرح قفل","MATERIAL":"جنس",
+"DECORATIVE DETAIL":"جزئیات تزئینی",
+"Classic":"کلاسیک","Heart":"قلب","Round":"گرد","Royal":"سلطنتی","Star":"ستاره","Diamond":"الماس","Hexagon":"شش‌ضلعی",
+"Shield":"سپر","Oval":"بیضی","Crescent Moon":"هلال ماه","Flower":"گل","Four-Leaf Clover":"شبدر چهار پر","Cloud":"ابر",
+"Crown":"تاج","Butterfly":"پروانه","Leaf":"برگ",
+"Polished Gold":"طلای براق","Sterling Silver":"نقره‌ی خالص","Rose Gold":"رزگلد","Brushed Platinum":"پلاتین مات",
+"Glossy Enamel":"مینای براق","Translucent Crystal":"کریستال شفاف",
+"Minimal · No Decoration":"ساده · بدون تزئین","Crystal Centerpiece":"نگین کریستالی مرکزی","Celestial Stars":"ستاره‌های آسمانی",
+"Floral Relief":"نقش‌برجسته‌ی گل","Pearl Border":"حاشیه‌ی مروارید","Sakura Blossom":"شکوفه‌ی ساکورا","Twin Hearts":"دو قلب",
+"Starburst Sparkle":"درخشش ستاره‌ای","Tiny Heart Emblem":"نشان قلب کوچک","Stardust Trail":"رد گرد ستاره","Royal Crest":"نشان سلطنتی",
+"Fine, miniature ornaments with a soft engraved finish.":"تزئینات ریز و ظریف با حکاکی نرم.",
+"Preview edition: your wish is stored in this browser.":"نسخه‌ی پیش‌نمایش: آرزوی تو توی همین مرورگر ذخیره می‌شه.",
+"Remind me by email to check if my wish came true":"با ایمیل یادم بنداز ببینم آرزوم برآورده شده یا نه",
+"Your email":"ایمیل تو","Remind me on":"یادآوری در تاریخ","ATTACH MY LOCK":"قفل من رو وصل کن",
+"Find a wish":"پیدا کردن یه آرزو","Search by name, message or lock number.":"با نام، متن آرزو یا شماره‌ی قفل جستجو کن.",
+"SEARCH":"جستجو","Search this island...":"توی این جزیره بگرد...","No wishes found.":"آرزویی پیدا نشد.",
+"QR code of this lock":"کد QR این قفل","Scan to read this wish":"اسکن کن تا آرزو رو بخونی","Save QR":"ذخیره‌ی QR",
+"View this lock":"دیدن این قفل","LOCK":"قفل","Wished on":"آرزو شده در","Saved on this device":"ذخیره‌شده روی این دستگاه",
+"CREATING THE WORLD OF ASTERIA":"در حال ساخت دنیای آستریا","WELCOME TO ASTERIA":"به آستریا خوش آمدی",
+"Automatic rotation enabled":"چرخش خودکار روشن شد","Automatic rotation paused":"چرخش خودکار متوقف شد",
+"Please enter a valid email for the reminder.":"لطفاً برای یادآوری یه ایمیل معتبر وارد کن.",
+"Please choose a reminder date in the future.":"لطفاً یه تاریخ یادآوری در آینده انتخاب کن.",
+"Please enter your name and wish.":"لطفاً نام و آرزوت رو وارد کن.",
+"All available lock positions are occupied.":"همه‌ی جای قفل‌ها پر شده.",
+"Cannot save this wish. Browser storage is unavailable.":"ذخیره‌ی این آرزو ممکن نیست. حافظه‌ی مرورگر در دسترس نیست.",
+"Too many wishes from this connection. Please try again later.":"از این اتصال خیلی آرزو ثبت شده. لطفاً کمی بعد دوباره امتحان کن.",
+"Cannot save this wish. Please check your details.":"ذخیره‌ی این آرزو ممکن نیست. لطفاً اطلاعاتت رو بررسی کن.",
+"Saved only on this device for now. It will sync when the server is reachable.":"فعلاً فقط روی همین دستگاه ذخیره شد و وقتی سرور در دسترس باشه همگام می‌شه.",
+"Your wish has found a home":"آرزوی تو خانه‌اش رو پیدا کرد"
+};
+let lang="en";
+try{lang=localStorage.getItem("asteria-lang")||((navigator.language||"").slice(0,2)==="fa"?"fa":"en");}catch(e){}
+const texts=new Map(),attrs=new Map(),ATTRS=["title","aria-label","placeholder","alt"];
+
+function translate(str){
+  const full=str.replace(/\s+/g," ").trim();
+  if(!/[A-Za-z]/.test(full)) return null;
+  if(FA[full]) return FA[full];
+  const m=str.match(/^([^\p{L}\p{N}]*)([\s\S]*?)([^\p{L}\p{N}]*)$/u);
+  const core=m[2].replace(/\s+/g," ").trim();
+  return FA[core]?m[1]+FA[core]+m[3]:null;
+}
+window.t=s=>lang==="fa"&&FA[s]?FA[s]:s;
+window.dateLocale=()=>lang==="fa"?"fa-IR":"en-GB";
+
+function doText(node){
+  if(!node.nodeValue||texts.has(node)) return;
+  const p=node.parentNode&&node.parentNode.nodeName;
+  if(p==="SCRIPT"||p==="STYLE"||p==="TEXTAREA") return;
+  const fa=translate(node.nodeValue);
+  if(fa){texts.set(node,node.nodeValue);node.nodeValue=fa;}
+}
+function doAttrs(el){
+  for(const a of ATTRS){
+    const v=el.getAttribute&&el.getAttribute(a);
+    if(!v) continue;
+    const key=a;
+    let saved=attrs.get(el);
+    if(saved&&saved[key]!==undefined) continue;
+    const fa=translate(v);
+    if(fa){ if(!saved){saved={};attrs.set(el,saved);} saved[key]=v; el.setAttribute(a,fa); }
+  }
+}
+function walk(root){
+  if(root.nodeType===3){doText(root);return;}
+  if(root.nodeType!==1) return;
+  doAttrs(root);
+  const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT|NodeFilter.SHOW_ELEMENT);
+  for(let n=w.nextNode();n;n=w.nextNode()){
+    if(n.nodeType===3) doText(n); else doAttrs(n);
+  }
+}
+const observer=new MutationObserver(muts=>{
+  if(lang!=="fa") return;
+  observer.disconnect();
+  for(const m of muts){
+    if(m.type==="characterData"){texts.delete(m.target);doText(m.target);}
+    else if(m.type==="attributes"){const s=attrs.get(m.target);if(s)delete s[m.attributeName];doAttrs(m.target);}
+    else m.addedNodes.forEach(walk);
+  }
+  observe();
+});
+function observe(){
+  observer.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:ATTRS});
+}
+function setLang(next){
+  lang=next;
+  try{localStorage.setItem("asteria-lang",lang);}catch(e){}
+  observer.disconnect();
+  const root=document.documentElement;
+  root.lang=lang;
+  root.dir=lang==="fa"?"rtl":"ltr";
+  for(const [node,orig] of texts) node.nodeValue=orig;
+  for(const [el,saved] of attrs) for(const a in saved) el.setAttribute(a,saved[a]);
+  texts.clear();attrs.clear();
+  document.title=lang==="fa"?FA["The Island of Wishes — Asteria"]:"The Island of Wishes — Asteria";
+  if(lang==="fa"){walk(document.body);observe();}
+  window.dispatchEvent(new Event("asteria-lang"));
+}
+window.addEventListener("DOMContentLoaded",()=>{
+  const select=document.getElementById("language");
+  select.value=lang;
+  select.addEventListener("change",e=>setLang(e.target.value));
+  if(lang==="fa") setLang("fa"); else document.documentElement.dir="ltr";
+});
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+  }
+}
+</script>
+
+<style>
+:root{
+  --gold:#e9cf9d;
+  --ivory:#fff5df;
+  --glass:rgba(12,20,42,.72);
+  --line:rgba(233,207,157,.28);
+  --muted:rgba(255,245,223,.65);
+}
+
+*{
+  box-sizing:border-box;
+}
+
+html,body{
+  width:100%;
+  height:100%;
+  margin:0;
+  overflow:hidden;
+  background:#10182f;
+  color:var(--ivory);
+  font-family:Manrope,sans-serif;
+}
+
+button,input,textarea,select{
+  font:inherit;
+}
+
+button{
+  color:inherit;
+  cursor:pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible{
+  outline:2px solid var(--gold);
+  outline-offset:4px;
+}
+
+#world{
+  position:fixed;
+  inset:0;
+}
+
+#world canvas{
+  display:block;
+  width:100%;
+  height:100%;
+  touch-action:none;
+}
+
+#vignette{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  background:radial-gradient(
+    ellipse at center,
+    transparent 48%,
+    rgba(5,10,28,.12) 78%,
+    rgba(5,10,28,.39) 100%
+  );
+}
+
+#header{
+  position:fixed;
+  top:34px;
+  left:40px;
+  pointer-events:none;
+  text-shadow:0 3px 24px #10182f;
+}
+
+.eyebrow{
+  color:var(--gold);
+  font-size:10px;
+  letter-spacing:5px;
+  text-transform:uppercase;
+}
+
+h1,h2,h3,p{
+  margin:0;
+}
+
+h1{
+  font-family:"Cormorant Garamond",serif;
+  font-weight:500;
+  font-size:clamp(27px,3vw,46px);
+  letter-spacing:2px;
+  line-height:1.15;
+  margin-top:7px;
+}
+
+.subtitle{
+  font-family:"Cormorant Garamond",serif;
+  font-size:18px;
+  font-style:italic;
+  opacity:.9;
+  margin-top:7px;
+}
+
+.glass{
+  background:linear-gradient(
+    145deg,
+    rgba(25,34,61,.82),
+    rgba(10,17,36,.68)
+  );
+  border:1px solid var(--line);
+  backdrop-filter:blur(22px);
+  -webkit-backdrop-filter:blur(22px);
+  box-shadow:0 15px 55px #050a201f;
+}
+
+#tools{
+  position:fixed;
+  right:32px;
+  top:32px;
+  display:flex;
+  gap:9px;
+  align-items:center;
+}
+
+.icon{
+  width:46px;
+  height:46px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  font-size:20px;
+  transition:.3s;
+}
+
+.icon:hover{
+  background:#24334b;
+  border-color:var(--gold);
+  transform:translateY(-3px);
+}
+
+:is(#quality,#season,#language){
+  border-radius:30px;
+  color:var(--ivory);
+  height:46px;
+  padding:0 15px;
+  font-size:11px;
+}
+
+option{
+  color:#fff;
+  background:#152440;
+}
+
+#navigation{
+  position:fixed;
+  left:32px;
+  top:50%;
+  transform:translateY(-50%);
+  padding:8px;
+  border-radius:23px;
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+}
+
+.nav-button{
+  border:0;
+  background:transparent;
+  padding:13px 15px;
+  text-align:left;
+  font-size:11px;
+  border-radius:15px;
+  color:var(--muted);
+  transition:.25s;
+}
+
+.nav-button:hover{
+  background:#ffffff12;
+  color:var(--gold);
+}
+
+.nav-button span{
+  display:inline-block;
+  width:25px;
+  color:var(--gold);
+  font-size:16px;
+}
+
+#bottom{
+  position:fixed;
+  bottom:36px;
+  left:50%;
+  transform:translateX(-50%);
+  text-align:center;
+  width:min(95vw,650px);
+}
+
+#hint{
+  font-size:11px;
+  letter-spacing:1px;
+  color:#fff5dfcf;
+  text-shadow:0 2px 8px #000;
+  margin-bottom:18px;
+}
+
+.primary{
+  background:linear-gradient(
+    115deg,
+    #d6b27a,
+    #f4dfb5,
+    #d8b579
+  );
+  color:#2c251e;
+  border:1px solid #fff1cf;
+  border-radius:50px;
+  padding:17px 34px;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:2px;
+  box-shadow:0 6px 36px #eaca8738;
+  transition:.3s;
+}
+
+.primary:hover{
+  transform:translateY(-3px);
+  box-shadow:0 10px 45px #eaca8766;
+}
+
+.secondary{
+  border:1px solid var(--line);
+  background:#ffffff08;
+  padding:14px 20px;
+  border-radius:40px;
+  color:var(--gold);
+  font-size:12px;
+}
+
+#counter{
+  position:fixed;
+  bottom:35px;
+  right:36px;
+  text-align:right;
+  pointer-events:none;
+  text-shadow:0 2px 12px #10182f;
+}
+
+#count{
+  display:block;
+  font-family:"Cormorant Garamond",serif;
+  color:var(--gold);
+  font-size:36px;
+}
+
+#counter small{
+  font-size:10px;
+  letter-spacing:2px;
+}
+
+#location{
+  position:fixed;
+  left:36px;
+  bottom:36px;
+  font-size:10px;
+  letter-spacing:3px;
+  color:var(--gold);
+  pointer-events:none;
+}
+
+dialog{
+  border:1px solid var(--line);
+  border-radius:27px;
+  color:var(--ivory);
+  padding:28px;
+  width:min(440px,93vw);
+  max-height:90dvh;
+  overflow:auto;
+  background:#101a32ee;
+  backdrop-filter:blur(28px);
+  box-shadow:0 25px 110px #0007;
+}
+
+dialog::backdrop{
+  background:#060c20a0;
+  backdrop-filter:blur(5px);
+}
+
+dialog h2{
+  font:500 37px "Cormorant Garamond",serif;
+  color:var(--gold);
+  margin-bottom:8px;
+}
+
+dialog p{
+  font-size:12px;
+  line-height:1.9;
+  color:var(--muted);
+}
+
+.close{
+  position:absolute;
+  right:18px;
+  top:18px;
+  border:1px solid var(--line);
+  background:transparent;
+  width:32px;
+  height:32px;
+  border-radius:50%;
+}
+
+label{
+  display:block;
+  font-size:11px;
+  letter-spacing:1px;
+  color:var(--gold);
+  margin:17px 0 8px;
+}
+
+.detail-note{
+  margin-top:7px;
+  font-size:10px;
+  line-height:1.6;
+  letter-spacing:.25px;
+  color:rgba(255,245,223,.52);
+}
+
+input,textarea,.field{
+  width:100%;
+  padding:13px 15px;
+  border:1px solid var(--line);
+  border-radius:13px;
+  color:var(--ivory);
+  background:#ffffff08;
+  outline:none;
+  font-size:13px;
+}
+
+textarea{
+  resize:vertical;
+  min-height:100px;
+}
+
+#preview{
+  height:155px;
+  border-radius:18px;
+  overflow:hidden;
+  margin-top:15px;
+  background:radial-gradient(
+    ellipse,
+    #62749655,
+    #0d152b11
+  );
+}
+
+#preview canvas{
+  width:100%;
+  height:100%;
+}
+
+#colors{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+.swatch{
+  width:30px;
+  height:30px;
+  border:2px solid #ffffff26;
+  border-radius:50%;
+  transition:.2s;
+}
+
+.swatch.active{
+  transform:scale(1.15);
+  border-color:#fff;
+  box-shadow:0 0 14px #fff3;
+}
+
+.full{
+  width:100%;
+  margin-top:20px;
+}
+
+#results{
+  display:grid;
+  gap:10px;
+  margin-top:16px;
+}
+
+.result{
+  background:#ffffff08;
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:14px;
+  text-align:left;
+}
+
+.result strong{
+  display:block;
+  color:var(--gold);
+  font-size:12px;
+  margin-bottom:6px;
+}
+
+.result span{
+  font-size:12px;
+  line-height:1.7;
+  overflow-wrap:anywhere;
+}
+
+#wishText{
+  font:italic 28px "Cormorant Garamond",serif;
+  color:var(--ivory);
+  line-height:1.6;
+  margin:24px 0;
+  overflow-wrap:anywhere;
+  white-space:pre-wrap;
+}
+
+#toast{
+  position:fixed;
+  bottom:125px;
+  left:50%;
+  transform:translate(-50%,20px);
+  padding:15px 25px;
+  font-size:12px;
+  border-radius:25px;
+  opacity:0;
+  pointer-events:none;
+  transition:.35s;
+  max-width:90vw;
+  text-align:center;
+  z-index:20;
+}
+
+#toast.show{
+  opacity:1;
+  transform:translate(-50%,0);
+}
+
+#loading{
+  position:fixed;
+  inset:0;
+  background:radial-gradient(
+    ellipse at 50% 40%,
+    #26375a,
+    #10182f 65%
+  );
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  z-index:100;
+  transition:opacity 1.1s;
+  text-align:center;
+  padding:25px;
+}
+
+#loading .symbol{
+  font-size:51px;
+  color:var(--gold);
+  animation:pulse 2.1s infinite ease-in-out;
+}
+
+#loading p{
+  font-size:11px;
+  letter-spacing:3px;
+  color:var(--muted);
+  margin-top:18px;
+  max-width:600px;
+  line-height:1.8;
+}
+
+@keyframes pulse{
+  50%{opacity:.45;transform:scale(.88)}
+}
+
+@media(max-width:700px){
+  #header{
+    left:18px;
+    top:20px;
+  }
+
+  #header .eyebrow{
+    font-size:8px;
+    letter-spacing:3px;
+  }
+
+  h1{
+    font-size:24px;
+  }
+
+  .subtitle{
+    font-size:13px;
+  }
+
+  #tools{
+    top:105px;
+    right:15px;
+    flex-direction:column;
+  }
+
+  .icon{
+    width:40px;
+    height:40px;
+  }
+
+  :is(#quality,#season,#language){
+    width:65px;
+    padding:0 5px;
+    font-size:10px;
+    height:38px;
+  }
+
+  #navigation{
+    left:12px;
+  }
+
+  .nav-button{
+    padding:11px 8px;
+    font-size:0;
+  }
+
+  .nav-button span{
+    width:22px;
+    text-align:center;
+    font-size:18px;
+  }
+
+  #counter{
+    bottom:15px;
+    right:15px;
+  }
+
+  #count{
+    font-size:24px;
+  }
+
+  #counter small{
+    font-size:8px;
+  }
+
+  #location{
+    display:none;
+  }
+
+  #bottom{
+    bottom:55px;
+  }
+
+  #hint{
+    font-size:10px;
+  }
+
+  .primary{
+    padding:15px 24px;
+  }
+}
+
+/* Persian: Vazirmatn, joined letters (no tracking), mirrored layout */
+html[lang="fa"] *{font-family:Vazirmatn,Manrope,sans-serif !important;letter-spacing:0 !important;text-transform:none !important}
+html[lang="fa"] h1,html[lang="fa"] h2{font-weight:500}
+html[dir="rtl"] #header{left:auto;right:40px;text-align:right}
+html[dir="rtl"] #tools{right:auto;left:32px}
+html[dir="rtl"] #navigation{left:auto;right:32px}
+html[dir="rtl"] #location{left:auto;right:36px}
+html[dir="rtl"] #counter{right:auto;left:36px;text-align:left}
+html[dir="rtl"] .close{right:auto;left:18px}
+html[dir="rtl"] .nav-button,html[dir="rtl"] .result{text-align:right}
+html[dir="rtl"] #wishId,html[dir="rtl"] #wishMeta{direction:rtl}
+@media(max-width:700px){
+  html[dir="rtl"] #header{right:18px;left:auto}
+  html[dir="rtl"] #tools{left:15px;right:auto}
+  html[dir="rtl"] #navigation{right:12px;left:auto}
+  html[dir="rtl"] #counter{left:15px;right:auto}
+}
+</style>
+</head>
+
+<body>
+
+<div id="world"></div>
+<div id="vignette"></div>
+
+<header id="header">
+  <div class="eyebrow">Asteria · Beyond the horizon</div>
+  <h1>THE ISLAND OF WISHES</h1>
+  <p class="subtitle">Somewhere in the world, your wish has a home.</p>
+</header>
+
+<div id="tools">
+  <button class="icon glass" id="dayNight"
+          aria-label="Automatic local daylight" title="Automatic local daylight · click for a manual preview">◎</button>
+
+  <button class="icon glass" id="searchButton"
+          aria-label="Search wishes" title="Search wishes">⌕</button>
+
+  <button class="icon glass" id="rotateButton"
+          aria-label="Toggle rotation" title="Auto rotation">↻</button>
+
+  <select id="language" class="glass" aria-label="Language">
+    <option value="en">English</option>
+    <option value="fa">فارسی</option>
+  </select>
+  <select id="season" class="glass" aria-label="Season">
+    <option value="spring">🌸 Spring</option>
+    <option value="summer">☀️ Summer</option>
+    <option value="autumn">🍂 Autumn</option>
+    <option value="winter">❄️ Winter</option>
+  </select>
+
+  <select id="quality" class="glass" aria-label="Graphics quality">
+    <option value="low">Low</option>
+    <option value="medium">Medium</option>
+    <option value="high">High</option>
+  </select>
+</div>
+
+<nav id="navigation" class="glass">
+  <button class="nav-button" data-view="island" title="The Island">
+    <span>◇</span>The Island
+  </button>
+
+  <button class="nav-button" data-view="tree" title="Wishing Tree">
+    <span>✿</span>Wishing Tree
+  </button>
+
+  <button class="nav-button" data-view="locks" title="Wish Locks">
+    <span>♧</span>Wish Locks
+  </button>
+
+  <button class="nav-button" data-view="pavilion" title="Pavilion">
+    <span>⌂</span>Pavilion
+  </button>
+
+  <button class="nav-button" data-view="below" title="Beneath the Island">
+    <span>▽</span>Beneath
+  </button>
+
+  <button class="nav-button" data-view="above" title="Aerial View">
+    <span>△</span>Aerial View
+  </button>
+</nav>
+
+<div id="bottom">
+  <div id="hint">
+    Drag to explore · Scroll to zoom · Select a lock to read its wish
+  </div>
+  <button class="primary" id="createButton">
+    ♡ &nbsp; MAKE A WISH
+  </button>
+</div>
+
+<div id="location">✧ &nbsp; ASTERIA ISLAND</div>
+
+<div id="counter">
+  <span id="count">0</span>
+  <small>LOCKS ON THIS ISLAND</small>
+</div>
+
+<dialog id="studio">
+  <button class="close" data-close aria-label="Close">×</button>
+
+  <h2>Leave a little hope</h2>
+  <p>Create a lock and give your wish a place on Asteria.</p>
+
+  <div id="preview"></div>
+
+  <form id="wishForm">
+    <label for="author">YOUR NAME</label>
+    <input id="author" maxlength="45" required
+           dir="auto" placeholder="Your name or a nickname">
+
+    <label for="message">YOUR WISH</label>
+    <textarea id="message" maxlength="500" required dir="auto"
+              placeholder="What does your heart wish for?"></textarea>
+
+    <label for="wishDate">Date · optional</label>
+    <input id="wishDate" type="date">
+
+    <label>LOCK COLOR</label>
+    <div id="colors"></div>
+
+    <label for="shape">LOCK DESIGN</label>
+    <select class="field" id="shape">
+      <option value="classic">Classic</option>
+      <option value="heart">Heart</option>
+      <option value="round">Round</option>
+      <option value="royal">Royal</option>
+      <option value="star">Star</option>
+      <option value="diamond">Diamond</option>
+      <option value="hexagon">Hexagon</option>
+      <option value="shield">Shield</option>
+      <option value="oval">Oval</option>
+      <option value="moon">Crescent Moon</option>
+      <option value="flower">Flower</option>
+      <option value="clover">Four-Leaf Clover</option>
+      <option value="cloud">Cloud</option>
+      <option value="crown">Crown</option>
+      <option value="butterfly">Butterfly</option>
+      <option value="leaf">Leaf</option>
+    </select>
+
+    <label for="material">MATERIAL</label>
+    <select class="field" id="material">
+      <option value="gold">Polished Gold</option>
+      <option value="silver">Sterling Silver</option>
+      <option value="roseGold">Rose Gold</option>
+      <option value="platinum">Brushed Platinum</option>
+      <option value="enamel">Glossy Enamel</option>
+      <option value="crystal">Translucent Crystal</option>
+    </select>
+
+    <label for="detail">DECORATIVE DETAIL</label>
+    <select class="field" id="detail">
+      <option value="none">Minimal · No Decoration</option>
+      <option value="crystal">Crystal Centerpiece</option>
+      <option value="celestial">Celestial Stars</option>
+      <option value="floral">Floral Relief</option>
+      <option value="pearls">Pearl Border</option>
+      <option value="sakura">Sakura Blossom</option>
+      <option value="twinHearts">Twin Hearts</option>
+      <option value="starburst">Starburst Sparkle</option>
+      <option value="heart">Tiny Heart Emblem</option>
+      <option value="stardust">Stardust Trail</option>
+      <option value="crown">Royal Crest</option>
+    </select>
+    <p class="detail-note">Fine, miniature ornaments with a soft engraved finish.</p>
+
+    <p style="margin-top:14px">
+      Preview edition: your wish is stored in this browser.
+    </p>
+
+    <label style="display:flex;gap:10px;align-items:center;margin-top:14px;text-transform:none;letter-spacing:0">
+      <input id="remindToggle" type="checkbox" style="width:auto">
+      Remind me by email to check if my wish came true
+    </label>
+    <div id="remindFields" hidden>
+      <label for="remindEmail">Your email</label>
+      <input id="remindEmail" class="field" type="email" autocomplete="email" placeholder="name@example.com">
+      <label for="remindDate">Remind me on</label>
+      <input id="remindDate" class="field" type="date">
+    </div>
+
+    <p id="formError" role="alert" style="color:#ffadad"></p>
+
+    <button type="submit" class="primary full">
+      ATTACH MY LOCK
+    </button>
+  </form>
+</dialog>
+
+<dialog id="searchDialog">
+  <button class="close" data-close aria-label="Close">×</button>
+  <h2>Find a wish</h2>
+  <p>Search by name, message or lock number.</p>
+  <label for="query">SEARCH</label>
+  <input id="query" dir="auto" placeholder="Search this island...">
+  <div id="results"></div>
+</dialog>
+
+<dialog id="wishDialog">
+  <button class="close" data-close aria-label="Close">×</button>
+  <div class="eyebrow" id="wishId"></div>
+  <h2 id="wishName" dir="auto"></h2>
+  <div id="wishText" dir="auto"></div>
+  <p id="wishMeta"></p>
+  <p id="wishReminder" hidden style="margin:0 0 12px;font-size:13px"></p>
+  <figure style="margin:0 0 14px;text-align:center">
+    <img id="wishQr" alt="QR code of this lock" style="width:220px;max-width:100%;border-radius:10px;background:#fff">
+    <figcaption id="qrNote" style="font-size:12px;opacity:.75">Scan to read this wish · <a id="qrSave" style="color:inherit">Save QR</a></figcaption>
+  </figure>
+  <button class="secondary full" id="locateWish">
+    View this lock
+  </button>
+</dialog>
+
+<div id="toast" class="glass" role="status"></div>
+
+<div id="loading">
+  <div class="symbol">✧</div>
+  <h1>THE ISLAND OF WISHES</h1>
+  <p id="loadingText">CREATING THE WORLD OF ASTERIA</p>
+</div>
+
+<script>
+window.addEventListener("error",function(event){
+  const text=document.getElementById("loadingText");
+
+  if(text && document.getElementById("loading").style.display!=="none"){
+    text.textContent="Unable to start the scene: "+
+      (event.message || "Check your connection and WebGL support.");
+  }
+});
+
+window.addEventListener("unhandledrejection",function(event){
+  const text=document.getElementById("loadingText");
+  if(text){
+    text.textContent="Loading failed: "+String(event.reason);
+  }
+});
+</script>
+
+<script type="module">
+import * as THREE from "three";
+import {OrbitControls} from "three/addons/controls/OrbitControls.js";
+import {Water} from "three/addons/objects/Water.js";
+import {ImprovedNoise} from "three/addons/math/ImprovedNoise.js";
+import {RoundedBoxGeometry}
+  from "three/addons/geometries/RoundedBoxGeometry.js";
+import {mergeGeometries}
+  from "three/addons/utils/BufferGeometryUtils.js";
+
+/* --------------------------------------------------
+   GENERAL UTILITIES
+-------------------------------------------------- */
+
+const $=id=>document.getElementById(id);
+
+const PI=Math.PI;
+const TAU=PI*2;
+const V=(x=0,y=0,z=0)=>new THREE.Vector3(x,y,z);
+const C=color=>new THREE.Color(color);
+
+let seed=182746;
+
+function random(){
+  seed=(Math.imul(1664525,seed)+1013904223)>>>0;
+  return seed/4294967296;
+}
+
+const range=(a,b)=>a+(b-a)*random();
+const choice=array=>array[Math.floor(random()*array.length)];
+
+const noiseGenerator=new ImprovedNoise();
+
+function noise(x,y,z){
+  return noiseGenerator.noise(x,y,z);
+}
+
+function fbm(x,y,z,octaves=5){
+  let value=0;
+  let amplitude=.5;
+  let frequency=1;
+
+  for(let i=0;i<octaves;i++){
+    value+=amplitude*noise(
+      x*frequency,
+      y*frequency,
+      z*frequency
+    );
+
+    frequency*=2.07;
+    amplitude*=.52;
+  }
+
+  return value;
+}
+
+function polar(radius,angle,y=0){
+  return V(
+    Math.cos(angle)*radius,
+    y,
+    Math.sin(angle)*radius
+  );
+}
+
+function makeTexture(size,draw){
+  const canvas=document.createElement("canvas");
+  canvas.width=canvas.height=size;
+
+  const ctx=canvas.getContext("2d");
+  draw(ctx,size);
+
+  const texture=new THREE.CanvasTexture(canvas);
+
+  texture.colorSpace=THREE.SRGBColorSpace;
+  texture.anisotropy=4;
+
+  return texture;
+}
+
+function pbr(color,roughness=.8,metalness=0,extra={}){
+  return new THREE.MeshStandardMaterial({
+    color,
+    roughness,
+    metalness,
+    ...extra
+  });
+}
+
+/* --------------------------------------------------
+   RENDERER AND CAMERA
+-------------------------------------------------- */
+
+const mobile=matchMedia("(max-width: 760px)").matches;
+
+let quality=mobile?"low":"high";
+
+$("quality").value=quality;
+
+const scene=new THREE.Scene();
+
+scene.fog=new THREE.FogExp2(0x9d98ba,.009);
+
+const camera=new THREE.PerspectiveCamera(
+  43,
+  innerWidth/innerHeight,
+  .035,
+  1300
+);
+
+camera.position.set(12,7,35);
+
+const renderer=new THREE.WebGLRenderer({
+  antialias:!mobile,
+  powerPreference:"high-performance"
+});
+
+renderer.setSize(innerWidth,innerHeight);
+renderer.setPixelRatio(Math.min(devicePixelRatio,mobile?1.15:1.7));
+
+renderer.outputColorSpace=THREE.SRGBColorSpace;
+renderer.toneMapping=THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure=1.05;
+
+renderer.shadowMap.enabled=true;
+renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+
+$("world").appendChild(renderer.domElement);
+
+const controls=new OrbitControls(camera,renderer.domElement);
+
+controls.target.set(0,.5,0);
+controls.enableDamping=true;
+controls.dampingFactor=.065;
+controls.rotateSpeed=.52;
+controls.zoomSpeed=.85;
+controls.panSpeed=.65;
+controls.minDistance=.36;
+controls.maxDistance=145;
+controls.minPolarAngle=.015;
+controls.maxPolarAngle=PI-.025;
+controls.autoRotate=true;
+controls.autoRotateSpeed=.22;
+controls.zoomToCursor=true;
+
+const world=new THREE.Group();
+scene.add(world);
+
+function mesh(geometry,material,parent=world,shadow=true){
+  const object=new THREE.Mesh(geometry,material);
+
+  object.castShadow=shadow;
+  object.receiveShadow=true;
+
+  parent.add(object);
+
+  return object;
+}
+
+function batch(geometry,material,transforms,parent=world,shadow=true){
+  const object=new THREE.InstancedMesh(
+    geometry,
+    material,
+    transforms.length
+  );
+
+  const dummy=new THREE.Object3D();
+
+  transforms.forEach((item,index)=>{
+    dummy.position.copy(item.position);
+
+    dummy.rotation.set(0,0,0);
+    dummy.scale.set(1,1,1);
+
+    if(item.rotation){
+      dummy.rotation.set(...item.rotation);
+    }
+
+    if(item.quaternion){
+      dummy.quaternion.copy(item.quaternion);
+    }
+
+    if(item.scale){
+      dummy.scale.copy(item.scale);
+    }
+
+    dummy.updateMatrix();
+
+    object.setMatrixAt(index,dummy.matrix);
+
+    if(item.color!==undefined){
+      object.setColorAt(index,C(item.color));
+    }
+  });
+
+  object.castShadow=shadow;
+  object.receiveShadow=true;
+
+  object.instanceMatrix.needsUpdate=true;
+
+  if(object.instanceColor){
+    object.instanceColor.needsUpdate=true;
+  }
+
+  object.computeBoundingSphere();
+
+  parent.add(object);
+
+  return object;
+}
+
+/* --------------------------------------------------
+   PROCEDURAL PBR SURFACE TEXTURES
+-------------------------------------------------- */
+
+function surfaceTexture(type,size=512){
+  const texture=makeTexture(size,(ctx,s)=>{
+    const image=ctx.createImageData(s,s);
+
+    for(let y=0;y<s;y++){
+      for(let x=0;x<s;x++){
+        const u=x/s;
+        const v=y/s;
+
+        const a=fbm(u*7,v*7,2,5);
+        const b=fbm(u*32,v*32,8,3);
+
+        let r,g,blue;
+
+        if(type==="rock"){
+          const strata=Math.sin(
+            v*76+a*6+noise(u*5,v*3,1)*3
+          );
+
+          const intensity=115+a*70+b*45+strata*9+range(-8,8);
+
+          r=intensity*.94;
+          g=intensity*.95;
+          blue=intensity;
+        }
+
+        if(type==="bark"){
+          const groove=fbm(u*35,v*3,6,5);
+          const line=Math.sin(u*110+groove*9+a*4);
+
+          const intensity=110+groove*80+line*18+b*20;
+
+          r=intensity;
+          g=intensity*.72;
+          blue=intensity*.57;
+        }
+
+        if(type==="stone"){
+          const intensity=165+a*45+b*26+range(-8,8);
+
+          r=intensity;
+          g=intensity*.98;
+          blue=intensity*.95;
+        }
+
+        if(type==="moss"){
+          const intensity=105+a*85+b*45;
+
+          r=intensity*.76;
+          g=intensity;
+          blue=intensity*.59;
+        }
+
+        const index=(y*s+x)*4;
+
+        image.data[index]=r;
+        image.data[index+1]=g;
+        image.data[index+2]=blue;
+        image.data[index+3]=255;
+      }
+    }
+
+    ctx.putImageData(image,0,0);
+  });
+
+  texture.wrapS=texture.wrapT=THREE.RepeatWrapping;
+
+  return texture;
+}
+
+const rockTexture=surfaceTexture("rock");
+const barkTexture=surfaceTexture("bark");
+const stoneTexture=surfaceTexture("stone");
+const mossTexture=surfaceTexture("moss",256);
+
+rockTexture.repeat.set(9,4);
+barkTexture.repeat.set(2,3);
+stoneTexture.repeat.set(1.5,1.5);
+mossTexture.repeat.set(8,8);
+
+const rockMaterial=pbr(0x9998a3,.95,.015,{
+  map:rockTexture,
+  bumpMap:rockTexture,
+  bumpScale:.13,
+  vertexColors:true,
+  side:THREE.DoubleSide
+});
+
+const barkMaterial=pbr(0x95705e,.94,0,{
+  map:barkTexture,
+  bumpMap:barkTexture,
+  bumpScale:.08,
+  side:THREE.DoubleSide
+});
+
+const stoneMaterial=pbr(0xc7c2bb,.64,.045,{
+  map:stoneTexture,
+  bumpMap:stoneTexture,
+  bumpScale:.035
+});
+
+const mossMaterial=pbr(0x799075,.98,0,{
+  map:mossTexture,
+  bumpMap:mossTexture,
+  bumpScale:.06
+});
+
+const bronze=pbr(0xb28b57,.32,.82);
+const darkBronze=pbr(0x765638,.46,.76);
+const copper=pbr(0xb77948,.36,.72);
+const gold=pbr(0xe8bd72,.28,.84);
+const wood=pbr(0x825039,.76,.02,{
+  map:barkTexture,
+  bumpMap:barkTexture,
+  bumpScale:.025
+});
+
+/* --------------------------------------------------
+   CINEMATIC LIGHTING
+-------------------------------------------------- */
+
+const hemisphere=new THREE.HemisphereLight(
+  0xffdfed,
+  0x493d55,
+  1.75
+);
+
+scene.add(hemisphere);
+
+const sun=new THREE.DirectionalLight(0xffd5ac,2.5);
+
+sun.position.set(-26,20,-18);
+sun.castShadow=true;
+
+sun.shadow.mapSize.set(
+  mobile?1024:2048,
+  mobile?1024:2048
+);
+
+Object.assign(sun.shadow.camera,{
+  left:-18,
+  right:18,
+  top:18,
+  bottom:-18,
+  near:1,
+  far:85
+});
+
+sun.shadow.camera.updateProjectionMatrix();
+
+sun.shadow.bias=-.00018;
+sun.shadow.normalBias=.022;
+sun.shadow.radius=3;
+
+scene.add(sun);
+
+const moonLight=new THREE.DirectionalLight(
+  0xabc9ff,
+  1.15
+);
+
+moonLight.position.set(20,28,15);
+scene.add(moonLight);
+
+const rimLight=new THREE.DirectionalLight(0xf7acc9,.72);
+rimLight.position.set(-12,6,-22);
+scene.add(rimLight);
+
+/* --------------------------------------------------
+   PROCEDURAL ATMOSPHERIC SKY
+-------------------------------------------------- */
+
+const skyUniforms={
+  time:{value:0},
+  night:{value:.16},
+  cloudSteps:{value:mobile?5:11},
+  sunDir:{value:V(-.65,.22,-.72).normalize()},
+  moonDir:{value:V(.22,.32,-.92).normalize()}
+};
+
+const skyMaterial=new THREE.ShaderMaterial({
+  uniforms:skyUniforms,
+  side:THREE.BackSide,
+  depthWrite:false,
+  fog:false,
+
+  vertexShader:`
+    varying vec3 vWorldPosition;
+
+    void main(){
+      vec4 world=modelMatrix*vec4(position,1.0);
+      vWorldPosition=world.xyz;
+
+      gl_Position=projectionMatrix*viewMatrix*world;
+
+      gl_Position.z=gl_Position.w*.999999;
+    }
+  `,
+
+  fragmentShader:`
+    varying vec3 vWorldPosition;
+
+    uniform float time;
+    uniform float night;
+    uniform float cloudSteps;
+
+    uniform vec3 sunDir;
+    uniform vec3 moonDir;
+
+    float hash(vec3 p){
+      p=fract(p*.1031);
+      p+=dot(p,p.yzx+33.33);
+      return fract((p.x+p.y)*p.z);
+    }
+
+    float n3(vec3 p){
+      vec3 i=floor(p);
+      vec3 f=fract(p);
+
+      f=f*f*(3.0-2.0*f);
+
+      return mix(
+        mix(
+          mix(hash(i),hash(i+vec3(1,0,0)),f.x),
+          mix(hash(i+vec3(0,1,0)),
+              hash(i+vec3(1,1,0)),f.x),
+          f.y
+        ),
+        mix(
+          mix(hash(i+vec3(0,0,1)),
+              hash(i+vec3(1,0,1)),f.x),
+          mix(hash(i+vec3(0,1,1)),
+              hash(i+vec3(1,1,1)),f.x),
+          f.y
+        ),
+        f.z
+      );
+    }
+
+    float cloudsNoise(vec3 p){
+      float total=0.0;
+
+      total+=.53*n3(p);
+      p=p*2.03+vec3(2.3,7.1,3.7);
+
+      total+=.27*n3(p);
+      p=p*2.07+vec3(5.6,2.3,1.8);
+
+      total+=.135*n3(p);
+
+      return total;
+    }
+
+    void main(){
+      vec3 d=normalize(vWorldPosition-cameraPosition);
+
+      float h=clamp(d.y,0.0,1.0);
+
+      vec3 horizon=mix(
+        vec3(1.00,.61,.49),
+        vec3(.14,.18,.37),
+        night
+      );
+
+      vec3 middle=mix(
+        vec3(.54,.39,.68),
+        vec3(.035,.055,.17),
+        night
+      );
+
+      vec3 zenith=mix(
+        vec3(.105,.19,.39),
+        vec3(.005,.010,.04),
+        night
+      );
+
+      vec3 sky=mix(
+        horizon,
+        middle,
+        smoothstep(-.08,.35,h)
+      );
+
+      sky=mix(
+        sky,
+        zenith,
+        smoothstep(.24,.92,h)
+      );
+
+      float sun=max(dot(d,sunDir),0.0);
+
+      sky+=vec3(1.0,.49,.23)*
+           pow(sun,13.0)*.65*(1.0-night);
+
+      sky+=vec3(1.0,.72,.42)*
+           pow(sun,420.0)*.65*(1.0-night);
+
+      float moonDistance=length(d-moonDir);
+
+      float moon=1.0-smoothstep(
+        .039,.0405,moonDistance
+      );
+
+      float crater=n3(d*230.0)*.22+
+                   n3(d*490.0)*.08;
+
+      sky+=vec3(.81,.84,1.0)*
+        exp(-moonDistance*10.0)*.27;
+
+      sky=mix(
+        sky,
+        vec3(1.65,1.56,1.39)*(1.0-crater),
+        moon
+      );
+
+      vec3 starCell=floor(d*740.0);
+
+      float star=step(.9986,hash(starCell));
+
+      star*=1.0-smoothstep(
+        .08,.29,length(fract(d*740.0)-.5)
+      );
+
+      sky+=vec3(star)*smoothstep(.08,.48,h)*
+           (.12+night*.85);
+
+      if(d.y>.005){
+        float low=9.0/max(d.y,.025);
+        float high=15.0/max(d.y,.025);
+
+        float cloudAlpha=0.0;
+        vec3 cloudColor=vec3(0.0);
+
+        for(int i=0;i<12;i++){
+          if(float(i)>=cloudSteps) break;
+
+          float t=(float(i)+.5)/cloudSteps;
+          float distanceToCloud=mix(low,high,t);
+
+          vec3 p=d*distanceToCloud*.105;
+
+          p.x+=time*.006;
+          p.z+=time*.003;
+
+          float density=cloudsNoise(p);
+
+          density-=abs(t-.5)*.29;
+          density=smoothstep(.40,.66,density);
+
+          float lighting=.57+.43*t;
+
+          vec3 shadowCloud=mix(
+            vec3(.53,.39,.55),
+            vec3(.075,.09,.18),
+            night
+          );
+
+          vec3 lightCloud=mix(
+            vec3(1.0,.72,.60),
+            vec3(.24,.28,.42),
+            night
+          );
+
+          vec3 localColor=mix(
+            shadowCloud,
+            lightCloud,
+            lighting
+          );
+
+          localColor+=vec3(.42,.22,.12)*
+            pow(sun,5.0)*(1.0-night);
+
+          float alpha=density*(2.4/cloudSteps);
+
+          cloudColor+=(1.0-cloudAlpha)*
+                      alpha*localColor;
+
+          cloudAlpha+=(1.0-cloudAlpha)*alpha;
+        }
+
+        cloudAlpha*=smoothstep(.005,.11,d.y);
+
+        sky=sky*(1.0-cloudAlpha)+
+            cloudColor*smoothstep(.005,.11,d.y);
+      }
+
+      if(d.y<0.0){
+        sky=mix(
+          horizon,
+          vec3(.07,.13,.22),
+          smoothstep(0.0,.55,-d.y)
+        );
+      }
+
+      gl_FragColor=vec4(sky,1.0);
+
+      #include <tonemapping_fragment>
+      #include <colorspace_fragment>
+    }
+  `
+});
+
+const sky=new THREE.Mesh(
+  new THREE.SphereGeometry(920,48,32),
+  skyMaterial
+);
+
+sky.frustumCulled=false;
+sky.renderOrder=-1000;
+scene.add(sky);
+
+/* --------------------------------------------------
+   REFLECTIVE OPEN OCEAN
+-------------------------------------------------- */
+
+const SEA=-14;
+
+function makeWaterNormals(){
+  const size=256;
+  const pixels=new Uint8Array(size*size*4);
+  const heights=new Float32Array(size*size);
+
+  for(let y=0;y<size;y++){
+    for(let x=0;x<size;x++){
+      let value=0;
+
+      for(let k=0;k<15;k++){
+        const a=2+k%5;
+        const b=3+(k*7)%13;
+
+        value+=Math.sin(
+          TAU*(a*x/size+b*y/size)+k*1.71
+        )/(k+2);
+
+        value+=Math.cos(
+          TAU*(b*x/size-a*y/size)+k*.89
+        )/(k+3);
+      }
+
+      heights[y*size+x]=value;
+    }
+  }
+
+  for(let y=0;y<size;y++){
+    for(let x=0;x<size;x++){
+      const index=(y*size+x)*4;
+
+      const dx=
+        heights[y*size+(x+1)%size]-
+        heights[y*size+(x+size-1)%size];
+
+      const dy=
+        heights[((y+1)%size)*size+x]-
+        heights[((y+size-1)%size)*size+x];
+
+      const normal=V(-dx*3,-dy*3,1).normalize();
+
+      pixels[index]=(normal.x*.5+.5)*255;
+      pixels[index+1]=(normal.y*.5+.5)*255;
+      pixels[index+2]=(normal.z*.5+.5)*255;
+      pixels[index+3]=255;
+    }
+  }
+
+  const tex=new THREE.DataTexture(
+    pixels,size,size,THREE.RGBAFormat
+  );
+
+  tex.wrapS=tex.wrapT=THREE.RepeatWrapping;
+  tex.generateMipmaps=true;
+  tex.minFilter=THREE.LinearMipmapLinearFilter;
+  tex.magFilter=THREE.LinearFilter;
+  tex.needsUpdate=true;
+
+  return tex;
+}
+
+const waterNormals=makeWaterNormals();
+
+const oceanGeometry=new THREE.PlaneGeometry(
+  1500,1500,
+  mobile?95:175,
+  mobile?95:175
+);
+
+const oceanPositions=oceanGeometry.attributes.position;
+
+for(let i=0;i<oceanPositions.count;i++){
+  const x=oceanPositions.getX(i)/750;
+  const y=oceanPositions.getY(i)/750;
+
+  oceanPositions.setX(i,Math.sign(x)*x*x*750);
+  oceanPositions.setY(i,Math.sign(y)*y*y*750);
+}
+
+oceanGeometry.computeBoundingSphere();
+
+const ocean=new Water(oceanGeometry,{
+  textureWidth:mobile?256:768,
+  textureHeight:mobile?256:768,
+  waterNormals,
+  sunDirection:skyUniforms.sunDir.value.clone(),
+  sunColor:0xffdfbb,
+  waterColor:0x164b68,
+  distortionScale:3.1,
+  fog:true,
+  alpha:1
+});
+
+ocean.rotation.x=-PI/2;
+ocean.position.y=SEA;
+
+ocean.material.uniforms.size.value=1.65;
+
+scene.add(ocean);
+
+function updateOcean(time){
+  ocean.material.uniforms.time.value=time*.48;
+
+  for(let i=0;i<oceanPositions.count;i++){
+    const x=oceanPositions.getX(i);
+    const z=-oceanPositions.getY(i);
+
+    const wave=
+      Math.sin(x*.37+z*.14+time*.92)*.105+
+      Math.sin(z*.62-x*.21-time*1.16)*.067+
+      Math.sin(x*.93+z*.73+time*1.38)*.034+
+      Math.sin(z*.078+x*.048+time*.43)*.18;
+
+    oceanPositions.setZ(i,wave);
+  }
+
+  oceanPositions.needsUpdate=true;
+}
+
+/* --------------------------------------------------
+   DISTANT GEOLOGICAL MOUNTAIN RANGES
+-------------------------------------------------- */
+
+const mountainLayers=[];
+
+function mountainRange(radius,height,baseColor,offset){
+  const segments=mobile?210:380;
+  const levels=17;
+
+  const vertices=[];
+  const colors=[];
+  const indices=[];
+
+  for(let j=0;j<=levels;j++){
+    const t=j/levels;
+
+    for(let i=0;i<=segments;i++){
+      const a=i/segments*TAU;
+      const x=Math.cos(a);
+      const z=Math.sin(a);
+
+      const broad=fbm(
+        x*3.5+offset,
+        z*3.5,
+        offset,
+        5
+      );
+
+      const ridge=1-Math.abs(
+        noise(x*8+offset,z*8,4)
+      );
+
+      const peak=Math.max(
+        .08,
+        .47+broad*.83+ridge*.22
+      );
+
+      const erosion=fbm(
+        x*19+offset,
+        z*19,
+        t*3,
+        4
+      );
+
+      const radial=radius+
+        (1-t)*height*.67+
+        broad*height*.48+
+        erosion*4;
+
+      const y=SEA-3+
+        Math.pow(t,1.11)*height*peak+
+        erosion*height*.13*t;
+
+      vertices.push(
+        x*radial,
+        y,
+        z*radial
+      );
+
+      const color=C(baseColor).multiplyScalar(
+        .58+t*.43+erosion*.23
+      );
+
+      colors.push(color.r,color.g,color.b);
+    }
+  }
+
+  for(let j=0;j<levels;j++){
+    for(let i=0;i<segments;i++){
+      const a=j*(segments+1)+i;
+      const b=a+segments+1;
+
+      indices.push(a,b,a+1,b,b+1,a+1);
+    }
+  }
+
+  const geometry=new THREE.BufferGeometry();
+
+  geometry.setAttribute(
+    "position",
+    new THREE.Float32BufferAttribute(vertices,3)
+  );
+
+  geometry.setAttribute(
+    "color",
+    new THREE.Float32BufferAttribute(colors,3)
+  );
+
+  geometry.setIndex(indices);
+  geometry.computeVertexNormals();
+
+  const material=pbr(0xffffff,1,0,{
+    side:THREE.DoubleSide,
+    vertexColors:true
+  });
+
+  const mountain=mesh(geometry,material,world,false);
+
+  mountainLayers.push(mountain);
+}
+
+mountainRange(155,49,0x958aaa,5);
+mountainRange(112,35,0x777b9d,12);
+mountainRange(78,24,0x526b86,26);
+
+/* --------------------------------------------------
+   ORGANIC FLOATING ROCK FOUNDATION
+-------------------------------------------------- */
+
+const ISLAND_RADIUS=10.8;
+const RAIL_RADIUS=10.05;
+
+function islandRadius(angle,depth){
+  const x=Math.cos(angle);
+  const z=Math.sin(angle);
+
+  const broad=fbm(x*2.2,z*2.2,depth*2,5);
+
+  const fractures=fbm(
+    x*9.7+4,
+    z*9.7,
+    depth*8.5,
+    4
+  );
+
+  const shelf=
+    .23*Math.sin(depth*46+broad*6)+
+    .12*Math.sin(depth*89+fractures*4);
+
+  const taper=
+    1-.11*depth-.89*Math.pow(depth,2.15);
+
+  return Math.max(
+    .03,
+    (
+      ISLAND_RADIUS+
+      .62*broad+
+      fractures*.54+
+      shelf*depth
+    )*taper+
+    broad*1.25*depth*(1-depth)
+  );
+}
+
+function createFoundation(parent,detail=1){
+  const segments=Math.floor(210*detail);
+  const levels=Math.floor(58*detail);
+
+  const positions=[];
+  const colors=[];
+  const uvs=[];
+  const indices=[];
+
+  for(let j=0;j<=levels;j++){
+    const depth=j/levels;
+
+    for(let i=0;i<=segments;i++){
+      const a=i/segments*TAU;
+
+      const x=Math.cos(a);
+      const z=Math.sin(a);
+
+      const geology=fbm(
+        x*4,
+        z*4,
+        depth*4,
+        5
+      );
+
+      let r=islandRadius(a,depth);
+
+      if(j===levels) r=0;
+
+      const y=-.13-
+        depth*10.35+
+        geology*1.1*Math.sin(depth*PI);
+
+      positions.push(
+        x*r+Math.sin(depth*4)*depth*.72,
+        y,
+        z*r+depth*depth*.75
+      );
+
+      const strata=Math.sin(
+        depth*62+geology*4
+      );
+
+      const darkening=.95-depth*.54;
+
+      const color=C(0xc8c5c5).multiplyScalar(
+        darkening+strata*.045+geology*.17
+      );
+
+      if(depth<.18 && geology>.02){
+        color.lerp(C(0x65784b),.43);
+      }
+
+      colors.push(color.r,color.g,color.b);
+      uvs.push(i/segments,depth);
+    }
+  }
+
+  for(let j=0;j<levels;j++){
+    for(let i=0;i<segments;i++){
+      const a=j*(segments+1)+i;
+      const b=a+segments+1;
+
+      indices.push(a,a+1,b,b,a+1,b+1);
+    }
+  }
+
+  const geometry=new THREE.BufferGeometry();
+
+  geometry.setAttribute(
+    "position",
+    new THREE.Float32BufferAttribute(positions,3)
+  );
+
+  geometry.setAttribute(
+    "color",
+    new THREE.Float32BufferAttribute(colors,3)
+  );
+
+  geometry.setAttribute(
+    "uv",
+    new THREE.Float32BufferAttribute(uvs,2)
+  );
+
+  geometry.setIndex(indices);
+  geometry.computeVertexNormals();
+
+  return mesh(geometry,rockMaterial,parent);
+}
+
+createFoundation(world,mobile?.66:1);
+
+/* Unique fractured rock outcrops */
+
+function fracturedRock(index){
+  const geometry=new THREE.IcosahedronGeometry(1,2);
+  const p=geometry.attributes.position;
+  const colorList=[];
+
+  for(let i=0;i<p.count;i++){
+    let x=p.getX(i);
+    let y=p.getY(i);
+    let z=p.getZ(i);
+
+    const irregular=fbm(
+      x*2.7+index*4.3,
+      y*2.4,
+      z*2.7,
+      4
+    );
+
+    const factor=1+irregular*.43;
+
+    x*=factor;
+    z*=factor;
+
+    y*=factor;
+    y+=Math.sin(x*6+index)*.08;
+
+    x+=Math.sign(y)*.06;
+
+    p.setXYZ(i,x,y,z);
+
+    const c=C(0xb4b2b7).multiplyScalar(
+      .82+irregular*.28+y*.09
+    );
+
+    colorList.push(c.r,c.g,c.b);
+  }
+
+  geometry.setAttribute(
+    "color",
+    new THREE.Float32BufferAttribute(colorList,3)
+  );
+
+  geometry.computeVertexNormals();
+
+  return geometry;
+}
+
+for(let variant=0;variant<9;variant++){
+  const transforms=[];
+
+  for(let i=0;i<(mobile?10:19);i++){
+    const a=range(0,TAU);
+    const depth=range(.045,.91);
+    const r=islandRadius(a,depth);
+
+    const position=polar(
+      r-.23,
+      a,
+      -.2-depth*10.1
+    );
+
+    const scale=range(.25,1.15);
+
+    transforms.push({
+      position,
+      rotation:[
+        range(-.25,.25),
+        -a+range(-.4,.4),
+        range(-.3,.3)
+      ],
+      scale:V(
+        scale*range(.7,1.3),
+        scale*range(.8,2.15),
+        scale*range(.7,1.4)
+      ),
+      color:choice([
+        0xc3c0bc,
+        0x9f9da8,
+        0xb6aea8,
+        0x888a99
+      ])
+    });
+  }
+
+  batch(fracturedRock(variant),rockMaterial,transforms);
+}
+
+/* --------------------------------------------------
+   NATURAL GROUND CAP AND PAVING
+-------------------------------------------------- */
+
+function createGround(){
+  const segments=180;
+  const rings=22;
+
+  const positions=[];
+  const uvs=[];
+  const indices=[];
+
+  for(let j=0;j<=rings;j++){
+    const t=j/rings;
+
+    for(let i=0;i<=segments;i++){
+      const a=i/segments*TAU;
+      const r=islandRadius(a,0)*t;
+
+      const x=Math.cos(a)*r;
+      const z=Math.sin(a)*r;
+
+      const y=-.115+
+        fbm(x*.63,2,z*.63,3)*.13*
+        Math.pow(t,5);
+
+      positions.push(x,y,z);
+      uvs.push(x/20+.5,z/20+.5);
+    }
+  }
+
+  for(let j=0;j<rings;j++){
+    for(let i=0;i<segments;i++){
+      const a=j*(segments+1)+i;
+      const b=a+segments+1;
+
+      indices.push(a,a+1,b,b,a+1,b+1);
+    }
+  }
+
+  const geometry=new THREE.BufferGeometry();
+
+  geometry.setAttribute(
+    "position",
+    new THREE.Float32BufferAttribute(positions,3)
+  );
+
+  geometry.setAttribute(
+    "uv",
+    new THREE.Float32BufferAttribute(uvs,2)
+  );
+
+  geometry.setIndex(indices);
+  geometry.computeVertexNormals();
+
+  mossMaterial.side=THREE.DoubleSide;
+
+  mesh(geometry,mossMaterial);
+}
+
+createGround();
+
+function createPaving(){
+  const geometries=[];
+
+  let r=1.95;
+
+  while(r<9.95){
+    const width=Math.min(range(.45,.72),9.99-r);
+    const count=Math.max(
+      12,
+      Math.round(TAU*(r+width*.5)/range(.6,.92))
+    );
+
+    const offset=range(0,.5);
+
+    for(let i=0;i<count;i++){
+      const start=i/count*TAU+offset+.003;
+      const end=(i+1)/count*TAU+offset-.003;
+
+      const r1=r+.012;
+      const r2=r+width-.012;
+
+      const shape=new THREE.Shape();
+
+      const ringPoints=[
+        [r1,start],
+        [r2,start+range(-.005,.005)],
+        [r2,(start+end)/2],
+        [r2,end],
+        [r1,end+range(-.005,.005)],
+        [r1,(start+end)/2]
+      ];
+
+      ringPoints.forEach(([radius,angle],index)=>{
+        const x=Math.cos(angle)*radius;
+        const y=-Math.sin(angle)*radius;
+
+        if(index===0) shape.moveTo(x,y);
+        else shape.lineTo(x,y);
+      });
+
+      shape.closePath();
+
+      const geometry=new THREE.ExtrudeGeometry(shape,{
+        depth:.09+range(0,.022),
+        bevelEnabled:true,
+        bevelSegments:1,
+        steps:1,
+        bevelSize:.009,
+        bevelThickness:.009,
+        curveSegments:1
+      });
+
+      geometry.rotateX(-PI/2);
+      geometry.translate(0,-.092,0);
+
+      const position=geometry.attributes.position;
+      const uv=geometry.attributes.uv;
+
+      const tint=C(choice([
+        0xd4caba,
+        0xbcb7b2,
+        0xc9c5c0,
+        0xd2c9bd,
+        0xb9b3b0
+      ]));
+
+      const colors=[];
+
+      for(let k=0;k<position.count;k++){
+        const x=position.getX(k);
+        const z=position.getZ(k);
+
+        uv.setXY(k,x*.65,z*.65);
+
+        colors.push(tint.r,tint.g,tint.b);
+      }
+
+      geometry.setAttribute(
+        "color",
+        new THREE.Float32BufferAttribute(colors,3)
+      );
+
+      geometries.push(geometry);
+    }
+
+    r+=width;
+  }
+
+  const merged=mergeGeometries(geometries,false);
+
+  const material=stoneMaterial.clone();
+  material.vertexColors=true;
+  material.color.set(0xffffff);
+
+  if(merged) mesh(merged,material);
+
+  geometries.forEach(g=>g.dispose());
+}
+
+createPaving();
+
+/* --------------------------------------------------
+   TAPERED NATURAL BRANCH AND ROOT GENERATOR
+-------------------------------------------------- */
+
+function organicTube(points,r0,r1,segments=12,sides=8){
+  const curve=new THREE.CatmullRomCurve3(points);
+
+  const frames=curve.computeFrenetFrames(segments,false);
+
+  const vertices=[];
+  const uvs=[];
+  const indices=[];
+
+  for(let i=0;i<=segments;i++){
+    const t=i/segments;
+    const center=curve.getPointAt(t);
+
+    const radius=THREE.MathUtils.lerp(
+      r0,r1,Math.pow(t,.83)
+    );
+
+    for(let j=0;j<=sides;j++){
+      const a=j/sides*TAU;
+
+      const irregular=
+        1+.085*Math.sin(a*5+t*7)+
+        .055*Math.sin(a*3-t*10);
+
+      const p=center.clone()
+        .addScaledVector(
+          frames.normals[i],
+          Math.cos(a)*radius*irregular
+        )
+        .addScaledVector(
+          frames.binormals[i],
+          Math.sin(a)*radius*irregular
+        );
+
+      vertices.push(p.x,p.y,p.z);
+      uvs.push(j/sides,t);
+    }
+  }
+
+  for(let i=0;i<segments;i++){
+    for(let j=0;j<sides;j++){
+      const a=i*(sides+1)+j;
+      const b=a+sides+1;
+
+      indices.push(a,b,a+1,b,b+1,a+1);
+    }
+  }
+
+  const geometry=new THREE.BufferGeometry();
+
+  geometry.setAttribute(
+    "position",
+    new THREE.Float32BufferAttribute(vertices,3)
+  );
+
+  geometry.setAttribute(
+    "uv",
+    new THREE.Float32BufferAttribute(uvs,2)
+  );
+
+  geometry.setIndex(indices);
+  geometry.computeVertexNormals();
+
+  return geometry;
+}
+
+function mergeIntoWorld(geometries,material,parent=world){
+  if(!geometries.length) return;
+
+  const geometry=mergeGeometries(geometries,false);
+
+  if(geometry){
+    mesh(geometry,material,parent);
+  }
+
+  geometries.forEach(g=>g.dispose());
+}
+
+/* --------------------------------------------------
+   ANCIENT WISHING TREE
+-------------------------------------------------- */
+
+const tree=new THREE.Group();
+world.add(tree);
+
+const treeParts=[];
+const blossomSites=[];
+const lanternSites=[];
+
+treeParts.push(
+  organicTube([
+    V(0,-.19,0),
+    V(-.22,.53,.12),
+    V(.13,1.35,-.09),
+    V(.18,2.21,.12),
+    V(-.17,3.04,.27),
+    V(.25,3.97,.08),
+    V(.18,4.88,-.12),
+    V(.53,5.83,.11),
+    V(.24,6.45,.24)
+  ],1.02,.15,40,19)
+);
+
+/* Exposed roots */
+
+for(let i=0;i<20;i++){
+  const a=i/20*TAU+range(-.18,.18);
+  const length=range(1.45,2.95);
+
+  treeParts.push(
+    organicTube([
+      polar(.25,a,.8),
+      polar(.68,a+.06,.36),
+      polar(length*.58,a-.11,.15),
+      polar(length*.86,a+.04,.075),
+      polar(length,a,-.06)
+    ],range(.19,.4),.014,12,8)
+  );
+}
+
+function branch(start,direction,length,radius,depth){
+  const end=start.clone().addScaledVector(
+    direction,length
+  );
+
+  const mid=start.clone().lerp(end,.48);
+
+  mid.x+=range(-.33,.33);
+  mid.z+=range(-.33,.33);
+  mid.y+=range(.02,.32);
+
+  const mid2=start.clone().lerp(end,.77);
+
+  mid2.x+=range(-.2,.2);
+  mid2.z+=range(-.2,.2);
+
+  treeParts.push(
+    organicTube(
+      [start,mid,mid2,end],
+      radius,
+      Math.max(.009,radius*.42),
+      depth>1?9:5,
+      depth>1?8:5
+    )
+  );
+
+  if(depth<=1){
+    blossomSites.push(end.clone());
+    blossomSites.push(mid2.clone());
+  }
+
+  if(depth===1 && random()<.16){
+    lanternSites.push(mid2.clone());
+  }
+
+  if(depth<=0) return;
+
+  const children=depth>=3?3:2;
+
+  for(let i=0;i<children;i++){
+    const dir=direction.clone();
+
+    dir.x+=range(-.86,.86);
+    dir.z+=range(-.86,.86);
+    dir.y+=range(-.34,.63);
+
+    dir.y=Math.max(-.14,dir.y);
+    dir.normalize();
+
+    branch(
+      end.clone(),
+      dir,
+      length*range(.58,.79),
+      radius*range(.48,.65),
+      depth-1
+    );
+  }
+}
+
+for(let i=0;i<11;i++){
+  const a=i/11*TAU+range(-.28,.28);
+
+  const start=V(
+    range(-.12,.25),
+    range(2.55,4.87),
+    range(-.15,.2)
+  );
+
+  const direction=V(
+    Math.cos(a),
+    range(.4,1.05),
+    Math.sin(a)
+  ).normalize();
+
+  branch(
+    start,
+    direction,
+    range(1.85,2.55),
+    range(.18,.31),
+    3
+  );
+}
+
+for(let i=0;i<4;i++){
+  branch(
+    V(.3,4.8,.1),
+    V(
+      range(-.64,.64),
+      1,
+      range(-.64,.64)
+    ).normalize(),
+    range(1.35,1.75),
+    .16,
+    2
+  );
+}
+
+mergeIntoWorld(treeParts,barkMaterial,tree);
+
+/* Detailed blossom cluster texture */
+
+const blossomTexture=makeTexture(256,(ctx,size)=>{
+  for(let i=0;i<46;i++){
+    const a=range(0,TAU);
+
+    const distance=Math.sqrt(random())*size*.38;
+
+    const x=size*.5+Math.cos(a)*distance;
+    const y=size*.5+Math.sin(a)*distance;
+
+    const radius=range(4.2,11.7);
+
+    ctx.save();
+
+    ctx.translate(x,y);
+    ctx.rotate(range(0,TAU));
+
+    for(let p=0;p<5;p++){
+      ctx.rotate(TAU/5);
+
+      ctx.beginPath();
+
+      ctx.ellipse(
+        0,-radius*.55,
+        radius*.46,
+        radius*.76,
+        0,0,TAU
+      );
+
+      ctx.fillStyle=choice([
+        "#fff1f1",
+        "#ffc7d3",
+        "#f8b0c7",
+        "#f4a2bd",
+        "#ffe1e7"
+      ]);
+
+      ctx.fill();
+    }
+
+    ctx.beginPath();
+    ctx.arc(0,0,radius*.24,0,TAU);
+    ctx.fillStyle="#ffcf8d";
+    ctx.fill();
+
+    ctx.restore();
+  }
+});
+
+const blossomMaterial=new THREE.MeshStandardMaterial({
+  map:blossomTexture,
+  color:0xffeeee,
+  side:THREE.DoubleSide,
+  alphaTest:.42,
+  roughness:.84,
+  emissive:0x401427,
+  emissiveIntensity:.16
+});
+
+const windUniform={value:0};
+
+blossomMaterial.onBeforeCompile=shader=>{
+  shader.uniforms.uWind=windUniform;
+
+  shader.vertexShader=`uniform float uWind;\n`+
+    shader.vertexShader;
+
+  shader.vertexShader=shader.vertexShader.replace(
+    "#include <begin_vertex>",
+    `
+    #include <begin_vertex>
+
+    #ifdef USE_INSTANCING
+      transformed.x+=sin(
+        uWind*.85+
+        instanceMatrix[3].x*.84+
+        instanceMatrix[3].z
+      )*.065*(uv.y+.2);
+
+      transformed.z+=cos(
+        uWind*.61+instanceMatrix[3].y
+      )*.042;
+    #endif
+    `
+  );
+};
+
+const blossoms=[];
+
+for(const site of blossomSites){
+  const count=mobile?3:6;
+
+  for(let j=0;j<count;j++){
+    const position=site.clone().add(
+      V(
+        range(-.49,.49),
+        range(-.36,.43),
+        range(-.49,.49)
+      )
+    );
+
+    const size=range(.53,1.22);
+
+    blossoms.push({
+      position,
+      rotation:[
+        range(-PI,PI),
+        range(-PI,PI),
+        range(-PI,PI)
+      ],
+      scale:V(size,size*range(.82,1.2),1),
+      color:choice([
+        0xffe6ed,
+        0xffb4cc,
+        0xffd7df,
+        0xffc8da,
+        0xf9a6bf
+      ])
+    });
+  }
+}
+
+const canopy=batch(
+  new THREE.PlaneGeometry(1,1),
+  blossomMaterial,
+  blossoms,
+  tree,
+  !mobile
+);
+
+/* --------------------------------------------------
+   NATURAL, DENSE HANGING FOLIAGE
+-------------------------------------------------- */
+
+const hangingRoots=[];
+const vineStems=[];
+const hangingLeaves=[];
+const leafWindUniform={value:0};
+
+/* Heart-shaped ivy blade with a drip tip, centre fold and short petiole. */
+function createNaturalHangingLeafGeometry(){
+  const rows=16,columns=8,positions=[],uvs=[],indices=[];
+  for(let row=0;row<=rows;row++){
+    const t=row/rows;
+    const half=.43*Math.pow(Math.sin(PI*Math.pow(t,.66)),.9)*(1-.28*t*t);
+    for(let column=0;column<=columns;column++){
+      const across=column/columns*2-1,edge=Math.abs(across);
+      const lobe=(1-t)*(1-t)*edge*edge*.075;            /* rounded shoulders */
+      const x=across*half*(1+.025*Math.sin(t*26)*edge);
+      const y=-.13-t*.87+lobe;
+      const z=.11*Math.sin(PI*t*.85)+.07*edge*half/.43-.02*edge*edge+.09*t*t*t
+              +.008*Math.sin(t*19+across*3)*edge;
+      positions.push(x,y,z);
+      uvs.push(column/columns,1-t);
+    }
+  }
+  for(let row=0;row<rows;row++){
+    for(let column=0;column<columns;column++){
+      const a=row*(columns+1)+column,b=a+columns+1;
+      indices.push(a,b,a+1,b,b+1,a+1);
+    }
+  }
+  const blade=new THREE.BufferGeometry();
+  blade.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));
+  blade.setAttribute('uv',new THREE.Float32BufferAttribute(uvs,2));
+  blade.setIndex(indices);
+  blade.computeVertexNormals();
+  const petiole=new THREE.TubeGeometry(new THREE.CatmullRomCurve3(
+    [V(0,0,0),V(0,-.07,.025),V(0,-.14,.012)]),5,.014,4,false);
+  return mergeGeometries([blade,petiole],false);
+}
+
+const hangingLeafGeometry=createNaturalHangingLeafGeometry();
+
+/* Pale painted veins and a darker rim; the instance colour supplies the green. */
+const hangingLeafTexture=makeTexture(256,(ctx,size)=>{
+  const g=ctx.createRadialGradient(size*.5,size*.35,8,size*.5,size*.5,size*.62);
+  g.addColorStop(0,'#f4f9d8');
+  g.addColorStop(.6,'#d5e6b4');
+  g.addColorStop(1,'#a9c48c');
+  ctx.fillStyle=g;
+  ctx.fillRect(0,0,size,size);
+  for(let i=0;i<700;i++){
+    ctx.fillStyle=random()<.5?'rgba(50,85,35,.07)':'rgba(255,255,220,.12)';
+    ctx.beginPath();
+    ctx.arc(range(0,size),range(0,size),range(.6,2.4),0,TAU);
+    ctx.fill();
+  }
+  ctx.strokeStyle='rgba(255,255,215,.8)';
+  ctx.lineCap='round';
+  ctx.lineWidth=4;
+  ctx.beginPath();ctx.moveTo(size*.5,0);ctx.lineTo(size*.5,size*.94);ctx.stroke();
+  ctx.lineWidth=1.7;
+  for(const y of [.06,.22,.4,.58]){
+    for(const s of [-1,1]){
+      ctx.beginPath();
+      ctx.moveTo(size*.5,size*y);
+      ctx.quadraticCurveTo(size*(.5+s*.2),size*(y+.04),size*(.5+s*.42),size*(y+.2));
+      ctx.stroke();
+    }
+  }
+});
+
+function addLeafSway(material){
+  material.onBeforeCompile=shader=>{
+    shader.uniforms.uLeafWind=leafWindUniform;
+    shader.vertexShader='uniform float uLeafWind;\n'+shader.vertexShader.replace(
+      '#include <begin_vertex>',
+      `#include <begin_vertex>
+      #ifdef USE_INSTANCING
+        float w=clamp(-transformed.y,0.0,1.0);
+        float ph=instanceMatrix[3].x*.71+instanceMatrix[3].z*.63+instanceMatrix[3].y*.9;
+        float gust=.65+.35*sin(uLeafWind*.23+instanceMatrix[3].x*.2);
+        transformed.x+=sin(uLeafWind*1.1+ph)*.085*w*gust;
+        transformed.z+=(sin(uLeafWind*.8+ph*1.3)*.07+sin(uLeafWind*2.7+ph*2.0)*.015)*w*gust;
+      #endif`
+    );
+  };
+  return material;
+}
+
+/* A faint emissive lift fakes light passing through the thin blades. */
+const hangingLeafMaterial=addLeafSway(pbr(0xffffff,.72,0,{
+  map:hangingLeafTexture,
+  side:THREE.DoubleSide,
+  emissive:0x1b2e0c,
+  emissiveIntensity:.55
+}));
+
+const vineStemMaterial=pbr(0x5f6b3c,.96,0);
+const leafPalette=[0x3f7038,0x4d8240,0x5d9148,0x6c9e4c,0x477a42,0x558a3c];
+const youngLeafPalette=[0x8fbc55,0xa9c95f,0xbfd06a];
+const autumnLeafPalette=[0xc7a04c,0xb9774a];
+const vineBlossoms=[];
+
+function addHangingLeaf(curve,sideVector,angle,t,side,sizeFactor=1){
+  const u=THREE.MathUtils.clamp(t,.02,.98);
+  const outward=V(Math.cos(angle),0,Math.sin(angle));
+  const position=curve.getPointAt(u)
+    .addScaledVector(sideVector,side*range(.008,.03))
+    .addScaledVector(outward,range(-.02,.05));
+  /* Big mature leaves at the top, small fresh ones toward the tip. */
+  const length=range(.27,.41)*sizeFactor*(1.18-.55*u);
+  const tone=random();
+  hangingLeaves.push({
+    position,
+    rotation:[range(-.22,.22),PI/2-angle+range(-.65,.65),-side*range(.25,.95)],
+    scale:V(length*range(.72,.92),length,length*range(.7,1.4)),
+    color:choice(tone<.025?autumnLeafPalette:(u>.72||tone>.9)?youngLeafPalette:leafPalette)
+  });
+}
+
+/* Five cupped petals for the small blossoms scattered among the vines. */
+const vineBlossomGeometry=new THREE.CircleGeometry(1,30);
+{
+  const p=vineBlossomGeometry.attributes.position;
+  for(let i=1;i<p.count;i++){
+    const theta=(i-1)/30*TAU;
+    const r=.45+.55*Math.pow(Math.abs(Math.cos(theta*2.5)),.6);
+    p.setXYZ(i,Math.cos(theta)*r,Math.sin(theta)*r,.32*r*r);
+  }
+  vineBlossomGeometry.computeVertexNormals();
+}
+const vineBlossomMaterial=pbr(0xffffff,.8,0,{side:THREE.DoubleSide,emissive:0x5a3a44,emissiveIntensity:.5});
+
+for(let i=0;i<(mobile?78:158);i++){
+  const a=range(0,TAU);
+  const r=islandRadius(a,.03);
+  const length=range(.85,4.45);
+  const start=polar(r,a,-.30);
+  const end=polar(r+range(-.48,.34),a+range(-.035,.035),-length);
+
+  const rootPoints=[
+    start,
+    polar(r+.13,a-.018,-length*.23),
+    polar(r-.09,a+.02,-length*.49),
+    polar(r+.11,a-.012,-length*.75),
+    end
+  ];
+
+  hangingRoots.push(
+    organicTube(rootPoints,range(.025,.071),.0038,13,6)
+  );
+
+  if(random()<.09) continue;
+
+  const radial=V(Math.cos(a),0,Math.sin(a));
+  const sideVector=V(-Math.sin(a),0,Math.cos(a));
+  const mainSide=choice([-1,1]);
+  const vineStart=start.clone().addScaledVector(sideVector,range(-.1,.1));
+  const vineEnd=end.clone()
+    .addScaledVector(sideVector,range(-.24,.24))
+    .addScaledVector(radial,range(.04,.16));
+
+  const vinePoints=[
+    vineStart,
+    start.clone().lerp(end,.24).addScaledVector(sideVector,mainSide*.13),
+    start.clone().lerp(end,.53).addScaledVector(sideVector,-mainSide*.11),
+    start.clone().lerp(end,.79).addScaledVector(sideVector,mainSide*.17),
+    vineEnd
+  ];
+  const vineCurve=new THREE.CatmullRomCurve3(vinePoints);
+
+  vineStems.push(
+    organicTube(vinePoints,range(.014,.022),.0028,22,6)
+  );
+
+  /* Alternating leaves overlap slightly, forming a naturally full cascade. */
+  const leafCount=Math.floor(range(mobile?8:10,mobile?13:17));
+  for(let j=0;j<leafCount;j++){
+    const t=.105+(j/Math.max(1,leafCount-1))*.82;
+    const side=j%2===0?-1:1;
+    addHangingLeaf(vineCurve,sideVector,a,t,side,range(.9,1.12));
+
+    if(j%3===1 || random()<.22){
+      addHangingLeaf(
+        vineCurve,
+        sideVector,
+        a,
+        Math.min(.94,t+range(-.035,.035)),
+        -side,
+        range(.62,.84)
+      );
+    }
+  }
+
+  /* Little clusters of blossom on some of the vines. */
+  if(random()<.32){
+    const spot=vineCurve.getPointAt(range(.2,.85)).addScaledVector(radial,.09);
+    const tint=choice([0xfff1f4,0xf7c6d6,0xe7d4ff]);
+    for(let f=0;f<Math.floor(range(3,6));f++){
+      const size=range(.035,.062);
+      vineBlossoms.push({
+        position:spot.clone().addScaledVector(sideVector,range(-.09,.09)).add(V(0,range(-.09,.07),0)),
+        rotation:[range(-.4,.4),PI/2-a+range(-.5,.5),range(0,TAU)],
+        scale:V(size,size,size),
+        color:tint
+      });
+    }
+  }
+
+  /* Small offshoots break up the repeated curtain-like pattern. */
+  const branchCount=Math.floor(range(1,3));
+  for(let branch=0;branch<branchCount;branch++){
+    const branchT=range(.32,.79);
+    const branchSide=branch%2===0?mainSide:-mainSide;
+    const branchStart=vineCurve.getPointAt(branchT);
+    const branchLength=range(.58,1.08);
+    const branchPoints=[
+      branchStart,
+      branchStart.clone().addScaledVector(sideVector,branchSide*.17).add(V(0,-.19,0)),
+      branchStart.clone().addScaledVector(sideVector,branchSide*.38).add(V(0,-branchLength*.62,0)),
+      branchStart.clone().addScaledVector(sideVector,branchSide*.53).add(V(0,-branchLength,0))
+    ];
+    const branchCurve=new THREE.CatmullRomCurve3(branchPoints);
+
+    vineStems.push(
+      organicTube(branchPoints,.0085,.0018,13,5)
+    );
+
+    const branchLeaves=Math.floor(range(4,7));
+    for(let j=0;j<branchLeaves;j++){
+      const t=.16+(j/Math.max(1,branchLeaves-1))*.76;
+      addHangingLeaf(
+        branchCurve,
+        sideVector,
+        a,
+        t,
+        j%2===0?branchSide:-branchSide,
+        range(.66,.86)
+      );
+    }
+  }
+}
+
+mergeIntoWorld(hangingRoots,barkMaterial);
+mergeIntoWorld(vineStems,vineStemMaterial);
+
+if(hangingLeaves.length){
+  batch(
+    hangingLeafGeometry,
+    hangingLeafMaterial,
+    hangingLeaves,
+    world,
+    false
+  );
+
+}
+
+if(vineBlossoms.length){
+  batch(vineBlossomGeometry,vineBlossomMaterial,vineBlossoms,world,false);
+}
+
+/* Keep the small ground-cover leaves separate from the hanging foliage. */
+const leafGeometry=new THREE.SphereGeometry(1,6,4);
+
+/* --------------------------------------------------
+   BRONZE ORNAMENTAL RAILING
+-------------------------------------------------- */
+
+const SECTIONS=48;
+const ROWS=7;
+const COLUMNS=8;
+const CAPACITY=SECTIONS*ROWS*COLUMNS;
+
+const railing=new THREE.Group();
+world.add(railing);
+
+const postTransforms=[];
+const capTransforms=[];
+const uprightTransforms=[];
+const railCurves=[];
+
+for(let i=0;i<SECTIONS;i++){
+  const a=i/SECTIONS*TAU;
+
+  postTransforms.push({
+    position:polar(RAIL_RADIUS,a,.79),
+    scale:V(.052,1.58,.052)
+  });
+
+  capTransforms.push({
+    position:polar(RAIL_RADIUS,a,1.61),
+    scale:V(.085,.115,.085)
+  });
+
+  for(let j=1;j<4;j++){
+    const angle=(i+j/4)/SECTIONS*TAU;
+
+    uprightTransforms.push({
+      position:polar(RAIL_RADIUS,angle,.73),
+      scale:V(.017,1.4,.017)
+    });
+  }
+
+  const centerA=(i+.5)/SECTIONS*TAU;
+
+  for(const sign of [-1,1]){
+    const pts=[];
+
+    for(let k=0;k<=13;k++){
+      const t=k/13;
+      const theta=t*PI*1.45;
+
+      const localX=
+        sign*(.06+.28*t+.12*Math.sin(theta));
+
+      const y=.73+.43*Math.cos(theta);
+
+      pts.push(
+        polar(
+          RAIL_RADIUS-.036,
+          centerA+localX/RAIL_RADIUS,
+          y
+        )
+      );
+    }
+
+    const curve=new THREE.CatmullRomCurve3(pts);
+
+    railCurves.push(
+      new THREE.TubeGeometry(curve,21,.012,5,false)
+    );
+  }
+}
+
+batch(
+  new THREE.CylinderGeometry(1,1,1,12),
+  bronze,
+  postTransforms,
+  railing
+);
+
+batch(
+  new THREE.SphereGeometry(1,12,8),
+  gold,
+  capTransforms,
+  railing
+);
+
+batch(
+  new THREE.CylinderGeometry(1,1,1,7),
+  darkBronze,
+  uprightTransforms,
+  railing
+);
+
+mergeIntoWorld(railCurves,bronze,railing);
+
+function circularRail(y,radius,material){
+  const geometry=new THREE.TorusGeometry(
+    RAIL_RADIUS,
+    radius,
+    8,
+    288
+  );
+
+  const rail=mesh(geometry,material,railing);
+
+  rail.rotation.x=PI/2;
+  rail.position.y=y;
+
+  return rail;
+}
+
+circularRail(.095,.033,darkBronze);
+circularRail(1.5,.047,bronze);
+circularRail(1.43,.021,gold);
+
+for(let row=0;row<ROWS;row++){
+  circularRail(.29+row*.17,.0145,bronze);
+}
+
+/* --------------------------------------------------
+   WISH LOCK MODELS
+-------------------------------------------------- */
+
+const palette=[
+  "#e4b969",
+  "#d48858",
+  "#dc7793",
+  "#ad4964",
+  "#8d9dda",
+  "#75b4b5",
+  "#abc38c",
+  "#d9dce7",
+  "#916ebc",
+  "#f1d6a3"
+];
+
+function polygonLockShape(points){
+  const shape=new THREE.Shape();
+
+  points.forEach(([x,y],index)=>{
+    if(index===0) shape.moveTo(x,y);
+    else shape.lineTo(x,y);
+  });
+
+  shape.closePath();
+  return shape;
+}
+
+function finishLockShape(shape){
+  const geometry=new THREE.ExtrudeGeometry(shape,{
+    depth:.045,
+    bevelEnabled:true,
+    bevelSegments:3,
+    bevelThickness:.005,
+    bevelSize:.004,
+    curveSegments:16
+  });
+
+  geometry.center();
+  return geometry;
+}
+
+function createLockBody(type){
+  if(type==="classic"){
+    return new RoundedBoxGeometry(.113,.105,.055,3,.015);
+  }
+
+  if(type==="round"){
+    const geometry=new THREE.CylinderGeometry(.056,.056,.053,32);
+    geometry.rotateX(PI/2);
+    return geometry;
+  }
+
+  if(type==="oval"){
+    const shape=new THREE.Shape();
+    shape.absellipse(0,0,.047,.063,0,TAU,false,0);
+    return finishLockShape(shape);
+  }
+
+  let shape;
+
+  switch(type){
+    case "heart": {
+      shape=new THREE.Shape();
+      shape.moveTo(0,-.057);
+      shape.bezierCurveTo(-.028,-.031,-.065,.001,-.055,.031);
+      shape.bezierCurveTo(-.045,.059,-.015,.054,0,.03);
+      shape.bezierCurveTo(.015,.054,.045,.059,.055,.031);
+      shape.bezierCurveTo(.065,.001,.028,-.031,0,-.057);
+      break;
+    }
+
+    case "royal":
+      shape=polygonLockShape([
+        [-.052,-.052],[.052,-.052],[.058,.018],
+        [.035,.052],[0,.04],[-.035,.052],[-.058,.018]
+      ]);
+      break;
+
+    case "star": {
+      const points=[];
+      for(let i=0;i<10;i++){
+        const angle=PI/2+i*PI/5;
+        const radius=i%2===0?.064:.029;
+        points.push([Math.cos(angle)*radius,Math.sin(angle)*radius]);
+      }
+      shape=polygonLockShape(points);
+      break;
+    }
+
+    case "diamond":
+      shape=polygonLockShape([[0,.066],[.052,0],[0,-.066],[-.052,0]]);
+      break;
+
+    case "hexagon": {
+      const points=[];
+      for(let i=0;i<6;i++){
+        const angle=PI/6+i*PI/3;
+        points.push([Math.cos(angle)*.059,Math.sin(angle)*.064]);
+      }
+      shape=polygonLockShape(points);
+      break;
+    }
+
+    case "shield":
+      shape=polygonLockShape([
+        [-.053,.052],[.053,.052],[.048,-.012],
+        [0,-.066],[-.048,-.012]
+      ]);
+      break;
+
+    case "moon":
+      shape=new THREE.Shape();
+      shape.moveTo(.034,.061);
+      shape.bezierCurveTo(-.014,.071,-.061,.034,-.057,-.012);
+      shape.bezierCurveTo(-.054,-.056,-.012,-.078,.033,-.055);
+      shape.bezierCurveTo(-.006,-.036,-.018,.006,.008,.034);
+      shape.bezierCurveTo(.016,.045,.027,.054,.034,.061);
+      shape.closePath();
+      break;
+
+    case "flower": {
+      const points=[];
+      for(let i=0;i<20;i++){
+        const angle=PI/2+i*PI/10;
+        const radius=i%2===0?.062:.044;
+        points.push([Math.cos(angle)*radius,Math.sin(angle)*radius]);
+      }
+      shape=polygonLockShape(points);
+      break;
+    }
+
+    case "clover":
+      shape=new THREE.Shape();
+      shape.moveTo(0,-.008);
+      shape.bezierCurveTo(-.034,-.046,-.069,-.047,-.064,-.017);
+      shape.bezierCurveTo(-.06,.004,-.035,.014,-.012,.006);
+      shape.bezierCurveTo(-.048,.019,-.045,.061,-.018,.063);
+      shape.bezierCurveTo(.005,.065,.018,.041,.009,.014);
+      shape.bezierCurveTo(.025,.047,.061,.05,.066,.023);
+      shape.bezierCurveTo(.07,-.002,.042,-.017,.012,-.006);
+      shape.bezierCurveTo(.046,-.019,.045,-.057,.02,-.063);
+      shape.bezierCurveTo(-.004,-.068,-.021,-.041,-.008,-.01);
+      shape.closePath();
+      break;
+
+    case "cloud":
+      shape=new THREE.Shape();
+      shape.moveTo(-.057,-.025);
+      shape.bezierCurveTo(-.074,-.008,-.059,.019,-.038,.02);
+      shape.bezierCurveTo(-.036,.052,-.003,.063,.018,.045);
+      shape.bezierCurveTo(.043,.059,.067,.037,.057,.012);
+      shape.bezierCurveTo(.081,-.009,.061,-.037,.036,-.034);
+      shape.bezierCurveTo(.015,-.061,-.022,-.056,-.031,-.034);
+      shape.bezierCurveTo(-.042,-.039,-.053,-.035,-.057,-.025);
+      shape.closePath();
+      break;
+
+    case "crown":
+      shape=polygonLockShape([
+        [-.058,-.05],[.058,-.05],[.049,.012],
+        [.061,.052],[.027,.032],[0,.065],
+        [-.027,.032],[-.061,.052],[-.049,.012]
+      ]);
+      break;
+
+    case "butterfly":
+      shape=new THREE.Shape();
+      shape.moveTo(0,-.012);
+      shape.bezierCurveTo(-.018,.004,-.074,.075,-.064,.022);
+      shape.bezierCurveTo(-.059,-.005,-.035,-.02,0,-.012);
+      shape.bezierCurveTo(.035,-.02,.059,-.005,.064,.022);
+      shape.bezierCurveTo(.074,.075,.018,.004,0,-.012);
+      shape.bezierCurveTo(.025,-.027,.037,-.067,.014,-.061);
+      shape.bezierCurveTo(.004,-.058,0,-.044,0,-.035);
+      shape.bezierCurveTo(0,-.044,-.004,-.058,-.014,-.061);
+      shape.bezierCurveTo(-.037,-.067,-.025,-.027,0,-.012);
+      shape.closePath();
+      break;
+
+    case "leaf":
+      shape=new THREE.Shape();
+      shape.moveTo(-.052,-.057);
+      shape.bezierCurveTo(.003,-.061,.067,-.016,.055,.045);
+      shape.bezierCurveTo(.005,.066,-.052,.018,-.052,-.057);
+      shape.closePath();
+      break;
+
+    default:
+      shape=polygonLockShape([
+        [-.05,-.047],[.05,-.047],[.058,.021],
+        [.035,.051],[0,.04],[-.035,.051],[-.058,.021]
+      ]);
+  }
+
+  return finishLockShape(shape);
+}
+
+const lockGeometries={
+  classic:createLockBody("classic"),
+  heart:createLockBody("heart"),
+  round:createLockBody("round"),
+  royal:createLockBody("royal"),
+  star:createLockBody("star"),
+  diamond:createLockBody("diamond"),
+  hexagon:createLockBody("hexagon"),
+  shield:createLockBody("shield"),
+  oval:createLockBody("oval"),
+  moon:createLockBody("moon"),
+  flower:createLockBody("flower"),
+  clover:createLockBody("clover"),
+  cloud:createLockBody("cloud"),
+  crown:createLockBody("crown"),
+  butterfly:createLockBody("butterfly"),
+  leaf:createLockBody("leaf")
+};
+
+const shackleCurve=new THREE.CatmullRomCurve3([
+  V(0,.015,-.031),
+  V(0,.052,-.031),
+  V(0,.075,-.024),
+  V(0,.084,0),
+  V(0,.075,.024),
+  V(0,.052,.031),
+  V(0,.015,.031)
+]);
+
+const shackleGeometry=new THREE.TubeGeometry(
+  shackleCurve,16,.0065,7,false
+);
+
+const materialPresets={
+  gold:{roughness:.19,metalness:.94,accent:0xf0c36f},
+  silver:{roughness:.16,metalness:.97,accent:0xdce5f2},
+  roseGold:{roughness:.23,metalness:.9,accent:0xd99a91},
+  bronze:{roughness:.39,metalness:.82,accent:0xa77a4e},
+  copper:{roughness:.27,metalness:.88,accent:0xc77a4d},
+  enamel:{roughness:.17,metalness:.48,accent:0xf1d59a},
+  porcelain:{roughness:.2,metalness:.035,accent:0xc7a36e},
+  obsidian:{roughness:.13,metalness:.72,accent:0xc5ccdc},
+  crystal:{roughness:.1,metalness:.24,accent:0xd9eaff},
+  platinum:{roughness:.22,metalness:1,accent:0xe9edf5}
+};
+
+/* Physically based finishes: clear-coated metals, satin enamel, iridescent crystal. */
+const finishExtras={
+  gold:{clearcoat:.55,clearcoatRoughness:.07,envMapIntensity:1.5},
+  silver:{clearcoat:.5,clearcoatRoughness:.06,envMapIntensity:1.5},
+  roseGold:{clearcoat:.55,clearcoatRoughness:.07,envMapIntensity:1.5},
+  platinum:{clearcoat:.3,clearcoatRoughness:.12,envMapIntensity:1.6,anisotropy:.6},
+  enamel:{clearcoat:1,clearcoatRoughness:.03,sheen:.5,sheenRoughness:.35,sheenColor:new THREE.Color(0xffffff),envMapIntensity:1.2},
+  crystal:{transparent:true,opacity:.84,depthWrite:false,side:THREE.DoubleSide,
+    clearcoat:1,clearcoatRoughness:.02,iridescence:.75,iridescenceIOR:1.4,
+    ior:1.55,specularIntensity:1,envMapIntensity:1.8}
+};
+
+const lockMaterials=Object.fromEntries(
+  Object.entries(materialPresets).map(([name,preset])=>[
+    name,
+    new THREE.MeshPhysicalMaterial({
+      color:0xffffff,
+      roughness:preset.roughness,
+      metalness:preset.metalness,
+      ...(finishExtras[name]||{})
+    })
+  ])
+);
+
+const accentMaterials=Object.fromEntries(
+  Object.entries(materialPresets).map(([name,preset])=>[
+    name,
+    pbr(preset.accent,.24,.84)
+  ])
+);
+
+/* Wishes saved with a retired finish keep working. */
+for(const [old,now] of Object.entries({bronze:"gold",copper:"roseGold",porcelain:"enamel",obsidian:"platinum"})){
+  lockMaterials[old]=lockMaterials[now];
+  accentMaterials[old]=accentMaterials[now];
+}
+
+const detailGeometries={
+  gem:new THREE.OctahedronGeometry(1,0),
+  pearl:new THREE.SphereGeometry(1,12,8),
+  ring:new THREE.TorusGeometry(1,.12,5,28),
+  star:(()=>{
+    const points=[];
+    for(let i=0;i<10;i++){
+      const a=PI/2+i*PI/5;
+      const r=i%2===0?1:.46;
+      points.push([Math.cos(a)*r,Math.sin(a)*r]);
+    }
+    return finishLockShape(polygonLockShape(points));
+  })(),
+  heart:createLockBody("heart"),
+  leaf:createLockBody("leaf"),
+  petal:new THREE.SphereGeometry(1,12,8)
+};
+
+// Every entry is a small 3D ornament placed on the front face of the lock.
+const detailPatterns={
+  none:[],
+  crystal:[
+    {geo:"gem",x:0,y:0,z:.034,sx:.014,sy:.018,sz:.009,rz:0},
+    {geo:"pearl",x:-.024,y:.027,z:.033,sx:.0035,sy:.0035,sz:.0035,rz:0},
+    {geo:"pearl",x:.024,y:-.027,z:.033,sx:.0035,sy:.0035,sz:.0035,rz:0}
+  ],
+  celestial:[
+    {geo:"star",x:0,y:0,z:.033,sx:.014,sy:.014,sz:.12,rz:0},
+    {geo:"star",x:-.029,y:.026,z:.032,sx:.006,sy:.006,sz:.1,rz:0},
+    {geo:"star",x:.03,y:-.025,z:.032,sx:.005,sy:.005,sz:.1,rz:0},
+    {geo:"pearl",x:-.03,y:-.028,z:.032,sx:.003,sy:.003,sz:.003,rz:0},
+    {geo:"pearl",x:.029,y:.028,z:.032,sx:.003,sy:.003,sz:.003,rz:0}
+  ],
+  floral:[
+    ...Array.from({length:6},(_,i)=>{
+      const a=i/6*TAU;
+      return {geo:"petal",x:Math.cos(a)*.012,y:Math.sin(a)*.012,z:.033,
+        sx:.0065,sy:.011,sz:.0035,rz:a-PI/2};
+    }),
+    {geo:"gem",x:0,y:0,z:.039,sx:.006,sy:.006,sz:.004,rz:0}
+  ],
+  pearls:[
+    ...Array.from({length:10},(_,i)=>{
+      const a=i/10*TAU;
+      return {geo:"pearl",x:Math.cos(a)*.039,y:Math.sin(a)*.043,z:.032,
+        sx:.0042,sy:.0042,sz:.0042,rz:0};
+    }),
+    {geo:"gem",x:0,y:0,z:.033,sx:.007,sy:.009,sz:.004,rz:0}
+  ],
+  sakura:[
+    ...Array.from({length:5},(_,i)=>{
+      const a=i/5*TAU+PI/2;
+      return {geo:"petal",x:Math.cos(a)*.0135,y:Math.sin(a)*.0135,z:.033,
+        sx:.0085,sy:.0155,sz:.0035,rz:a-PI/2};
+    }),
+    ...Array.from({length:5},(_,i)=>{
+      const a=(i+.5)/5*TAU+PI/2;
+      return {geo:"pearl",x:Math.cos(a)*.033,y:Math.sin(a)*.033,z:.032,
+        sx:.0028,sy:.0028,sz:.0028,rz:0};
+    }),
+    {geo:"pearl",x:0,y:0,z:.036,sx:.0045,sy:.0045,sz:.0045,rz:0}
+  ],
+  twinHearts:[
+    {geo:"heart",x:-.014,y:-.004,z:.034,sx:.15,sy:.15,sz:.12,rz:.28},
+    {geo:"heart",x:.014,y:.007,z:.035,sx:.18,sy:.18,sz:.14,rz:-.24},
+    {geo:"pearl",x:0,y:.04,z:.034,sx:.003,sy:.003,sz:.003,rz:0},
+    {geo:"pearl",x:-.03,y:-.026,z:.033,sx:.0025,sy:.0025,sz:.0025,rz:0}
+  ],
+  starburst:[
+    {geo:"star",x:0,y:0,z:.034,sx:.017,sy:.017,sz:.12,rz:0},
+    ...Array.from({length:6},(_,i)=>{
+      const a=i/6*TAU+PI/6;
+      return {geo:"star",x:Math.cos(a)*.033,y:Math.sin(a)*.033,z:.032,
+        sx:.0055,sy:.0055,sz:.1,rz:a};
+    }),
+    {geo:"gem",x:0,y:0,z:.04,sx:.004,sy:.005,sz:.004,rz:0}
+  ],
+  heart:[
+    {geo:"heart",x:0,y:0,z:.034,sx:.28,sy:.28,sz:.15,rz:0},
+    {geo:"pearl",x:0,y:.04,z:.034,sx:.0035,sy:.0035,sz:.0035,rz:0}
+  ],
+  stardust:[
+    {geo:"star",x:-.025,y:-.022,z:.033,sx:.006,sy:.006,sz:.1,rz:0},
+    {geo:"star",x:0,y:.006,z:.033,sx:.011,sy:.011,sz:.1,rz:0},
+    {geo:"star",x:.025,y:.03,z:.033,sx:.005,sy:.005,sz:.1,rz:0},
+    {geo:"pearl",x:-.01,y:-.002,z:.033,sx:.003,sy:.003,sz:.003,rz:0},
+    {geo:"pearl",x:.014,y:.016,z:.033,sx:.003,sy:.003,sz:.003,rz:0}
+  ],
+  crown:[
+    {geo:"star",x:0,y:.026,z:.033,sx:.009,sy:.009,sz:.1,rz:0},
+    {geo:"gem",x:0,y:-.006,z:.034,sx:.009,sy:.012,sz:.006,rz:0},
+    {geo:"pearl",x:-.027,y:-.025,z:.033,sx:.004,sy:.004,sz:.004,rz:0},
+    {geo:"pearl",x:.027,y:-.025,z:.033,sx:.004,sy:.004,sz:.004,rz:0}
+  ]
+};
+
+// Refine every ornament into miniature, delicate metalwork.  Keep its depth
+// just proud of the lock face while reducing its footprint and visual weight.
+function getDetailParts(name){
+  return (detailPatterns[name] || []).map(part=>({
+    ...part,
+    x:part.x*.88,
+    y:part.y*.88,
+    sx:part.sx*.76,
+    sy:part.sy*.76,
+    sz:part.sz*.74
+  }));
+}
+
+const lockGroup=new THREE.Group();
+world.add(lockGroup);
+
+let lockPickables=[];
+
+function slotTransform(slot){
+  const row=slot%ROWS;
+  const column=Math.floor(slot/ROWS)%COLUMNS;
+  const section=Math.floor(slot/(ROWS*COLUMNS));
+
+  const angle=(
+    section+(column+.5)/COLUMNS
+  )/SECTIONS*TAU;
+
+  const barY=.29+row*.17;
+
+  const position=polar(
+    RAIL_RADIUS+.025,
+    angle,
+    barY-.075
+  );
+
+  const yaw=PI/2-angle;
+
+  return {position,yaw,angle,barY};
+}
+
+/* --------------------------------------------------
+   LOCAL PERSISTENT WISH RECORDS
+-------------------------------------------------- */
+
+const STORAGE_KEY="asteria-wishes-v1";
+
+/* One-time clean-up: removes the wishes saved in this browser by earlier versions.
+   It runs once per browser; wishes made afterwards are kept as usual. */
+try{
+  if(!localStorage.getItem("asteria-cleanup-20261229")){
+    localStorage.removeItem(STORAGE_KEY);
+    localStorage.setItem("asteria-cleanup-20261229","1");
+  }
+}catch(error){}
+
+// The island starts with an empty railing. Only wishes created by visitors
+// are loaded from this browser's local storage.
+const occupied=new Set();
+let localRecords=[];
+
+function sanitize(list){
+  occupied.clear();
+  if(!Array.isArray(list)) return [];
+
+  return list.filter(record=>{
+    if(
+      !record ||
+      !Number.isInteger(record.slot) ||
+      record.slot<0 ||
+      record.slot>=CAPACITY ||
+      occupied.has(record.slot) ||
+      typeof record.id!=="string" ||
+      typeof record.name!=="string" ||
+      typeof record.message!=="string" ||
+      !palette.includes(record.color) ||
+      !Object.hasOwn(lockGeometries,record.shape)
+    ){
+      return false;
+    }
+
+    // Keep locks created by earlier versions compatible with the new options.
+    if(!Object.hasOwn(materialPresets,record.material)) record.material="gold";
+    if(!Object.hasOwn(detailPatterns,record.detail)) record.detail="none";
+
+    occupied.add(record.slot);
+    return true;
+  });
+}
+
+/* The browser copy is only a cache: the server database is the source of truth. */
+try{
+  localRecords=sanitize(JSON.parse(localStorage.getItem(STORAGE_KEY)||"[]"));
+}catch(error){
+  console.warn("Local wish storage unavailable.",error);
+}
+
+let records=[...localRecords];
+
+/* -------- SERVER DATABASE --------
+   Same origin by default. If the page is hosted somewhere else, set
+   window.ASTERIA_API="https://your-server.example" before this script. */
+const API=(window.ASTERIA_API||"")+"/api/wishes";
+let serverOnline=false;
+
+function cacheLocal(){
+  try{localStorage.setItem(STORAGE_KEY,JSON.stringify(records));}catch(error){}
+}
+
+function postWish(record){
+  return fetch(API,{
+    method:"POST",
+    headers:{"Content-Type":"application/json"},
+    body:JSON.stringify(record)
+  });
+}
+
+async function syncFromServer(){
+  let remote;
+
+  try{
+    const response=await fetch(API,{cache:"no-store"});
+    if(!response.ok) throw new Error(response.status);
+    remote=await response.json();
+    if(!Array.isArray(remote)) throw new Error("bad data");
+  }catch(error){
+    serverOnline=false;
+    return false;
+  }
+
+  serverOnline=true;
+
+  /* Wishes that only exist in this browser (older versions, or saved while the
+     server was unreachable) are uploaded once, moving to a free slot if needed. */
+  const known=new Set(remote.map(item=>item.id));
+  const used=new Set(remote.map(item=>item.slot));
+
+  for(const record of localRecords.filter(item=>!known.has(item.id))){
+    for(let attempt=0;attempt<3;attempt++){
+      if(used.has(record.slot)){
+        let free=0;
+        while(used.has(free)) free++;
+        record.slot=free;
+      }
+
+      try{
+        const response=await postWish(record);
+        if(response.status===409){used.add(record.slot);continue;}
+        if(response.ok){
+          used.add(record.slot);
+          const {reminder,...publicWish}=record;
+          remote.push(publicWish);
+        }
+      }catch(error){}
+      break;
+    }
+  }
+
+  const before=records.map(item=>item.id).join();
+  localRecords=sanitize(remote);
+  records=[...localRecords];
+  cacheLocal();
+
+  if(records.map(item=>item.id).join()!==before) rebuildLocks();
+  return true;
+}
+
+function nextSlot(){
+  const occupancy=new Array(SECTIONS).fill(0);
+
+  for(const record of records){
+    occupancy[
+      Math.floor(record.slot/(ROWS*COLUMNS))
+    ]++;
+  }
+
+  const sections=Array.from(
+    {length:SECTIONS},(_,i)=>i
+  ).sort((a,b)=>occupancy[a]-occupancy[b]);
+
+  for(const section of sections){
+    const start=Math.floor(Math.random()*ROWS*COLUMNS);
+
+    for(let k=0;k<ROWS*COLUMNS;k++){
+      const candidate=
+        section*ROWS*COLUMNS+
+        (start+k*13)%(ROWS*COLUMNS);
+
+      if(!occupied.has(candidate)){
+        return candidate;
+      }
+    }
+  }
+
+  return -1;
+}
+
+function rebuildLocks(){
+  // Rebuild instanced meshes by body shape, chosen material and ornament type.
+  lockGroup.clear();
+  lockPickables=[];
+
+  const bodyGroups={};
+  const shackleGroups={};
+  const detailGroups={};
+
+  records.forEach(record=>{
+    const t=slotTransform(record.slot);
+    const materialName=Object.hasOwn(materialPresets,record.material)?
+      record.material:"gold";
+    const detailName=Object.hasOwn(detailPatterns,record.detail)?
+      record.detail:"none";
+    const rotation=[0,t.yaw,0];
+
+    const bodyKey=record.shape+"|"+materialName;
+    (bodyGroups[bodyKey]??=[]).push({
+      position:t.position.clone(),
+      rotation,
+      color:record.color,
+      record
+    });
+
+    (shackleGroups[materialName]??=[]).push({
+      position:t.position.clone().add(V(0,.022,0)),
+      rotation
+    });
+
+    for(const part of getDetailParts(detailName)){
+      const groupKey=part.geo+"|"+materialName;
+      const offset=V(part.x,part.y,part.z).applyAxisAngle(
+        V(0,1,0),t.yaw
+      );
+      (detailGroups[groupKey]??=[]).push({
+        position:t.position.clone().add(offset),
+        rotation:[0,t.yaw,part.rz||0],
+        scale:V(part.sx,part.sy,part.sz)
+      });
+    }
+  });
+
+  for(const [key,items] of Object.entries(bodyGroups)){
+    if(!items.length) continue;
+    const [shape,materialName]=key.split("|");
+    const instanced=batch(
+      lockGeometries[shape],
+      lockMaterials[materialName],
+      items,
+      lockGroup,
+      true
+    );
+    instanced.userData.records=items.map(item=>item.record);
+    lockPickables.push(instanced);
+  }
+
+  for(const [materialName,items] of Object.entries(shackleGroups)){
+    batch(shackleGeometry,accentMaterials[materialName],items,lockGroup);
+  }
+
+  for(const [key,items] of Object.entries(detailGroups)){
+    if(!items.length) continue;
+    const [geometryName,materialName]=key.split("|");
+    batch(
+      detailGeometries[geometryName],
+      accentMaterials[materialName],
+      items,
+      lockGroup,
+      false
+    );
+  }
+
+  $("count").textContent=records.length.toLocaleString();
+}
+rebuildLocks();
+
+/* --------------------------------------------------
+   LANTERNS AND LOCAL ILLUMINATION
+-------------------------------------------------- */
+
+const glowTexture=makeTexture(128,(ctx,size)=>{
+  const gradient=ctx.createRadialGradient(
+    size/2,size/2,0,
+    size/2,size/2,size/2
+  );
+
+  gradient.addColorStop(0,"rgba(255,230,176,1)");
+  gradient.addColorStop(.18,"rgba(255,191,107,.55)");
+  gradient.addColorStop(.48,"rgba(255,157,68,.17)");
+  gradient.addColorStop(1,"rgba(255,140,45,0)");
+
+  ctx.fillStyle=gradient;
+  ctx.fillRect(0,0,size,size);
+});
+
+const lanternMaterial=new THREE.MeshStandardMaterial({
+  color:0xffd392,
+  emissive:0xff9f3a,
+  emissiveIntensity:2.1,
+  roughness:.53
+});
+
+const glowMaterial=new THREE.SpriteMaterial({
+  map:glowTexture,
+  transparent:true,
+  blending:THREE.AdditiveBlending,
+  depthWrite:false,
+  opacity:.54,
+  color:0xffc786
+});
+
+const lanternBodies=[];
+const lanternCaps=[];
+const lanternWires=[];
+const glowSprites=[];
+const pointLights=[];
+
+function addLantern(position,size,wireLength=0,light=false){
+  lanternBodies.push({
+    position:position.clone(),
+    scale:V(.115*size,.31*size,.115*size)
+  });
+
+  for(const sign of [-1,1]){
+    lanternCaps.push({
+      position:position.clone().add(
+        V(0,sign*.17*size,0)
+      ),
+      scale:V(.135*size,.036*size,.135*size)
+    });
+  }
+
+  if(wireLength>0){
+    lanternWires.push({
+      position:position.clone().add(
+        V(0,.17*size+wireLength*.5,0)
+      ),
+      scale:V(.006,wireLength,.006)
+    });
+  }
+
+  const sprite=new THREE.Sprite(glowMaterial);
+
+  sprite.position.copy(position);
+  sprite.scale.setScalar(size*.96);
+
+  world.add(sprite);
+  glowSprites.push(sprite);
+
+  if(light){
+    const illumination=new THREE.PointLight(
+      0xffb35e,
+      5.4,
+      4.8,
+      2
+    );
+
+    illumination.position.copy(position);
+
+    scene.add(illumination);
+    pointLights.push(illumination);
+  }
+}
+
+for(let i=0;i<SECTIONS;i+=4){
+  const a=i/SECTIONS*TAU;
+
+  addLantern(
+    polar(RAIL_RADIUS,a,1.92),
+    .98,
+    0,
+    i%12===0
+  );
+}
+
+for(let i=0;i<Math.min(lanternSites.length,44);i++){
+  const point=lanternSites[i].clone();
+  const length=range(.34,1.03);
+
+  point.y-=length+.17;
+
+  addLantern(
+    point,
+    range(.72,1.18),
+    length,
+    i<3
+  );
+}
+
+batch(
+  new THREE.CylinderGeometry(.8,1,1,12),
+  lanternMaterial,
+  lanternBodies,
+  world,
+  false
+);
+
+batch(
+  new THREE.CylinderGeometry(1,1,1,12),
+  darkBronze,
+  lanternCaps
+);
+
+batch(
+  new THREE.CylinderGeometry(1,1,1,5),
+  darkBronze,
+  lanternWires,
+  world,
+  false
+);
+
+/* --------------------------------------------------
+   OBSERVATORY PAVILION
+-------------------------------------------------- */
+
+const pavilion=new THREE.Group();
+
+pavilion.position.set(-5.85,0,-3.65);
+world.add(pavilion);
+
+const platformMaterial=pbr(0xc6b7a5,.76,.05,{
+  map:stoneTexture,
+  bumpMap:stoneTexture,
+  bumpScale:.035
+});
+
+for(let i=0;i<3;i++){
+  const step=mesh(
+    new THREE.CylinderGeometry(
+      1.78-i*.105,
+      1.8-i*.105,
+      .115,
+      40
+    ),
+    platformMaterial,
+    pavilion
+  );
+
+  step.position.y=.055+i*.11;
+}
+
+for(let i=0;i<8;i++){
+  const a=i/8*TAU;
+
+  const column=mesh(
+    new THREE.CylinderGeometry(.075,.105,2.46,16),
+    platformMaterial,
+    pavilion
+  );
+
+  column.position.copy(polar(1.42,a,1.55));
+
+  for(const h of [.42,2.71]){
+    const collar=mesh(
+      new THREE.CylinderGeometry(.145,.145,.12,16),
+      bronze,
+      pavilion
+    );
+
+    collar.position.copy(polar(1.42,a,h));
+  }
+}
+
+const roofProfile=[
+  new THREE.Vector2(0,4.12),
+  new THREE.Vector2(.13,3.98),
+  new THREE.Vector2(.28,3.87),
+  new THREE.Vector2(.52,3.73),
+  new THREE.Vector2(.83,3.57),
+  new THREE.Vector2(1.08,3.37),
+  new THREE.Vector2(1.31,3.16),
+  new THREE.Vector2(1.52,2.96),
+  new THREE.Vector2(1.82,2.84),
+  new THREE.Vector2(1.91,2.8),
+  new THREE.Vector2(1.84,2.75)
+];
+
+const roof=mesh(
+  new THREE.LatheGeometry(roofProfile,64),
+  pbr(0x456e75,.48,.66,{
+    side:THREE.DoubleSide
+  }),
+  pavilion
+);
+
+for(let i=0;i<8;i++){
+  const a=i/8*TAU;
+
+  const points=roofProfile.map(
+    profile=>polar(profile.x,a,profile.y+.012)
+  );
+
+  const curve=new THREE.CatmullRomCurve3(points);
+
+  mesh(
+    new THREE.TubeGeometry(curve,28,.026,7,false),
+    gold,
+    pavilion
+  );
+}
+
+/* Snow cap for winter: a slightly puffed copy of the roof, plus a drift on the eave. */
+const pavilionSnow=new THREE.Group();
+pavilion.add(pavilionSnow);
+{
+  const snowMaterial=pbr(0xf6f9ff,.9,0,{side:THREE.DoubleSide,emissive:0x26303f});
+  const cap=roofProfile.slice(0,-1).map((v,i)=>new THREE.Vector2(
+    v.x*1.012+(i?.012:0),v.y+.05+.022*Math.sin(i*1.7)
+  ));
+  cap[0].x=0;
+  mesh(new THREE.LatheGeometry(cap,64),snowMaterial,pavilionSnow);
+  const drift=mesh(new THREE.TorusGeometry(1.86,.075,8,64),snowMaterial,pavilionSnow);
+  drift.rotation.x=PI/2;
+  drift.position.y=2.83;
+  drift.scale.z=.55;
+  const tip=mesh(new THREE.SphereGeometry(.1,12,8),snowMaterial,pavilionSnow);
+  tip.position.y=4.27;
+  tip.scale.y=.6;
+  pavilionSnow.visible=false;
+}
+
+const finial=mesh(
+  new THREE.SphereGeometry(.12,16,12),
+  gold,
+  pavilion
+);
+
+finial.position.y=4.18;
+
+addPavilionLight();
+
+function addPavilionLight(){
+  const light=new THREE.PointLight(
+    0xffbd77,7,5.5,2
+  );
+
+  light.position.set(-5.85,2,-3.65);
+
+  scene.add(light);
+  pointLights.push(light);
+}
+
+/* --------------------------------------------------
+   BENCHES
+-------------------------------------------------- */
+
+function bench(position,rotation){
+  const group=new THREE.Group();
+
+  group.position.copy(position);
+  group.rotation.y=rotation;
+
+  world.add(group);
+
+  for(let i=0;i<4;i++){
+    const plank=mesh(
+      new RoundedBoxGeometry(1.7,.065,.115,2,.016),
+      wood,
+      group
+    );
+
+    plank.position.set(0,.49,-.185+i*.125);
+  }
+
+  for(let i=0;i<3;i++){
+    const plank=mesh(
+      new RoundedBoxGeometry(1.7,.108,.064,2,.016),
+      wood,
+      group
+    );
+
+    plank.position.set(0,.72+i*.14,-.245);
+    plank.rotation.x=-.12;
+  }
+
+  for(const side of [-1,1]){
+    for(const z of [-.17,.17]){
+      const leg=mesh(
+        new THREE.CylinderGeometry(.031,.043,.46,9),
+        darkBronze,
+        group
+      );
+
+      leg.position.set(side*.66,.24,z);
+    }
+
+    const upright=mesh(
+      new THREE.CylinderGeometry(.026,.031,.71,9),
+      bronze,
+      group
+    );
+
+    upright.position.set(side*.66,.74,-.24);
+  }
+}
+
+bench(V(5.7,.015,3.6),Math.atan2(5.7,3.6));
+bench(V(-5.4,.015,4.1),Math.atan2(-5.4,4.1));
+bench(V(5.9,.015,-3.8),Math.atan2(5.9,-3.8));
+
+/* --------------------------------------------------
+   FLOWER BEDS AND SMALL GARDENS
+-------------------------------------------------- */
+
+const gardenLeaves=[],gardenStems=[],outerPetals=[],innerPetals=[],flowerHearts=[],tulips=[],buds=[];
+
+for(const angle of [.24,1.21,2.31,3.3,4.57,5.5]){
+  const center=polar(8.45,angle,.03);
+  /* Each bed has two colour families, planted in drifts. */
+  const scheme=choice([[0xf58fb0,0xfff1f4],[0xb99af0,0xf1e6ff],[0xff9f7a,0xffe0a8],[0x8fa8ff,0xf4f6ff]]);
+
+  for(let i=0;i<90;i++){
+    const a=range(0,TAU),r=Math.sqrt(random());
+    const x=center.x+Math.cos(a)*r*.88,z=center.z+Math.sin(a)*r*.62;
+    const height=range(.17,.46)*(1.12-.35*r);
+
+    for(let k=0;k<2;k++){
+      const size=range(.11,.2);
+      gardenLeaves.push({
+        position:V(x,.035,z),
+        rotation:[0,range(0,TAU),range(1.9,2.6)],
+        scale:V(size*.65,size,size),
+        color:choice([0x4f8a42,0x6b9c4c,0x3f7440])
+      });
+    }
+    if(random()<.3) continue;
+
+    gardenStems.push({position:V(x,height/2,z),scale:V(.007,height,.007)});
+    const color=scheme[random()<.62?0:1];
+    const spin=range(0,TAU),kind=random();
+    const top=V(x,height,z);
+
+    if(kind<.62){                       /* layered daisy-like bloom */
+      const size=range(.055,.092),tilt=[-PI/2+range(-.3,.3),range(-.3,.3),spin];
+      outerPetals.push({position:top,rotation:tilt,scale:V(size,size,size),color});
+      innerPetals.push({position:top.clone().add(V(0,size*.16,0)),rotation:[tilt[0],tilt[1],spin+.63],
+        scale:V(size*.62,size*.62,size*.95),color:scheme[1]});
+      flowerHearts.push({position:top.clone().add(V(0,size*.24,0)),scale:V(size*.23,size*.17,size*.23),color:0xf6c453});
+    }else if(kind<.82){                 /* tulip */
+      const size=range(.04,.058);
+      tulips.push({position:top,rotation:[range(-.14,.14),spin,range(-.14,.14)],scale:V(size,size*1.7,size),color});
+    }else{                              /* lavender-like spike */
+      for(let j=0;j<7;j++){
+        const s=.024*(1-j*.09);
+        buds.push({position:V(x+range(-.018,.018),height+j*.025,z+range(-.018,.018)),scale:V(s,s*1.3,s),color:0xa98be0});
+      }
+    }
+  }
+}
+
+const tulipGeometry=new THREE.LatheGeometry(
+  [[0,0],[.55,.08],[.95,.4],[1,.72],[.8,1.05]].map(([x,y])=>new THREE.Vector2(x,y)),18);
+{
+  const p=tulipGeometry.attributes.position;
+  for(let i=0;i<p.count;i++){
+    const theta=Math.atan2(p.getZ(i),p.getX(i)),y=p.getY(i);
+    if(y>1) p.setY(i,y+.2*Math.abs(Math.cos(theta*3)));   /* petal tips */
+  }
+  tulipGeometry.computeVertexNormals();
+}
+const petalSkin=pbr(0xffffff,.7,0,{side:THREE.DoubleSide,emissive:0x2a1622,emissiveIntensity:.6});
+const dot=new THREE.SphereGeometry(1,8,6);
+
+batch(hangingLeafGeometry,pbr(0xffffff,.8,0,{map:hangingLeafTexture,side:THREE.DoubleSide}),gardenLeaves,world,false);
+batch(new THREE.CylinderGeometry(1,1,1,5),pbr(0x5d8444,.9),gardenStems,world,false);
+batch(vineBlossomGeometry,petalSkin,outerPetals,world,false);
+batch(vineBlossomGeometry,petalSkin,innerPetals,world,false);
+batch(dot,pbr(0xffffff,.6),flowerHearts,world,false);
+batch(tulipGeometry,petalSkin,tulips,world,false);
+batch(dot,petalSkin,buds,world,false);
+
+/* --------------------------------------------------
+   WATERFALLS, SPRAY AND FOAM
+-------------------------------------------------- */
+
+const waterfallUniforms={
+  time:{value:0},
+  night:{value:.16}
+};
+
+const waterfallMaterial=new THREE.ShaderMaterial({
+  uniforms:waterfallUniforms,
+  transparent:true,
+  depthWrite:false,
+  side:THREE.DoubleSide,
+
+  vertexShader:`
+    uniform float time;
+    varying vec2 vUv;
+
+    void main(){
+      vUv=uv;
+
+      vec3 p=position;
+
+      p.x+=sin(
+        uv.y*17.0-time*2.2+p.z
+      )*.025;
+
+      p.z+=sin(
+        uv.y*23.0-time*2.8+p.x
+      )*.023;
+
+      gl_Position=projectionMatrix*
+                  modelViewMatrix*
+                  vec4(p,1.0);
+    }
+  `,
+
+  fragmentShader:`
+    uniform float time;
+    uniform float night;
+
+    varying vec2 vUv;
+
+    float hash(vec2 p){
+      return fract(
+        sin(dot(p,vec2(127.1,311.7)))*
+        43758.5453123
+      );
+    }
+
+    float noise2(vec2 p){
+      vec2 i=floor(p);
+      vec2 f=fract(p);
+
+      f=f*f*(3.0-2.0*f);
+
+      return mix(
+        mix(hash(i),hash(i+vec2(1,0)),f.x),
+        mix(hash(i+vec2(0,1)),
+            hash(i+vec2(1,1)),f.x),
+        f.y
+      );
+    }
+
+    void main(){
+      vec2 uv=vUv;
+
+      float stream=noise2(
+        vec2(uv.x*35.0,uv.y*6.0-time*3.3)
+      );
+
+      stream+=noise2(
+        vec2(uv.x*93.0,uv.y*15.0-time*6.1)
+      )*.42;
+
+      float edge=smoothstep(0.0,.17,uv.x)*
+                 smoothstep(0.0,.17,1.0-uv.x);
+
+      vec3 color=mix(
+        vec3(.58,.84,.94),
+        vec3(.92,.98,1.0),
+        stream*.63
+      );
+
+      color*=1.0-night*.47;
+
+      float alpha=edge*(.21+stream*.44);
+
+      gl_FragColor=vec4(color,alpha);
+
+      #include <tonemapping_fragment>
+      #include <colorspace_fragment>
+    }
+  `
+});
+
+const waterfallEnds=[];
+
+function waterfall(parent,origin,angle,width,length){
+  const vertices=[];
+  const uvs=[];
+  const indices=[];
+
+  const rows=38;
+  const columns=13;
+
+  const tangent=V(-Math.sin(angle),0,Math.cos(angle));
+  const outward=V(Math.cos(angle),0,Math.sin(angle));
+
+  for(let j=0;j<=rows;j++){
+    const t=j/rows;
+
+    for(let i=0;i<=columns;i++){
+      const u=i/columns;
+
+      const point=origin.clone();
+
+      point.addScaledVector(
+        tangent,
+        (u-.5)*width*(1+t*.43)
+      );
+
+      point.addScaledVector(
+        outward,
+        .12+Math.sqrt(t)*.75+
+        Math.sin(u*8+t*4)*.053
+      );
+
+      point.y-=t*length;
+
+      vertices.push(point.x,point.y,point.z);
+      uvs.push(u,t);
+    }
+  }
+
+  for(let j=0;j<rows;j++){
+    for(let i=0;i<columns;i++){
+      const a=j*(columns+1)+i;
+      const b=a+columns+1;
+
+      indices.push(a,b,a+1,b,b+1,a+1);
+    }
+  }
+
+  const geometry=new THREE.BufferGeometry();
+
+  geometry.setAttribute(
+    "position",
+    new THREE.Float32BufferAttribute(vertices,3)
+  );
+
+  geometry.setAttribute(
+    "uv",
+    new THREE.Float32BufferAttribute(uvs,2)
+  );
+
+  geometry.setIndex(indices);
+  geometry.computeVertexNormals();
+
+  const object=mesh(
+    geometry,
+    waterfallMaterial,
+    parent,
+    false
+  );
+
+  object.renderOrder=2;
+
+  if(parent===world){
+    const end=origin.clone().addScaledVector(outward,.93);
+    end.y=SEA+.14;
+
+    waterfallEnds.push(end);
+  }
+}
+
+for(const a of [.78,2.86,4.94]){
+  const start=polar(
+    islandRadius(a,.01)+.02,
+    a,
+    -.07
+  );
+
+  waterfall(
+    world,
+    start,
+    a,
+    range(.42,.76),
+    14.15
+  );
+}
+
+const sprayTexture=makeTexture(128,(ctx,size)=>{
+  const gradient=ctx.createRadialGradient(
+    64,64,0,64,64,64
+  );
+
+  gradient.addColorStop(0,"rgba(255,255,255,.65)");
+  gradient.addColorStop(.36,"rgba(240,250,255,.31)");
+  gradient.addColorStop(1,"rgba(255,255,255,0)");
+
+  ctx.fillStyle=gradient;
+  ctx.fillRect(0,0,size,size);
+});
+
+const foamPositions=[];
+
+for(const end of waterfallEnds){
+  for(let i=0;i<130;i++){
+    const a=range(0,TAU);
+    const r=Math.sqrt(random())*1.28;
+
+    foamPositions.push(
+      end.x+Math.cos(a)*r,
+      SEA+range(.12,.57),
+      end.z+Math.sin(a)*r
+    );
+  }
+}
+
+const foamGeometry=new THREE.BufferGeometry();
+
+foamGeometry.setAttribute(
+  "position",
+  new THREE.Float32BufferAttribute(foamPositions,3)
+);
+
+const foam=new THREE.Points(
+  foamGeometry,
+  new THREE.PointsMaterial({
+    color:0xe3f5ff,
+    map:sprayTexture,
+    size:.48,
+    transparent:true,
+    opacity:.58,
+    depthWrite:false
+  })
+);
+
+world.add(foam);
+
+/* --------------------------------------------------
+   DISTANT FLOATING ISLANDS
+-------------------------------------------------- */
+
+/* Natural trees for the surrounding islands: bent tapered trunks, clustered
+   lumpy crowns shaded light-on-top, and the odd conifer or blossom tree. */
+function lumpy(geometry,seed,amount,shade){
+  const p=geometry.attributes.position,colors=[];
+  for(let i=0;i<p.count;i++){
+    const x=p.getX(i),y=p.getY(i),z=p.getZ(i);
+    const n=Math.sin(x*3.1+seed)*Math.cos(z*2.7+y*1.9+seed*1.7)*.5+Math.sin(y*4.3+x*2.1-seed)*.3;
+    const k=1+n*amount;
+    p.setXYZ(i,x*k,y*k*(y<0?.78:1),z*k);
+    const light=THREE.MathUtils.clamp(.62+y*.3+n*.18,.35,1.1)*shade;
+    colors.push(light,light,light*.97);
+  }
+  geometry.setAttribute("color",new THREE.Float32BufferAttribute(colors,3));
+  geometry.computeVertexNormals();
+  return geometry;
+}
+
+const farBlobs=[1,2,3].map(i=>lumpy(new THREE.IcosahedronGeometry(1,2),i*7.3,.42,1));
+const farCone=lumpy(new THREE.ConeGeometry(1,1.25,9,4),4.1,.2,1);
+const farTrunk=(()=>{
+  const g=new THREE.CylinderGeometry(.42,1,1,7,6);
+  const p=g.attributes.position;
+  for(let i=0;i<p.count;i++){
+    const y=p.getY(i)+.5;
+    p.setX(i,p.getX(i)+Math.sin(y*2.6)*.35*y);
+  }
+  g.computeVertexNormals();
+  return g;
+})();
+const farFoliageMaterial=pbr(0xffffff,.88,0,{vertexColors:true});
+const farGreens=[0x4f7a45,0x5f8f4a,0x6f9e52,0x3f6b43,0x7aa457];
+const farBlossoms=[0xeaa9bf,0xf3c3d1,0xd994ae];
+const farDarks=[0x2f5a3b,0x3a6a45,0x30523d];
+
+const distantIslands=[];
+
+function distantIsland(angle,distance,height,scale){
+  const group=new THREE.Group();
+
+  group.position.copy(polar(distance,angle,height));
+  group.scale.setScalar(scale);
+
+  world.add(group);
+
+  createFoundation(group,.32);
+
+  const cap=new THREE.Mesh(
+    new THREE.CircleGeometry(10.39,72),
+    mossMaterial
+  );
+
+  cap.rotation.x=-PI/2;
+  cap.position.y=-.08;
+
+  group.add(cap);
+
+  const trunks=[];
+  const crowns=[[],[],[]];
+  const cones=[];
+
+  for(let i=0;i<30;i++){
+    const a=range(0,TAU);
+    const r=Math.sqrt(random())*8.6;
+    const h=range(1.1,2.8);
+    const base=polar(r,a,-.04);
+    const lean=range(-.08,.08);
+    const kind=random();
+
+    if(kind<.2){                         /* conifer: three stacked tiers */
+      const height=h*1.25;
+      trunks.push({position:base.clone().add(V(0,height*.2,0)),scale:V(.09,height*.4,.09)});
+      for(let tier=0;tier<3;tier++){
+        const w=range(.62,.8)*(1-tier*.27)*(h/2.2+.45);
+        cones.push({
+          position:base.clone().add(V(0,height*(.34+tier*.24),0)),
+          rotation:[0,range(0,TAU),0],
+          scale:V(w,height*.3,w),
+          color:choice(farDarks)
+        });
+      }
+      continue;
+    }
+
+    trunks.push({
+      position:base.clone().add(V(0,h/2,0)),
+      rotation:[range(-.05,.05),a,lean],
+      scale:V(.12,h,.12)
+    });
+
+    const top=base.clone().add(V(lean*h*.9,h*.98,0));
+    const blossom=random()<.09;
+    const tone=blossom?choice(farBlossoms):choice(farGreens);
+    const size=range(.62,.98)*(h/2.2+.4);
+
+    /* One big centre blob plus a ring of smaller ones, each a different shape. */
+    crowns[i%3].push({
+      position:top.clone().add(V(0,size*.35,0)),
+      rotation:[range(-.3,.3),range(0,TAU),range(-.3,.3)],
+      scale:V(size*1.1,size*.95,size*1.1),
+      color:tone
+    });
+    for(let k=0;k<4;k++){
+      const around=k/4*TAU+range(-.5,.5),sub=size*range(.5,.72);
+      crowns[(i+k+1)%3].push({
+        position:top.clone().add(V(Math.cos(around)*size*.78,size*range(-.05,.4),Math.sin(around)*size*.78)),
+        rotation:[range(-.4,.4),range(0,TAU),range(-.4,.4)],
+        scale:V(sub,sub*range(.75,1),sub),
+        color:random()<.25?new THREE.Color(tone).offsetHSL(range(-.02,.02),0,.07).getHex():tone
+      });
+    }
+
+    /* A low bush beside some of the trees. */
+    if(random()<.55){
+      const b=range(.22,.42),side=a+range(.4,1.2);
+      crowns[(i+2)%3].push({
+        position:base.clone().add(V(Math.cos(side)*.55,b*.35,Math.sin(side)*.55)),
+        rotation:[0,range(0,TAU),0],
+        scale:V(b*1.3,b,b*1.3),
+        color:choice(farGreens)
+      });
+    }
+  }
+
+  batch(farTrunk,barkMaterial,trunks,group,false);
+  batch(farCone,farFoliageMaterial,cones,group,false);
+  farBlobs.forEach((geometry,k)=>batch(geometry,farFoliageMaterial,crowns[k],group,false));
+
+  const fallAngle=angle+PI;
+
+  waterfall(
+    group,
+    polar(10.45,fallAngle,-.1),
+    fallAngle,
+    .77,
+    (height-SEA)/scale
+  );
+
+  distantIslands.push(group);
+}
+
+distantIsland(4.05,55,7,.48);
+distantIsland(5.61,66,13,.35);
+distantIsland(2.35,70,5,.39);
+distantIsland(.18,59,10,.29);
+
+/* --------------------------------------------------
+   ATMOSPHERIC MIST
+-------------------------------------------------- */
+
+const mistTexture=makeTexture(256,(ctx,size)=>{
+  const image=ctx.createImageData(size,size);
+
+  for(let y=0;y<size;y++){
+    for(let x=0;x<size;x++){
+      const u=x/size-.5;
+      const v=y/size-.5;
+      const distance=Math.sqrt(u*u+v*v)*2;
+
+      const n=fbm(
+        u*4.7+5,
+        v*5.2,
+        8,
+        5
+      );
+
+      const alpha=Math.max(
+        0,
+        1-distance
+      )*Math.max(.04,.5+n);
+
+      const i=(y*size+x)*4;
+
+      image.data[i]=222;
+      image.data[i+1]=224;
+      image.data[i+2]=245;
+      image.data[i+3]=alpha*220;
+    }
+  }
+
+  ctx.putImageData(image,0,0);
+});
+
+const mistMaterial=new THREE.SpriteMaterial({
+  map:mistTexture,
+  color:0xd2d5ed,
+  opacity:.21,
+  transparent:true,
+  depthWrite:false
+});
+
+const mistClouds=[];
+
+for(let i=0;i<(mobile?17:34);i++){
+  const a=range(0,TAU);
+  const r=range(12,65);
+
+  const sprite=new THREE.Sprite(mistMaterial);
+
+  sprite.position.copy(
+    polar(r,a,range(-12,-3))
+  );
+
+  sprite.scale.set(
+    range(9,26),
+    range(2.2,6),
+    1
+  );
+
+  sprite.userData={
+    x:sprite.position.x,
+    y:sprite.position.y,
+    z:sprite.position.z,
+    phase:range(0,TAU)
+  };
+
+  world.add(sprite);
+  mistClouds.push(sprite);
+}
+
+/* --------------------------------------------------
+   FALLING PETALS
+-------------------------------------------------- */
+
+const petalCount=mobile?130:360;
+
+const petalGeometry=new THREE.PlaneGeometry(.073,.045);
+
+const petalMaterial=new THREE.MeshStandardMaterial({
+  color:0xffb3c8,
+  roughness:.9,
+  side:THREE.DoubleSide
+});
+
+const petals=new THREE.InstancedMesh(
+  petalGeometry,
+  petalMaterial,
+  petalCount
+);
+
+const petalData=[];
+
+for(let i=0;i<petalCount;i++){
+  petalData.push({
+    x:range(-5.4,5.4),
+    z:range(-5.3,5.3),
+    y:range(.1,9.3),
+    speed:range(.14,.48),
+    phase:range(0,TAU),
+    scale:range(.5,1.35)
+  });
+}
+
+petals.frustumCulled=false;
+world.add(petals);
+
+const petalDummy=new THREE.Object3D();
+
+function animatePetals(time){
+  for(let i=0;i<petalCount;i++){
+    const p=petalData[i];
+
+    const y=((p.y-time*p.speed)%9.2+9.2)%9.2;
+
+    petalDummy.position.set(
+      p.x+Math.sin(time*.43+p.phase)*.72,
+      y+.055,
+      p.z+Math.cos(time*.36+p.phase)*.42
+    );
+
+    petalDummy.rotation.set(
+      time*.9+p.phase,
+      time*.7,
+      time*.33+p.phase
+    );
+
+    petalDummy.scale.setScalar(p.scale);
+    petalDummy.updateMatrix();
+
+    petals.setMatrixAt(i,petalDummy.matrix);
+  }
+
+  petals.instanceMatrix.needsUpdate=true;
+}
+
+/* Fallen petals on the ground */
+
+const fallenPetals=[];
+
+for(let i=0;i<(mobile?360:950);i++){
+  const a=range(0,TAU);
+  const r=Math.sqrt(random())*7.5;
+
+  const size=range(.55,1.22);
+
+  fallenPetals.push({
+    position:polar(r,a,range(.033,.047)),
+    rotation:[
+      -PI/2+range(-.08,.08),
+      0,
+      range(0,TAU)
+    ],
+    scale:V(size,size,1),
+    color:choice([
+      0xffb1c6,
+      0xffd3dc,
+      0xffbcc8
+    ])
+  });
+}
+
+batch(
+  petalGeometry,
+  petalMaterial,
+  fallenPetals,
+  world,
+  false
+);
+
+/* --------------------------------------------------
+   SUBTLE FLOATING LIGHT PARTICLES
+-------------------------------------------------- */
+
+const fireflyPositions=[];
+
+for(let i=0;i<(mobile?55:145);i++){
+  const a=range(0,TAU);
+  const r=range(1.5,12);
+
+  fireflyPositions.push(
+    Math.cos(a)*r,
+    range(.3,7.6),
+    Math.sin(a)*r
+  );
+}
+
+const fireflyGeometry=new THREE.BufferGeometry();
+
+fireflyGeometry.setAttribute(
+  "position",
+  new THREE.Float32BufferAttribute(fireflyPositions,3)
+);
+
+const fireflies=new THREE.Points(
+  fireflyGeometry,
+  new THREE.PointsMaterial({
+    map:glowTexture,
+    color:0xffd58a,
+    size:.115,
+    opacity:.72,
+    transparent:true,
+    depthWrite:false,
+    blending:THREE.AdditiveBlending
+  })
+);
+
+world.add(fireflies);
+
+/* --------------------------------------------------
+   CAMERA FLIGHTS
+-------------------------------------------------- */
+
+let cameraFlight=null;
+
+const views={
+  island:{
+    position:V(12,7,35),
+    target:V(0,.5,0)
+  },
+
+  tree:{
+    position:V(5.4,3.8,8.8),
+    target:V(.1,3.75,0)
+  },
+
+  locks:{
+    position:V(1.3,1.35,11.5),
+    target:V(.75,.91,10)
+  },
+
+  pavilion:{
+    position:V(-2.4,2.3,.55),
+    target:V(-5.85,1.65,-3.65)
+  },
+
+  below:{
+    position:V(18,-8.6,20),
+    target:V(0,-4.75,0)
+  },
+
+  above:{
+    position:V(4,27,7),
+    target:V(0,.1,0)
+  }
+};
+
+function flyTo(position,target,duration=2100){
+  controls.autoRotate=false;
+  controls.enabled=false;
+
+  cameraFlight={
+    start:performance.now(),
+    duration,
+    fromPosition:camera.position.clone(),
+    fromTarget:controls.target.clone(),
+    toPosition:position.clone(),
+    toTarget:target.clone()
+  };
+}
+
+function updateFlight(now){
+  if(!cameraFlight) return;
+
+  const f=cameraFlight;
+
+  const t=Math.min(
+    1,
+    (now-f.start)/f.duration
+  );
+
+  const smooth=t*t*(3-2*t);
+
+  camera.position.lerpVectors(
+    f.fromPosition,
+    f.toPosition,
+    smooth
+  );
+
+  controls.target.lerpVectors(
+    f.fromTarget,
+    f.toTarget,
+    smooth
+  );
+
+  const arc=Math.min(
+    5,
+    f.fromPosition.distanceTo(f.toPosition)*.12
+  );
+
+  camera.position.y+=Math.sin(t*PI)*arc;
+
+  camera.lookAt(controls.target);
+
+  if(t>=1){
+    cameraFlight=null;
+    controls.enabled=true;
+    controls.update();
+  }
+}
+
+function focusLock(record){
+  const t=slotTransform(record.slot);
+
+  const position=t.position.clone().add(
+    polar(.76,t.angle,.15)
+  );
+
+  flyTo(
+    position,
+    t.position.clone(),
+    2400
+  );
+}
+
+document.querySelectorAll("[data-view]").forEach(button=>{
+  button.addEventListener("click",()=>{
+    const view=views[button.dataset.view];
+
+    flyTo(view.position,view.target);
+  });
+});
+
+$("rotateButton").addEventListener("click",()=>{
+  controls.autoRotate=!controls.autoRotate;
+
+  notify(
+    controls.autoRotate ?
+    "Automatic rotation enabled" :
+    "Automatic rotation paused"
+  );
+});
+
+controls.addEventListener("start",()=>{
+  controls.autoRotate=false;
+});
+
+/* --------------------------------------------------
+   AUTOMATIC LOCAL DAY / NIGHT + MANUAL PREVIEW
+-------------------------------------------------- */
+
+let desiredNight=.16;
+let currentNight=.16;
+
+// The visitor's coordinates stay in memory and are never transmitted.
+let visitorCoordinates=null;
+let timeMode="auto"; // auto | manual-night | manual-day
+let automaticTimeSource="local-clock";
+let automaticTimeAccumulator=0;
+
+const clamp01=value=>Math.max(0,Math.min(1,value));
+
+function smoothRange(edge0,edge1,value){
+  const t=clamp01((value-edge0)/(edge1-edge0));
+  return t*t*(3-2*t);
+}
+
+// NOAA-style solar-position approximation. Longitude is positive east.
+function solarElevation(latitude,longitude,date=new Date()){
+  const year=date.getUTCFullYear();
+  const month=date.getUTCMonth();
+  const day=date.getUTCDate();
+  const utcMinutes=
+    date.getUTCHours()*60+
+    date.getUTCMinutes()+
+    date.getUTCSeconds()/60;
+
+  const dayOfYear=Math.floor(
+    (Date.UTC(year,month,day)-Date.UTC(year,0,0))/86400000
+  );
+
+  const yearLength=(new Date(Date.UTC(year,1,29)).getUTCMonth()===1)?366:365;
+  const gamma=2*Math.PI/yearLength*(
+    dayOfYear-1+(utcMinutes/1440-.5)
+  );
+
+  const equationOfTime=229.18*(
+    .000075+
+    .001868*Math.cos(gamma)-
+    .032077*Math.sin(gamma)-
+    .014615*Math.cos(2*gamma)-
+    .040849*Math.sin(2*gamma)
+  );
+
+  const declination=
+    .006918-
+    .399912*Math.cos(gamma)+
+    .070257*Math.sin(gamma)-
+    .006758*Math.cos(2*gamma)+
+    .000907*Math.sin(2*gamma)-
+    .002697*Math.cos(3*gamma)+
+    .00148*Math.sin(3*gamma);
+
+  let solarMinutes=(utcMinutes+equationOfTime+4*longitude)%1440;
+  if(solarMinutes<0) solarMinutes+=1440;
+
+  const hourAngle=(solarMinutes/4-180)*Math.PI/180;
+  const latitudeRadians=latitude*Math.PI/180;
+
+  const cosineZenith=
+    Math.sin(latitudeRadians)*Math.sin(declination)+
+    Math.cos(latitudeRadians)*Math.cos(declination)*Math.cos(hourAngle);
+
+  return 90-Math.acos(Math.max(-1,Math.min(1,cosineZenith)))*180/Math.PI;
+}
+
+function nightFromSolarElevation(elevation){
+  // Civil twilight is blended smoothly from daylight into full night.
+  return 1-smoothRange(-6,3,elevation);
+}
+
+function nightFromLocalClock(date=new Date()){
+  // Approximation used only when the visitor declines location access.
+  const localHour=date.getHours()+date.getMinutes()/60+date.getSeconds()/3600;
+  const morning=smoothRange(5.5,7,localHour);
+  const evening=1-smoothRange(17,18.5,localHour);
+  return 1-morning*evening;
+}
+
+function automaticNightValue(){
+  if(visitorCoordinates){
+    return nightFromSolarElevation(
+      solarElevation(
+        visitorCoordinates.latitude,
+        visitorCoordinates.longitude
+      )
+    );
+  }
+
+  return nightFromLocalClock();
+}
+
+function updateTimeButton(){
+  const button=$("dayNight");
+
+  if(timeMode==="auto"){
+    button.textContent="◎";
+    button.title=automaticTimeSource==="geolocation"?
+      "Automatic local sunrise and sunset · click for manual preview":
+      "Automatic local-time estimate · allow location access for more accurate sunrise and sunset · click for manual preview";
+    button.setAttribute("aria-label","Automatic local day and night");
+  }else if(timeMode==="manual-night"){
+    button.textContent="☾";
+    button.title="Manual night preview · click for day preview";
+    button.setAttribute("aria-label","Manual night preview");
+  }else{
+    button.textContent="☀";
+    button.title="Manual day preview · click to return to automatic local time";
+    button.setAttribute("aria-label","Manual day preview");
+  }
+}
+
+function refreshAutomaticNight(){
+  if(timeMode!=="auto") return;
+  desiredNight=automaticNightValue();
+  updateTimeButton();
+}
+
+function requestVisitorLocation(){
+  // Geolocation requires HTTPS or localhost in modern browsers.
+  if(!navigator.geolocation){
+    automaticTimeSource="local-clock";
+    refreshAutomaticNight();
+    return;
+  }
+
+  navigator.geolocation.getCurrentPosition(position=>{
+    visitorCoordinates={
+      latitude:position.coords.latitude,
+      longitude:position.coords.longitude
+    };
+
+    automaticTimeSource="geolocation";
+    refreshAutomaticNight();
+  },()=>{
+    // Permission denied, timeout, or unavailable location: use device-local time.
+    visitorCoordinates=null;
+    automaticTimeSource="local-clock";
+    refreshAutomaticNight();
+  },{
+    enableHighAccuracy:false,
+    maximumAge:15*60*1000,
+    timeout:10000
+  });
+}
+
+$("dayNight").addEventListener("click",()=>{
+  if(timeMode==="auto"){
+    // First click previews the opposite of the current local condition.
+    const previewNight=currentNight<.5;
+    timeMode=previewNight?"manual-night":"manual-day";
+    desiredNight=previewNight?1:0;
+  }else if(timeMode==="manual-night"){
+    timeMode="manual-day";
+    desiredNight=0;
+  }else{
+    timeMode="auto";
+    desiredNight=automaticNightValue();
+  }
+
+  updateTimeButton();
+});
+
+const dayFog=C(0xb1a1bd);
+const nightFog=C(0x253858);
+
+const dayWater=C(0x18516d);
+const nightWater=C(0x081d38);
+
+const daylightSky=C(0xffe2ed);
+const nightSky=C(0x829ed0);
+
+// Start immediately with the visitor's device-local clock, then refine it
+// with geographic sunrise/sunset when the visitor grants location permission.
+desiredNight=nightFromLocalClock();
+currentNight=desiredNight;
+updateTimeButton();
+requestVisitorLocation();
+
+function updateLighting(delta,time){
+  currentNight+=(
+    desiredNight-currentNight
+  )*(1-Math.exp(-delta*1.5));
+
+  const n=currentNight;
+
+  skyUniforms.night.value=n;
+  waterfallUniforms.night.value=n;
+
+  sun.intensity=2.85*(1-n)+.12;
+  moonLight.intensity=.78+n*.86;
+  hemisphere.intensity=1.93-n*.95;
+  rimLight.intensity=.76-n*.34;
+
+  hemisphere.color.lerpColors(
+    daylightSky,
+    nightSky,
+    n
+  );
+
+  scene.fog.color.lerpColors(dayFog,nightFog,n);
+
+  ocean.material.uniforms.waterColor.value.lerpColors(
+    dayWater,
+    nightWater,
+    n
+  );
+
+  ocean.material.uniforms.sunDirection.value
+    .copy(skyUniforms.sunDir.value)
+    .lerp(skyUniforms.moonDir.value,n)
+    .normalize();
+
+  ocean.material.uniforms.sunColor.value.setRGB(
+    1-n*.46,
+    .83-n*.21,
+    .68+n*.12
+  );
+
+  lanternMaterial.emissiveIntensity=
+    1.55+n*1.42+Math.sin(time*2.1)*.045;
+
+  glowMaterial.opacity=.37+n*.29;
+
+  pointLights.forEach((light,index)=>{
+    light.intensity=
+      (4.2+n*3.8)*
+      (1+Math.sin(time*1.8+index)*.025);
+  });
+
+  renderer.toneMappingExposure=1.08-n*.11;
+}
+
+/* --------------------------------------------------
+   LIVE 3D LOCK PREVIEW
+-------------------------------------------------- */
+
+const previewScene=new THREE.Scene();
+
+const previewCamera=new THREE.PerspectiveCamera(
+  34,2,.01,20
+);
+
+previewCamera.position.set(.02,.045,.48);
+previewCamera.lookAt(0,.035,0);
+
+const previewRenderer=new THREE.WebGLRenderer({
+  alpha:true,
+  antialias:true
+});
+
+previewRenderer.setPixelRatio(
+  Math.min(devicePixelRatio,1.6)
+);
+
+previewRenderer.outputColorSpace=THREE.SRGBColorSpace;
+previewRenderer.toneMapping=THREE.ACESFilmicToneMapping;
+
+$("preview").appendChild(previewRenderer.domElement);
+
+const previewGroup=new THREE.Group();
+previewScene.add(previewGroup);
+
+const previewLight=new THREE.HemisphereLight(
+  0xfff5ee,
+  0xa8b8de,
+  2.2
+);
+
+previewScene.add(previewLight);
+
+const previewKeyLight=new THREE.DirectionalLight(
+  0xffe4c0,
+  3.8
+);
+
+previewKeyLight.position.set(2,3,4);
+previewScene.add(previewKeyLight);
+
+const previewRim=new THREE.DirectionalLight(
+  0xadceff,
+  2.7
+);
+
+previewRim.position.set(-3,2,-2);
+previewScene.add(previewRim);
+
+let selectedColor=palette[0];
+let selectedMaterial="gold";
+let selectedDetail="none";
+
+const previewBodyMaterial=lockMaterials[selectedMaterial].clone();
+previewBodyMaterial.color.set(selectedColor);
+
+const previewBody=new THREE.Mesh(
+  lockGeometries.classic,
+  previewBodyMaterial
+);
+previewGroup.add(previewBody);
+
+const previewShackle=new THREE.Mesh(
+  shackleGeometry,
+  accentMaterials[selectedMaterial]
+);
+previewShackle.position.y=.022;
+previewGroup.add(previewShackle);
+
+const previewDetailGroup=new THREE.Group();
+previewGroup.add(previewDetailGroup);
+
+function updateLockPreview(){
+  previewBody.geometry=lockGeometries[$("shape").value];
+  previewBodyMaterial.copy(lockMaterials[selectedMaterial]);
+  previewBodyMaterial.color.set(selectedColor);
+  previewShackle.material=accentMaterials[selectedMaterial];
+  previewDetailGroup.clear();
+
+  for(const part of getDetailParts(selectedDetail)){
+    const ornament=new THREE.Mesh(
+      detailGeometries[part.geo],
+      accentMaterials[selectedMaterial]
+    );
+    ornament.position.set(part.x,part.y,part.z);
+    ornament.rotation.z=part.rz||0;
+    ornament.scale.set(part.sx,part.sy,part.sz);
+    ornament.castShadow=true;
+    previewDetailGroup.add(ornament);
+  }
+}
+function resizePreview(){
+  const width=$("preview").clientWidth;
+  const height=$("preview").clientHeight;
+
+  if(!width || !height) return;
+
+  previewRenderer.setSize(width,height,false);
+
+  previewCamera.aspect=width/height;
+  previewCamera.updateProjectionMatrix();
+}
+
+function drawPalette(){
+  $("colors").replaceChildren();
+
+  palette.forEach(color=>{
+    const button=document.createElement("button");
+
+    button.type="button";
+    button.className="swatch";
+    button.style.background=color;
+    button.title=color;
+    button.setAttribute("aria-label","Choose "+color);
+
+    if(color===selectedColor){
+      button.classList.add("active");
+    }
+
+    button.addEventListener("click",()=>{
+      selectedColor=color;
+      updateLockPreview();
+      drawPalette();
+    });
+
+    $("colors").appendChild(button);
+  });
+}
+
+drawPalette();
+
+$("shape").addEventListener("change",updateLockPreview);
+$("material").addEventListener("change",()=>{
+  selectedMaterial=$("material").value;
+  updateLockPreview();
+});
+$("detail").addEventListener("change",()=>{
+  selectedDetail=$("detail").value;
+  updateLockPreview();
+});
+updateLockPreview();
+
+$("createButton").addEventListener("click",()=>{
+  controls.autoRotate=false;
+
+  $("formError").textContent="";
+  $("studio").showModal();
+
+  requestAnimationFrame(resizePreview);
+});
+
+document.querySelectorAll("[data-close]").forEach(button=>{
+  button.addEventListener("click",()=>{
+    button.closest("dialog").close();
+  });
+});
+
+/* --------------------------------------------------
+   WISH CREATION AND SEARCH
+-------------------------------------------------- */
+
+let toastTimeout;
+
+function notify(message){
+  const toast=$("toast");
+
+  toast.textContent=message;
+  toast.classList.add("show");
+
+  clearTimeout(toastTimeout);
+
+  toastTimeout=setTimeout(()=>{
+    toast.classList.remove("show");
+  },3700);
+}
+
+$("wishForm").addEventListener("submit",async event=>{
+  event.preventDefault();
+
+  const name=$("author").value.trim();
+  const message=$("message").value.trim();
+
+  const wantsReminder=$("remindToggle").checked;
+  const remindEmail=$("remindEmail").value.trim();
+  const remindDate=$("remindDate").value;
+
+  if(wantsReminder){
+    const tomorrow=new Date();
+    tomorrow.setHours(0,0,0,0);
+    tomorrow.setDate(tomorrow.getDate()+1);
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(remindEmail)){
+      $("formError").textContent="Please enter a valid email for the reminder.";
+      return;
+    }
+    if(!remindDate || new Date(remindDate+"T00:00")<tomorrow){
+      $("formError").textContent="Please choose a reminder date in the future.";
+      return;
+    }
+  }
+
+  if(!name || !message){
+    $("formError").textContent=
+      "Please enter your name and wish.";
+    return;
+  }
+
+  let slot=nextSlot();
+
+  if(slot<0){
+    $("formError").textContent=
+      "All available lock positions are occupied.";
+    return;
+  }
+
+  const record={
+    id:"W-"+Date.now().toString(36).toUpperCase()+"-"+
+      Math.random().toString(36).slice(2,6).toUpperCase(),
+    wishDate:$("wishDate").value,
+    reminder:wantsReminder?{email:remindEmail,date:remindDate}:null,
+    slot,
+    name,
+    message,
+    color:selectedColor,
+    shape:$("shape").value,
+    material:selectedMaterial,
+    detail:selectedDetail,
+    createdAt:new Date().toISOString(),
+    demo:false
+  };
+
+  /* Save to the shared database first; fall back to this browser if it is unreachable. */
+  const button=event.submitter;
+  if(button) button.disabled=true;
+  let savedOnServer=false;
+
+  try{
+    let response=await postWish(record);
+
+    if(response.status===409){          /* someone took this slot a moment ago */
+      await syncFromServer();
+      record.slot=nextSlot();
+      if(record.slot<0){
+        $("formError").textContent=t("All available lock positions are occupied.");
+        if(button) button.disabled=false;
+        return;
+      }
+      response=await postWish(record);
+    }
+
+    if(response.status===429){
+      $("formError").textContent=t("Too many wishes from this connection. Please try again later.");
+      if(button) button.disabled=false;
+      return;
+    }
+    if(response.status===400){
+      $("formError").textContent=t("Cannot save this wish. Please check your details.");
+      if(button) button.disabled=false;
+      return;
+    }
+    savedOnServer=response.ok;
+  }catch(error){
+    savedOnServer=false;
+  }
+
+  if(button) button.disabled=false;
+
+  const updated=[...localRecords,record];
+
+  try{
+    localStorage.setItem(STORAGE_KEY,JSON.stringify(updated));
+  }catch(error){
+    if(!savedOnServer){
+      $("formError").textContent=
+        t("Cannot save this wish. Browser storage is unavailable.");
+      return;
+    }
+  }
+
+  localRecords=updated;
+  records=[...localRecords];
+
+  occupied.add(record.slot);
+
+  rebuildLocks();
+
+  $("studio").close();
+
+  $("author").value="";
+  $("message").value="";
+  $("wishDate").value="";
+  $("remindToggle").checked=false;
+  $("remindFields").hidden=true;
+  $("remindEmail").value="";
+  $("remindDate").value="";
+
+  focusLock(record);
+
+  notify(
+    savedOnServer
+      ? t("Your wish has found a home")+" · "+record.id
+      : t("Saved only on this device for now. It will sync when the server is reachable.")
+  );
+});
+
+let activeWish=null;
+
+$("remindToggle").addEventListener("change",event=>{
+  $("remindFields").hidden=!event.target.checked;
+  if(event.target.checked){
+    const t=new Date(Date.now()+86400000).toISOString().slice(0,10);
+    $("remindDate").min=t;
+  }
+});
+
+function drawReminder(record){
+  const box=$("wishReminder");
+  box.hidden=!record.reminder;
+  if(!record.reminder) return;
+  const {email,date}=record.reminder;
+  const text=s=>String(s).replace(/[\\;,]/g,"\\$&").replace(/\r?\n/g,"\\n");
+  const day=date.replaceAll("-","");
+  const ics=[
+    "BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Asteria Island//Wish reminder//EN",
+    "BEGIN:VEVENT","UID:"+record.id+"@asteria",
+    "DTSTAMP:"+new Date().toISOString().replace(/[-:]|\.\d+/g,""),
+    "DTSTART;VALUE=DATE:"+day,
+    "SUMMARY:"+text("Did your wish come true? ("+record.id+")"),
+    "DESCRIPTION:"+text(record.name+" wished: "+record.message.slice(0,400)),
+    "BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:Wish reminder","TRIGGER:PT9H","END:VALARM",
+    "END:VEVENT","END:VCALENDAR"
+  ].join("\r\n");
+  box.innerHTML="";
+  box.append(
+    "⏰ Reminder for "+new Date(date+"T00:00").toLocaleDateString(window.dateLocale(),{dateStyle:"long"})+
+    " · "+email+" · "
+  );
+  const link=document.createElement("a");
+  link.textContent="Add to calendar";
+  link.style.color="inherit";
+  link.href="data:text/calendar;charset=utf-8,"+encodeURIComponent(ics);
+  link.download=record.id+".ics";
+  box.append(link);
+}
+
+function drawQr(record,dated){
+  const figure=$("wishQr").parentElement;
+  figure.hidden=typeof qrcode==="undefined";   /* library needs internet */
+  if(figure.hidden) return;
+  qrcode.stringToBytes=qrcode.stringToBytesFuncs["UTF-8"];
+  const code=qrcode(0,"M");
+  code.addData([
+    "Asteria · "+record.id,
+    record.name,
+    dated,
+    record.message
+  ].filter(Boolean).join("\n"),"Byte");
+  code.make();
+  const url=code.createDataURL(4,16);
+  $("wishQr").src=url;
+  $("qrSave").href=url;
+  $("qrSave").download=record.id+".gif";
+}
+
+function showWish(record){
+  if(!record) return;
+
+  activeWish=record;
+
+  $("wishId").textContent=t("LOCK")+" "+record.id;
+  $("wishName").textContent=record.name;
+  $("wishText").textContent=record.message;
+
+  const dated=record.wishDate
+    ? new Date(record.wishDate+"T00:00").toLocaleDateString(window.dateLocale(),{dateStyle:"long"})
+    : "";
+
+  $("wishMeta").textContent=
+    (dated?t("Wished on")+" "+dated+" · ":"")+t("Saved on this device");
+
+  drawQr(record,dated);
+
+  $("wishDialog").showModal();
+}
+
+$("locateWish").addEventListener("click",()=>{
+  $("wishDialog").close();
+
+  if(activeWish) focusLock(activeWish);
+});
+
+function renderSearch(){
+  const query=$("query").value.trim().toLowerCase();
+
+  const matches=records
+    .slice()
+    .reverse()
+    .filter(record=>{
+      return [
+        record.name,
+        record.message,
+        record.id
+      ].some(value=>
+        value.toLowerCase().includes(query)
+      );
+    });
+
+  const container=$("results");
+
+  container.replaceChildren();
+
+  if(!matches.length){
+    const message=document.createElement("p");
+
+    message.textContent="No wishes found.";
+
+    container.appendChild(message);
+    return;
+  }
+
+  for(const record of matches.slice(0,35)){
+    const button=document.createElement("button");
+    button.className="result";
+
+    const name=document.createElement("strong");
+
+    name.textContent=record.name+" · "+record.id;
+    name.dir="auto";
+
+    const text=document.createElement("span");
+    text.dir="auto";
+
+    text.textContent=record.message.slice(0,130);
+
+    button.append(name,text);
+
+    button.addEventListener("click",()=>{
+      $("searchDialog").close();
+      showWish(record);
+    });
+
+    container.appendChild(button);
+  }
+}
+
+$("searchButton").addEventListener("click",()=>{
+  $("query").value="";
+  renderSearch();
+  $("searchDialog").showModal();
+});
+
+$("query").addEventListener("input",renderSearch);
+
+/* --------------------------------------------------
+   3D LOCK PICKING
+-------------------------------------------------- */
+
+const raycaster=new THREE.Raycaster();
+const pointer=new THREE.Vector2();
+
+let pointerStart=null;
+
+renderer.domElement.addEventListener("pointerdown",event=>{
+  pointerStart={
+    x:event.clientX,
+    y:event.clientY
+  };
+});
+
+renderer.domElement.addEventListener("pointerup",event=>{
+  if(!pointerStart || cameraFlight) return;
+
+  const moved=Math.hypot(
+    event.clientX-pointerStart.x,
+    event.clientY-pointerStart.y
+  );
+
+  pointerStart=null;
+
+  if(moved>6) return;
+
+  const bounds=renderer.domElement.getBoundingClientRect();
+
+  pointer.x=
+    (event.clientX-bounds.left)/bounds.width*2-1;
+
+  pointer.y=
+    -(event.clientY-bounds.top)/bounds.height*2+1;
+
+  raycaster.setFromCamera(pointer,camera);
+
+  const hits=raycaster.intersectObjects(
+    lockPickables,
+    false
+  );
+
+  if(hits.length){
+    const hit=hits[0];
+
+    const record=
+      hit.object.userData.records[hit.instanceId];
+
+    if(record){
+      controls.autoRotate=false;
+      showWish(record);
+    }
+  }
+});
+
+/* --------------------------------------------------
+   SCALABLE GRAPHICS SETTINGS
+-------------------------------------------------- */
+
+function applyQuality(value){
+  quality=value;
+
+  const settings={
+    low:{
+      ratio:1,
+      shadows:false,
+      cloudSteps:4,
+      fog:.011,
+      distant:2
+    },
+
+    medium:{
+      ratio:1.3,
+      shadows:true,
+      cloudSteps:7,
+      fog:.0095,
+      distant:3
+    },
+
+    high:{
+      ratio:1.7,
+      shadows:true,
+      cloudSteps:11,
+      fog:.0085,
+      distant:4
+    }
+  }[value];
+
+  renderer.setPixelRatio(
+    Math.min(devicePixelRatio,settings.ratio)
+  );
+
+  renderer.setSize(innerWidth,innerHeight);
+
+  renderer.shadowMap.enabled=settings.shadows;
+
+  skyUniforms.cloudSteps.value=settings.cloudSteps;
+  scene.fog.density=settings.fog;
+
+  canopy.castShadow=value==="high";
+
+  distantIslands.forEach((island,index)=>{
+    island.visible=index<settings.distant;
+  });
+
+  mistClouds.forEach((cloud,index)=>{
+    cloud.visible=value!=="low" || index%2===0;
+  });
+
+  pointLights.forEach((light,index)=>{
+    light.visible=
+      value==="high" ||
+      (value==="medium" && index<5) ||
+      (value==="low" && index<2);
+  });
+
+  scene.traverse(object=>{
+    if(object.isMesh && object.material){
+      const materials=Array.isArray(object.material)?
+        object.material:[object.material];
+
+      materials.forEach(material=>{
+        material.needsUpdate=true;
+      });
+    }
+  });
+}
+
+$("quality").addEventListener("change",event=>{
+  applyQuality(event.target.value);
+  notify(t("Graphics quality")+": "+t(event.target.selectedOptions[0].textContent.trim()));
+});
+
+applyQuality(quality);
+
+/* --------------------------------------------------
+   RESIZE, ANIMATION AND RENDERING
+-------------------------------------------------- */
+
+window.addEventListener("resize",()=>{
+  camera.aspect=innerWidth/innerHeight;
+  camera.updateProjectionMatrix();
+
+  renderer.setSize(innerWidth,innerHeight);
+
+  if($("studio").open){
+    resizePreview();
+  }
+});
+
+document.addEventListener("visibilitychange",()=>{
+  if(!document.hidden && timeMode==="auto"){
+    refreshAutomaticNight();
+  }
+});
+
+const clock=new THREE.Clock();
+
+let elapsed=0;
+let frame=0;
+let firstRender=true;
+
+function animate(now){
+  requestAnimationFrame(animate);
+
+  if(document.hidden) return;
+
+  const delta=Math.min(clock.getDelta(),.05);
+
+  elapsed+=delta;
+  frame++;
+
+  if(timeMode==="auto"){
+    automaticTimeAccumulator+=delta;
+
+    if(automaticTimeAccumulator>=30){
+      automaticTimeAccumulator=0;
+      refreshAutomaticNight();
+    }
+  }
+
+  if(cameraFlight){
+    updateFlight(now);
+  }else{
+    controls.update(delta);
+  }
+
+  if(camera.position.y<SEA+.42){
+    camera.position.y=SEA+.42;
+  }
+
+  sky.position.copy(camera.position);
+
+  skyUniforms.time.value=elapsed;
+  waterfallUniforms.time.value=elapsed;
+  windUniform.value=elapsed;
+  leafWindUniform.value=elapsed;
+
+  updateLighting(delta,elapsed);
+
+  if(quality==="high" || frame%2===0){
+    updateOcean(elapsed);
+  }else{
+    ocean.material.uniforms.time.value=elapsed*.48;
+  }
+
+  animatePetals(elapsed);
+
+  fireflies.rotation.y=elapsed*.012;
+  fireflies.position.y=Math.sin(elapsed*.31)*.16;
+
+  fireflies.material.opacity=
+    .55+Math.sin(elapsed*1.45)*.11;
+
+  foam.position.y=Math.sin(elapsed*1.8)*.08;
+
+  for(const cloud of mistClouds){
+    const data=cloud.userData;
+
+    cloud.position.x=
+      data.x+Math.sin(elapsed*.035+data.phase)*3.4;
+
+    cloud.position.y=
+      data.y+Math.sin(elapsed*.065+data.phase)*.36;
+
+    cloud.position.z=
+      data.z+Math.cos(elapsed*.026+data.phase)*1.8;
+  }
+
+  renderer.render(scene,camera);
+
+  if($("studio").open){
+    previewGroup.rotation.y=
+      -.37+Math.sin(elapsed*.78)*.56;
+
+    previewGroup.rotation.x=
+      Math.sin(elapsed*.41)*.07;
+
+    previewRenderer.render(
+      previewScene,
+      previewCamera
+    );
+  }
+
+  if(firstRender){
+    firstRender=false;
+
+    $("loadingText").textContent=
+      "WELCOME TO ASTERIA";
+
+    setTimeout(()=>{
+      $("loading").style.opacity="0";
+
+      setTimeout(()=>{
+        $("loading").style.display="none";
+      },1150);
+    },350);
+  }
+}
+
+requestAnimationFrame(animate);
+
+/* -------- SEASONS -------- */
+const SEASONS={
+  spring:{far:null,fog:0xb1a1bd,ground:null,crown:null,vine:null,bed:null,fall:[0xffb3c8]},
+  summer:{far:[0x3f8a3a,0x58a043,0x2f6f38],fog:0x93b4c4,ground:0x8fbf6a,crown:[0x6fa84a,0x88bd55,0x558f3f],vine:[0x357a30,0x4a9138,0x66a842],bed:null,fall:null},
+  autumn:{far:[0xe0832e,0xc4472b,0xe9b13c,0x9c7a30],fog:0xc09a88,ground:0xb58a4c,crown:[0xe8872f,0xc9472c,0xf0b23c],vine:[0xc4652a,0xd99a2e,0x9c3b26,0x8a8a36],bed:[0xc4652a,0xd99a2e,0x8a7a36],fall:[0xe07a28,0xc24a2a,0xe6ac34]},
+  winter:{far:null,fog:0xbcc8dc,ground:0xe8eef8,crown:null,vine:null,bed:null,fall:[0xffffff]}
+};
+
+/* Bright greyscale copy of a texture, so a season colour can tint it freely. */
+function greyMap(texture){
+  if(!texture?.image) return texture;
+  const canvas=document.createElement("canvas");
+  canvas.width=texture.image.width;
+  canvas.height=texture.image.height;
+  const ctx=canvas.getContext("2d");
+  ctx.filter="grayscale(1) brightness(1.45)";
+  ctx.drawImage(texture.image,0,0);
+  const copy=texture.clone();
+  copy.source=new THREE.Source(canvas);
+  copy.needsUpdate=true;
+  return copy;
+}
+
+const swaps=[blossomMaterial,mossMaterial].map(material=>({
+  material,map:material.map,grey:greyMap(material.map),
+  color:material.color.clone(),emissive:material.emissive.clone()
+}));
+
+const seasonal=[];
+world.traverse(o=>{
+  if(o.isInstancedMesh && o!==petals) seasonal.push({
+    o,
+    original:o.instanceColor?o.instanceColor.array.slice():null
+  });
+});
+
+const petalShape=petals.geometry;
+const leafFlake=new THREE.CircleGeometry(.055,5);
+const snowFlake=new THREE.CircleGeometry(.028,6);
+
+function tintInstances(entry,colors){
+  const {o,original}=entry;
+  if(!original) return;
+  if(!colors) o.instanceColor.array.set(original);
+  else for(let i=0;i<o.count;i++) o.setColorAt(i,C(colors[(i*7+(i>>3))%colors.length]));
+  o.instanceColor.needsUpdate=true;
+}
+
+/* Snow resting on the bare branches and over the flower beds. */
+const snowLumps=[];
+for(const site of blossomSites){
+  const size=range(.06,.15);
+  snowLumps.push({position:site.clone().add(V(0,.03,0)),scale:V(size,size*.38,size),color:0xf4f8ff});
+}
+for(let i=0;i<gardenStems.length;i+=3){
+  const at=gardenStems[i].position,size=range(.09,.2);
+  snowLumps.push({position:V(at.x,.035,at.z),scale:V(size,size*.32,size),color:0xeef4ff});
+}
+const snowGroup=new THREE.Group();
+world.add(snowGroup);
+batch(new THREE.SphereGeometry(1,8,5),pbr(0xffffff,.85,0,{emissive:0x26303f}),snowLumps,snowGroup,false);
+
+/* Leaves and flowers: these drop off the plants in winter. */
+const foliage=seasonal.filter(({o})=>{
+  const m=o.material;
+  return m===blossomMaterial || m===farFoliageMaterial || m===hangingLeafMaterial || m===petalSkin ||
+    m===vineBlossomMaterial || m.map===hangingLeafTexture || o.geometry===dot ||
+    o.geometry===leafGeometry || m.color.getHex()===0x5d8444;
+});
+for(const entry of foliage) entry.matrices=entry.o.instanceMatrix.array.slice();
+
+let fallFrame=0;
+const fallDummy=new THREE.Object3D(),fallMatrix=new THREE.Matrix4();
+
+function setFoliage(bare,animate){
+  cancelAnimationFrame(fallFrame);
+  for(const {o,matrices} of foliage){
+    o.instanceMatrix.array.set(matrices);
+    o.instanceMatrix.needsUpdate=true;
+    o.visible=!bare || animate;
+  }
+  if(!bare || !animate) return;
+  const began=performance.now();
+  (function step(now){
+    const t=Math.max(0,(now-began)/1000);
+    for(const {o,matrices} of foliage){
+      for(let i=0;i<o.count;i++){
+        fallMatrix.fromArray(matrices,i*16)
+          .decompose(fallDummy.position,fallDummy.quaternion,fallDummy.scale);
+        const age=Math.max(0,t-(i*.618%1)*1.8);   /* staggered release */
+        if(!age) continue;
+        const y=fallDummy.position.y;
+        const next=y-.55*age-.5*age*age;
+        fallDummy.position.y=y>0?Math.max(.04,next):next;
+        fallDummy.position.x+=Math.sin(age*3+i)*.18*Math.min(1,age);
+        fallDummy.rotateX(age*2.2);
+        fallDummy.rotateZ(age*1.4);
+        fallDummy.scale.multiplyScalar(Math.max(0,1-Math.max(0,age-1.7)));
+        fallDummy.updateMatrix();
+        o.setMatrixAt(i,fallDummy.matrix);
+      }
+      o.instanceMatrix.needsUpdate=true;
+    }
+    if(t<4.6) fallFrame=requestAnimationFrame(step);
+    else for(const {o} of foliage) o.visible=false;
+  })(began);
+}
+
+function applySeason(name,animate=false){
+  const season=SEASONS[name];
+  dayFog.set(season.fog);
+
+  swaps.forEach((swap,index)=>{
+    const tint=index===0?(season.crown&&0xffffff):season.ground;   /* crown, then ground */
+    swap.material.map=tint?swap.grey:swap.map;
+    swap.material.color.copy(swap.color);
+    swap.material.emissive.copy(swap.emissive);
+    if(tint){
+      swap.material.color.set(tint);
+      swap.material.emissive.set(0x000000);
+    }
+    swap.material.needsUpdate=true;
+  });
+
+  for(const entry of seasonal){
+    const {o}=entry,m=o.material;
+    if(m===blossomMaterial) tintInstances(entry,season.crown);
+    else if(m===hangingLeafMaterial) tintInstances(entry,season.vine);
+    else if(m===farFoliageMaterial) tintInstances(entry,season.far);
+    else if(m.map===hangingLeafTexture) tintInstances(entry,season.bed);
+    else if(m===petalMaterial){          /* fallen petals, leaves or snow */
+      o.visible=!!season.fall;
+      tintInstances(entry,season.fall&&season.fall.map(c=>name==="spring"?0xffd3dc:c));
+    }
+  }
+
+  snowGroup.visible=name==="winter";
+  pavilionSnow.visible=name==="winter";
+  setFoliage(name==="winter",animate);
+
+  petals.visible=!!season.fall;
+  petalMaterial.color.set(name==="spring"?0xffb3c8:0xffffff);
+  petals.geometry=name==="winter"?snowFlake:name==="autumn"?leafFlake:petalShape;
+  for(let i=0;i<petalCount;i++){
+    petals.setColorAt(i,C(name==="spring"?0xffffff:season.fall?season.fall[i%season.fall.length]:0xffffff));
+  }
+  petals.instanceColor.needsUpdate=true;
+  petalMaterial.needsUpdate=true;
+}
+
+let startSeason="spring";
+try{startSeason=localStorage.getItem("asteria-season")||"spring";}catch(e){}
+if(!Object.hasOwn(SEASONS,startSeason)) startSeason="spring";
+$("season").value=startSeason;
+applySeason(startSeason);
+$("season").addEventListener("change",event=>{
+  applySeason(event.target.value,true);
+  try{localStorage.setItem("asteria-season",event.target.value);}catch(e){}
+});
+
+/* -------- LOAD SHARED WISHES -------- */
+syncFromServer();
+setInterval(()=>{if(!document.hidden) syncFromServer();},60000);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden) syncFromServer();});
+</script>
+</body>
+</html>
+

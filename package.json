@@ -1,0 +1,9 @@
+{
+  "name": "asteria-island",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node server.mjs" },
+  "optionalDependencies": { "nodemailer": "^6.9.0" }
+}
