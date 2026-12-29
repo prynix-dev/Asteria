@@ -8,6 +8,14 @@
   </a>
 </p>
 
+## 🌌 Preview
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/prynix-dev/Asteria/refs/heads/master/asteria.png" width="30%" alt="Asteria Homepage">
+  <img src="https://raw.githubusercontent.com/prynix-dev/Asteria/refs/heads/master/asteria%201.png" width="30%" alt="Customization">
+  <img src="https://raw.githubusercontent.com/prynix-dev/Asteria/refs/heads/master/asteria%202.png" width="30%" alt="Wish Locks">
+</p>
+
 ## ✨ About
 
 **Asteria** is a little digital island where dreams, wishes, and hopes find a home.
