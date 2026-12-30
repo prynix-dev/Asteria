@@ -37,7 +37,7 @@ const FA={
 "Beneath":"زیر جزیره","Beneath the Island":"زیر جزیره","Aerial View":"نمای هوایی",
 "Drag to explore · Scroll to zoom · Select a lock to read its wish":"بکش تا ببینی · اسکرول کن تا زوم کنی · روی یه قفل بزن تا آرزوش رو بخونی",
 "MAKE A WISH":"آرزو کن","ASTERIA ISLAND":"جزیره‌ی آستریا","LOCKS ON THIS ISLAND":"قفل روی این جزیره",
-"Close":"بستن","Leave a little hope":"کمی امید بجا بگذار",
+"Close":"بستن","Crafted by prynix-dev":"ساخته‌شده توسط prynix-dev","Leave a little hope":"کمی امید بجا بگذار",
 "Create a lock and give your wish a place on Asteria.":"یه قفل بساز و به آرزوت جایی توی آستریا بده.",
 "YOUR NAME":"نام تو","Your name or a nickname":"اسمت یا یه نام مستعار",
 "YOUR WISH":"آرزوی تو","What does your heart wish for?":"دلت چی آرزو می‌کنه؟",
@@ -412,6 +412,19 @@ option{
   font-size:10px;
   letter-spacing:2px;
 }
+
+#credit{
+  position:fixed;
+  left:36px;
+  bottom:14px;
+  font-size:10px;
+  color:var(--gold);
+  opacity:.62;
+  text-decoration:none;
+  z-index:5;
+}
+#credit:hover{opacity:1}
+html[dir="rtl"] #credit{left:auto;right:36px}
 
 #location{
   position:fixed;
@@ -807,6 +820,8 @@ html[dir="rtl"] #wishId,html[dir="rtl"] #wishMeta{direction:rtl}
     ♡ &nbsp; MAKE A WISH
   </button>
 </div>
+
+<a id="credit" href="https://github.com/prynix-dev" target="_blank" rel="noopener">Crafted by prynix-dev ↗</a>
 
 <div id="location">✧ &nbsp; ASTERIA ISLAND</div>
 
@@ -4286,6 +4301,10 @@ function distantIsland(angle,distance,height,scale){
   for(let i=0;i<30;i++){
     const a=range(0,TAU);
     const r=Math.sqrt(random())*8.6;
+    if(angle===4.05 && r>1.8){          /* keep the creator's signpost in plain view */
+      const d=Math.atan2(Math.sin(a-(angle+PI)),Math.cos(a-(angle+PI)));
+      if(Math.abs(d)<.78) continue;
+    }
     const h=range(1.1,2.8);
     const base=polar(r,a,-.04);
     const lean=range(-.08,.08);
@@ -4367,6 +4386,286 @@ distantIsland(4.05,55,7,.48);
 distantIsland(5.61,66,13,.35);
 distantIsland(2.35,70,5,.39);
 distantIsland(.18,59,10,.29);
+
+/* -------- CREATOR'S SIGNPOST on the nearest side island -------- */
+let signMagicUpdate=()=>{};
+const CREATOR_URL="https://github.com/prynix-dev";
+const signPickables=[];
+{
+  const island=distantIslands[0];
+  const sign=new THREE.Group();
+  island.add(sign);
+  sign.position.copy(polar(5.4,4.05+PI,0));
+  sign.scale.setScalar(1.3);
+
+  const wood=pbr(0x5b3f2c,.88,0), darkWood=pbr(0x2d2030,.8,.1);
+  const glowTexture=(()=>{
+    const c=document.createElement("canvas");c.width=c.height=128;
+    const x=c.getContext("2d"),g=x.createRadialGradient(64,64,0,64,64,64);
+    g.addColorStop(0,"rgba(255,255,255,1)");g.addColorStop(.25,"rgba(255,255,255,.55)");
+    g.addColorStop(1,"rgba(255,255,255,0)");
+    x.fillStyle=g;x.fillRect(0,0,128,128);
+    return new THREE.CanvasTexture(c);
+  })();
+  const glow=(color,size,opacity=1)=>{
+    const sp=new THREE.Sprite(new THREE.SpriteMaterial({
+      map:glowTexture,color,transparent:true,opacity,depthWrite:false,
+      blending:THREE.AdditiveBlending,fog:false}));
+    sp.scale.setScalar(size);
+    return sp;
+  };
+  const emissive=(color,intensity=1.8)=>new THREE.MeshStandardMaterial({
+    color,emissive:color,emissiveIntensity:intensity,roughness:.3,fog:false});
+
+  /* Twin posts, each wrapped in a flowering vine and topped with a crystal. */
+  const vineMaterial=pbr(0x3f6b3a,.85,0);
+  const leafSkin=pbr(0x6aa85a,.7,0,{map:hangingLeafTexture,side:THREE.DoubleSide,emissive:0x16300f,emissiveIntensity:.5});
+  const flowerColors=[0xff9fd0,0xc9a6ff,0xfff0a8,0x9fe8ff];
+  const crystals=[];
+  for(const x of [-4.2,4.2]){
+    const post=new THREE.Mesh(new THREE.CylinderGeometry(.14,.22,5.2,8),wood);
+    post.position.set(x,2.5,0);
+    sign.add(post);
+
+    const pts=[];
+    for(let i=0;i<=16;i++){
+      const t=i/16,ang=t*TAU*2.6+(x>0?0:PI);
+      pts.push(V(x+Math.cos(ang)*.26,.3+t*4.4,Math.sin(ang)*.26));
+    }
+    const vine=new THREE.CatmullRomCurve3(pts);
+    sign.add(new THREE.Mesh(new THREE.TubeGeometry(vine,60,.034,5,false),vineMaterial));
+    for(let i=0;i<9;i++){
+      const at=vine.getPointAt((i+.5)/9.4);
+      const leaf=new THREE.Mesh(hangingLeafGeometry,leafSkin);
+      leaf.position.copy(at);
+      leaf.scale.setScalar(range(.42,.62));
+      leaf.rotation.set(range(-.3,.3),range(0,TAU),range(-.5,.5));
+      sign.add(leaf);
+      if(i%2===0){
+        const bloom=new THREE.Mesh(new THREE.SphereGeometry(.065,8,6),emissive(choice(flowerColors),1.5));
+        bloom.position.copy(at).add(V(range(-.1,.1),.05,range(-.1,.1)));
+        sign.add(bloom);
+      }
+    }
+    const crystal=new THREE.Mesh(new THREE.OctahedronGeometry(.3,0),emissive(x<0?0x9fe8ff:0xc9a6ff,1.6));
+    crystal.scale.y=1.7;
+    crystal.position.set(x,5.55,0);
+    crystal.userData.base=5.55;
+    const halo=glow(x<0?0x6fd8ff:0xb48aff,1.9,.8);
+    halo.position.copy(crystal.position);
+    sign.add(crystal,halo);
+    crystals.push(crystal);
+    signPickables.push(crystal);
+  }
+
+  /* Arched, carved board with a starry painted face. */
+  const W=7.2,H=3.4,R=W/2;
+  const shape=new THREE.Shape();
+  shape.moveTo(-R,-H/2);shape.lineTo(R,-H/2);shape.lineTo(R,H/2-.6);
+  shape.quadraticCurveTo(R,H/2+.2,0,H/2+.55);
+  shape.quadraticCurveTo(-R,H/2+.2,-R,H/2-.6);
+  shape.closePath();
+  const boardGeometry=new THREE.ExtrudeGeometry(shape,{depth:.22,bevelEnabled:true,bevelSize:.07,bevelThickness:.06,bevelSegments:3,curveSegments:24});
+
+  const canvas=document.createElement("canvas");
+  canvas.width=1024;canvas.height=512;
+  const texture=new THREE.CanvasTexture(canvas);
+  texture.colorSpace=THREE.SRGBColorSpace;
+  texture.anisotropy=8;
+  texture.repeat.set(1/W,1/(H+.55));
+  texture.offset.set(.5,.5+(.55/2)/(H+.55)*0-.0);
+  const textureOffsetY=(H/2)/(H+.55);
+  texture.offset.set(.5,textureOffsetY);
+
+  function paint(){
+    const c=canvas.getContext("2d");
+    const g=c.createLinearGradient(0,0,0,512);
+    g.addColorStop(0,"#2c2058");g.addColorStop(.55,"#241a4a");g.addColorStop(1,"#130e29");
+    c.fillStyle=g;c.fillRect(0,0,1024,512);
+    const halo=c.createRadialGradient(512,285,20,512,285,430);
+    halo.addColorStop(0,"rgba(180,138,255,.32)");halo.addColorStop(1,"rgba(180,138,255,0)");
+    c.fillStyle=halo;c.fillRect(0,0,1024,512);
+
+    /* thin double line that follows the arched outline */
+    const px=x=>(x/W+.5)*1024, py=y=>(1-(y+H/2)/(H+.55))*512;
+    c.strokeStyle="#e6c474";
+    for(const [inset,width] of [[.46,4],[.56,1.5]]){
+      const r=R-inset,h=H/2-inset;
+      c.lineWidth=width;c.beginPath();
+      c.moveTo(px(-r),py(-h));c.lineTo(px(r),py(-h));c.lineTo(px(r),py(H/2-.6-inset*.6));
+      c.quadraticCurveTo(px(r),py(H/2+.2-inset),px(0),py(H/2+.55-inset));
+      c.quadraticCurveTo(px(-r),py(H/2+.2-inset),px(-r),py(H/2-.6-inset*.6));
+      c.closePath();c.stroke();
+    }
+
+    /* small curled divider */
+    const flourish=(y,s)=>{
+      c.save();c.translate(512,y);c.lineWidth=2.5;c.lineCap="round";
+      for(const side of [-1,1]){
+        c.beginPath();c.moveTo(side*18,0);
+        c.bezierCurveTo(side*70*s,-18*s,side*120*s,16*s,side*170*s,0);
+        c.bezierCurveTo(side*186*s,-6*s,side*180*s,-16*s,side*170*s,-10*s);
+        c.stroke();
+      }
+      c.fillStyle="#f3d998";c.beginPath();
+      c.moveTo(0,-9);c.lineTo(10,0);c.lineTo(0,9);c.lineTo(-10,0);c.fill();
+      c.restore();
+    };
+
+    c.textAlign="center";
+    c.fillStyle="#e6c474";
+    c.font='600 30px "Manrope", Vazirmatn, sans-serif';
+    c.fillText("CRAFTED BY  ·  ساخته‌شده توسط",512,160);
+    c.shadowColor="#b48aff";c.shadowBlur=24;
+    c.fillStyle="#fff7e6";
+    c.font='500 148px "Cormorant Garamond", Georgia, serif';
+    c.fillText("prynix-dev",512,306);
+    c.shadowBlur=0;
+    flourish(348,1);
+    c.fillStyle="#d9c091";
+    c.font='500 34px "Manrope", sans-serif';
+    c.fillText("github.com/prynix-dev",512,408);
+    texture.needsUpdate=true;
+  }
+  paint();
+  document.fonts?.ready.then(paint);
+
+  const faceMaterial=new THREE.MeshStandardMaterial({
+    map:texture,emissiveMap:texture,emissive:0xffffff,emissiveIntensity:.8,roughness:.6,fog:false});
+  const board=new THREE.Mesh(boardGeometry,[faceMaterial,darkWood]);
+  board.position.set(0,3.25,-.14);
+  sign.add(board);
+  signPickables.push(board);
+
+  /* Carved golden frame: heavy moulding, inner bead, pearls, scrolls and a crest jewel. */
+  const frame=new THREE.Group();
+  frame.position.y=3.25;
+  sign.add(frame);
+  const gilt=(color,emissive,roughness)=>new THREE.MeshStandardMaterial({
+    color,emissive,roughness,metalness:.55,fog:false});
+  const frameGold=gilt(0xf0c777,0x4a3010,.34);
+  const frameShade=gilt(0xb08546,0x2a1a08,.5);
+  const frameLight=gilt(0xffe6ad,0x6a4a1c,.25);
+  const piece=(geometry,material,x=0,y=0,z=0)=>{
+    const m=new THREE.Mesh(geometry,material);
+    m.position.set(x,y,z);
+    frame.add(m);
+    signPickables.push(m);
+    return m;
+  };
+  const outline=shape.getPoints(40).map(p=>V(p.x,p.y,0))
+    .filter((p,i,a)=>p.distanceTo(a[(i+a.length-1)%a.length])>.001);
+  const loop=(sx,sy,z)=>{
+    const path=new THREE.CurvePath();
+    const pts=outline.map(p=>V(p.x*sx,(p.y-.1)*sy+.1,z));
+    pts.forEach((p,i)=>path.add(new THREE.LineCurve3(p,pts[(i+1)%pts.length])));
+    return path;
+  };
+  const moulding=(path,radius,material)=>
+    piece(new THREE.TubeGeometry(path,420,radius,12,true),material);
+  moulding(loop(1.022,1.04,.0),.19,frameShade);
+  moulding(loop(1.0,1.0,.1),.13,frameGold);
+  moulding(loop(.955,.915,.15),.045,frameLight);
+  moulding(loop(.918,.845,.14),.022,frameGold);
+
+  const pearlGeometry=new THREE.SphereGeometry(.04,10,8);
+  const pearlPath=loop(.937,.88,.165);
+  for(let i=0;i<112;i++) piece(pearlGeometry,frameLight).position.copy(pearlPath.getPointAt(i/112));
+
+  const scroll=(points,radius=.05)=>piece(new THREE.TubeGeometry(
+    new THREE.CatmullRomCurve3(points),60,radius,8,false),frameGold);
+  const spiral=(cx,cy,r,from,turn,z)=>Array.from({length:22},(_,i)=>{
+    const t=i/21,a=from+turn*t,k=r*(1-.72*t);
+    return V(cx+Math.cos(a)*k,cy+Math.sin(a)*k,z);
+  });
+
+  /* crest above the arch */
+  const top=H/2+.55;
+  for(const s of [-1,1]){
+    scroll([V(s*1.55,top-.05,.08),V(s*1.0,top+.16,.1),...spiral(s*.62,top+.34,.27,s>0?-PI/2:-PI/2,s>0?-TAU*1.15:TAU*1.15,.1)]);
+    scroll([V(s*.1,top+.12,.12),V(s*.2,top+.45,.12),...spiral(s*.36,top+.62,.14,s>0?PI:0,s>0?-TAU:TAU,.12)],.035);
+  }
+  const jewel=(x,y,size,color)=>{
+    piece(new THREE.TorusGeometry(size*1.15,size*.3,10,32),frameGold,x,y,.22);
+    const gem=piece(new THREE.SphereGeometry(size,24,16),emissive(color,.9),x,y,.22);
+    gem.scale.z=.6;
+  };
+  jewel(0,top+.08,.24,0x9a6bff);
+  piece(new THREE.OctahedronGeometry(.13,0),frameLight,0,top+.74,.12).scale.y=1.8;
+
+  /* corner rosettes with a curl running along each side */
+  for(const [x,y] of [[-R,-H/2],[R,-H/2],[-R,H/2-.6],[R,H/2-.6]]){
+    const sx=Math.sign(x), sy=y<0?-1:1;
+    piece(new THREE.CylinderGeometry(.29,.29,.12,32),frameShade,x,y,.16).rotation.x=PI/2;
+    for(let i=0;i<8;i++){
+      const a=i/8*TAU;
+      const petal=piece(new THREE.SphereGeometry(.1,12,8),frameGold,x+Math.cos(a)*.2,y+Math.sin(a)*.2,.24);
+      petal.scale.set(1.3,.75,.5);
+      petal.rotation.z=a;
+    }
+    jewel(x,y,.1,0x6fd8ff);
+    scroll([V(x-sx*.3,y+sy*.06,.2),V(x-sx*.75,y+sy*.2,.18),
+      ...spiral(x-sx*1.0,y+sy*.34,.16,-sy*PI/2,sx*sy*TAU,.18)],.035);
+  }
+
+  /* short gilded arms tying the board to its posts */
+  for(const s of [-1,1]){
+    for(const y of [-1.05,.55]){
+      const arm=piece(new THREE.CylinderGeometry(.065,.065,.6,10),frameShade,s*3.9,y,0);
+      arm.rotation.z=PI/2;
+      piece(new THREE.SphereGeometry(.14,14,10),frameGold,s*4.2,y,.06);
+    }
+  }
+
+  const boardGlow=glow(0x9a7bff,9,.35);
+  boardGlow.position.set(0,3.4,-.4);
+  sign.add(boardGlow);
+
+  /* Floating orbs circling the board. */
+  const orbs=[0xffd98a,0x9fe8ff,0xff9fd0].map((color,i)=>{
+    const orb=new THREE.Mesh(new THREE.SphereGeometry(.16,12,10),emissive(color,2));
+    const halo=glow(color,1,.9);
+    orb.add(halo);
+    sign.add(orb);
+    signPickables.push(orb);
+    return {orb,phase:i/3*TAU};
+  });
+
+  /* Fireflies drifting in loose orbits around the whole signpost. */
+  const flies=[];
+  for(let i=0;i<30;i++){
+    const warm=random()<.78;
+    const sp=glow(warm?0xffe98a:0x9fffd8,range(.28,.5),1);
+    sign.add(sp);
+    flies.push({sp,phase:range(0,TAU),speed:range(.18,.5)*(random()<.5?-1:1),
+      rx:range(2.2,6),rz:range(1.8,4.2),y:range(.5,5.6),bob:range(.6,1.6),blink:range(.8,2.4),
+      size:sp.scale.x,cz:range(.4,2.2)});
+  }
+
+  signMagicUpdate=t=>{
+    crystals.forEach((c,i)=>{
+      c.rotation.y=t*.8+i;
+      c.position.y=c.userData.base+Math.sin(t*1.4+i*2)*.12;
+    });
+    orbs.forEach(({orb,phase},i)=>{
+      const a=t*.55+phase;
+      orb.position.set(Math.cos(a)*4.6,3.3+Math.sin(t*1.1+phase)*.7,Math.sin(a)*1.3+.9);
+    });
+    flies.forEach(f=>{
+      const a=f.phase+t*f.speed;
+      f.sp.position.set(Math.cos(a)*f.rx,f.y+Math.sin(t*f.bob+f.phase)*.4,f.cz+Math.sin(a)*f.rz);
+      const pulse=.5+.5*Math.sin(t*f.blink+f.phase*3);
+      f.sp.material.opacity=.25+.75*pulse;
+      f.sp.scale.setScalar(f.size*(.75+.5*pulse));
+    });
+    boardGlow.material.opacity=.3+.08*Math.sin(t*1.2);
+  };
+
+  island.updateWorldMatrix(true,true);
+  const at=sign.getWorldPosition(new THREE.Vector3());
+  sign.lookAt(0,at.y,0);                  /* face the main island */
+}
+
 
 /* --------------------------------------------------
    ATMOSPHERIC MIST
@@ -5410,6 +5709,16 @@ const pointer=new THREE.Vector2();
 
 let pointerStart=null;
 
+renderer.domElement.addEventListener("pointermove",event=>{
+  if(event.buttons) return;
+  const bounds=renderer.domElement.getBoundingClientRect();
+  pointer.set((event.clientX-bounds.left)/bounds.width*2-1,
+              -(event.clientY-bounds.top)/bounds.height*2+1);
+  raycaster.setFromCamera(pointer,camera);
+  renderer.domElement.style.cursor=
+    raycaster.intersectObjects(signPickables,false).length?"pointer":"";
+});
+
 renderer.domElement.addEventListener("pointerdown",event=>{
   pointerStart={
     x:event.clientX,
@@ -5438,6 +5747,12 @@ renderer.domElement.addEventListener("pointerup",event=>{
     -(event.clientY-bounds.top)/bounds.height*2+1;
 
   raycaster.setFromCamera(pointer,camera);
+
+  const signHit=raycaster.intersectObjects(signPickables,false);
+  if(signHit.length){
+    window.open(CREATOR_URL,"_blank","noopener");
+    return;
+  }
 
   const hits=raycaster.intersectObjects(
     lockPickables,
@@ -5599,6 +5914,7 @@ function animate(now){
   waterfallUniforms.time.value=elapsed;
   windUniform.value=elapsed;
   leafWindUniform.value=elapsed;
+  signMagicUpdate(elapsed);
 
   updateLighting(delta,elapsed);
 
